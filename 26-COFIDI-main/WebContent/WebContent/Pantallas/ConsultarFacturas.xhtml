@@ -1,0 +1,411 @@
+<!DOCTYPE composition PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<ui:composition xmlns="http://www.w3.org/1999/xhtml"
+	xmlns:ui="http://java.sun.com/jsf/facelets"
+	xmlns:f="http://java.sun.com/jsf/core"
+	xmlns:h="http://java.sun.com/jsf/html"
+	xmlns:p="http://primefaces.org/ui"
+	template="/layout/templateSesion.xhtml">
+
+	<ui:define name="body">
+
+		<link type="text/css" rel="stylesheet"
+			href="#{request.contextPath}/themes/css/CssGeneral.css" />
+		<script type="text/javascript"
+			src="#{request.contextPath}/themes/javascript/JsGeneral.js" />
+
+		<style type="">
+.filas {
+	font-size: 0.75em;
+	font-family: inherit !important;
+}
+
+th {
+	font-family: inherit !important;
+	font-size: 0.8em;
+}
+</style>
+
+		<p:breadCrumb>
+			<p:menuitem value="Menú" url="/Pantallas/Menu.seam" />
+			<p:menuitem value="Menú" url="/Pantallas/Menu.seam" />
+		</p:breadCrumb>
+
+		<p:messages />
+		<h:form id="formConsultarFac">
+			<p:growl id="growl" showDetail="false" globalOnly="true" life="3000" />
+			<p:blockUI trigger="btnBuscar, listaOrigenes" id="blockUICargando"
+				block="@form" widgetVar="wvBlockUICargando">Procesando...<br />
+				<p:graphicImage value="/img/loading.gif" />
+			</p:blockUI>
+
+			<p:panel id="pnlFiltros" header="Consulta de Facturas"
+				toggleable="true">
+
+				<p:panelGrid id="pnlGridFiltros">
+
+					<p:row>
+						<p:column styleClass="pnlSinBorde">Nombre del Emisor:</p:column>
+						<p:column styleClass="pnlSinBorde">
+							<p:inputText id="nombreEmisor" style="width: 400px;"
+								value="#{xxcofidiFacturaTabHome.dto.nombreEmisor}"
+								title="Nombre de la empresa emisora de la factura"
+								maxlength="255" />
+						</p:column>
+
+						<p:column styleClass="pnlSinBorde" style="width: 85px;">Serie:</p:column>
+						<p:column styleClass="pnlSinBorde">
+							<p:inputText value="#{xxcofidiFacturaTabHome.dto.serie}"
+								title="Número de serie de la empresa emisora" maxlength="50" />
+						</p:column>
+					</p:row>
+
+					<p:row>
+						<p:column styleClass="pnlSinBorde">RFC Emisor:</p:column>
+						<p:column styleClass="pnlSinBorde">
+							<p:inputText style="width: 400px;"
+								value="#{xxcofidiFacturaTabHome.dto.rfcEmisor}"
+								title="RFC de la empresa emisora de la factura" maxlength="13" />
+						</p:column>
+
+						<p:column styleClass="pnlSinBorde" style="width: 85px;">Fecha Inicial:</p:column>
+						<p:column styleClass="pnlSinBorde">
+							<p:calendar id="fechaInicial" navigator="true" locale="es"
+								required="false"
+								value="#{xxcofidiFacturaTabHome.dto.fechaInicial}"
+								title="Fecha inicial del timbrado" pattern="dd/MM/yyyy"
+								showOn="button" />
+							<p:message for="fechaInicial" />
+						</p:column>
+					</p:row>
+
+					<p:row>
+						<p:column styleClass="pnlSinBorde">Nombre del Receptor:</p:column>
+						<p:column styleClass="pnlSinBorde">
+							<p:inputText style="width: 400px;"
+								value="#{xxcofidiFacturaTabHome.dto.nombreReceptor}"
+								title="Nombre de la empresa receptora de la factura"
+								maxlength="255" />
+						</p:column>
+
+						<p:column styleClass="pnlSinBorde" style="width: 85px;">Fecha Final:</p:column>
+						<p:column styleClass="pnlSinBorde">
+							<p:calendar id="fechaFinal" navigator="true" locale="es"
+								required="false"
+								value="#{xxcofidiFacturaTabHome.dto.fechaFinal}"
+								title="Fecha final del timbrado" pattern="dd/MM/yyyy"
+								showOn="button" />
+							<p:message for="fechaFinal" />
+						</p:column>
+					</p:row>
+
+					<p:row>
+						<p:column styleClass="pnlSinBorde">RFC Receptor:</p:column>
+						<p:column styleClass="pnlSinBorde">
+							<p:inputText style="width: 400px;"
+								value="#{xxcofidiFacturaTabHome.dto.rfcReceptor}"
+								title="RFC de la empresa receptora de la factura" maxlength="13" />
+						</p:column>
+						<p:column styleClass="pnlSinBorde" colspan="2" rowspan="3">
+							<h:panelGroup id="pnlOrigen">
+								<p:panelGrid style="width: 100%;"
+									styleClass="ui-panelgrid ui-widget ros">
+									<p:row>
+										<p:column style="min-width: 75px;width: 75px;">
+											<p:outputLabel value="Origen:" />
+										</p:column>
+										<p:column>
+											<p:selectOneMenu id="listaOrigenes"
+												disabled="#{paOrigenUsr.size()==1}"
+												value="#{xxcofidiFacturaTabHome.dto.origen}" required="true"
+												requiredMessage="Debe seleccionar un origen"
+												style="width: 206px;">
+												<f:selectItem itemValue="" itemLabel="Seleccione origen" />
+												<f:selectItems value="#{paOrigenUsr}" var="origen"
+													itemLabel="#{origen}" itemValue="#{origen}" />
+												<p:ajax event="change" process="@this" update="pnlOrigen"
+													listener="#{xxcofidiFacturaTabHome.dto.setOrigenSeleccion(commonbd.seleccionarOrigenByOrigen(xxcofidiFacturaTabHome.dto.getOrigen()))}" />
+											</p:selectOneMenu>
+											<p:message for="listaOrigenes" />
+										</p:column>
+									</p:row>
+
+									<p:row
+										rendered="#{xxcofidiFacturaTabHome.dto.origenSeleccion!=null and !xxcofidiFacturaTabHome.dto.origenSeleccion.folioNumerico}">
+										<p:column styleClass="pnlSinBorde" style="width: 85px;">Folio:</p:column>
+										<p:column styleClass="pnlSinBorde">
+											<p:inputText id="txtFolio" immediate="true" required="false"
+												value="#{xxcofidiFacturaTabHome.dto.folio}"
+												title="Folio a filtrar (Alfanumerico)" maxlength="50" />
+											<p:message for="txtFolio" />
+										</p:column>
+									</p:row>
+
+									<p:row
+										rendered="#{xxcofidiFacturaTabHome.dto.origenSeleccion!=null and xxcofidiFacturaTabHome.dto.origenSeleccion.folioNumerico}">
+										<p:column styleClass="pnlSinBorde" style="width: 75px;">Folio Inicial:</p:column>
+										<p:column styleClass="pnlSinBorde">
+											<p:inputText id="txtFolioInicial" immediate="true"
+												required="false"
+												value="#{xxcofidiFacturaTabHome.dto.folioInicial}"
+												title="Número de folio inicial para filtrar" maxlength="50" />
+											<p:message for="txtFolioInicial" />
+										</p:column>
+									</p:row>
+
+									<p:row
+										rendered="#{xxcofidiFacturaTabHome.dto.origenSeleccion!=null and xxcofidiFacturaTabHome.dto.origenSeleccion.folioNumerico}">
+										<p:column styleClass="pnlSinBorde" style="width: 75px;">Folio Final:</p:column>
+										<p:column styleClass="pnlSinBorde">
+											<p:inputText id="txtFolioFinal" immediate="true"
+												required="false"
+												value="#{xxcofidiFacturaTabHome.dto.folioFinal}"
+												title="Número de folio final para filtrar" maxlength="50" />
+											<p:message for="txtFolioFinal" />
+										</p:column>
+									</p:row>
+								</p:panelGrid>
+							</h:panelGroup>
+						</p:column>
+					</p:row>
+
+					<p:row>
+						<p:column styleClass="pnlSinBorde">Cliente Transaccional:</p:column>
+						<p:column styleClass="pnlSinBorde">
+							<p:inputText style="width: 400px;"
+								value="#{xxcofidiFacturaTabHome.dto.clienteTrans}"
+								title="Código interno del cliente" maxlength="255" />
+						</p:column>
+					</p:row>
+
+					<p:row>
+						<p:column styleClass="pnlSinBorde">UUID:</p:column>
+						<p:column styleClass="pnlSinBorde">
+							<p:inputText style="width: 400px;"
+								value="#{xxcofidiFacturaTabHome.dto.uuid}"
+								title="Folio fiscal del SAT" maxlength="50" />
+						</p:column>
+					</p:row>
+
+				</p:panelGrid>
+
+				<p:separator style="heigth: 10px;" />
+
+				<h:panelGrid id="pnlBotones" columns="5" border="0" cellspacing="2"
+					cellpadding="2">
+					<p:commandButton id="btnBuscar" ajax="true" icon="ui-icon-search"
+						immediate="false" value="Buscar"
+						title="Realiza la búsqueda de facturas" process="@form"
+						update="growl, :formTablaFacturas:pnlFactMostradas, :formTablaFacturas:pnlDescargar, pnlBotones, pnlFiltros"
+						action="#{xxcofidiFacturaTabHome.buscarFacturas()}"
+						onclick="PrimeFaces.widgets['widget_formConsultarFac_btnBuscar'].disable()"
+						oncomplete="PrimeFaces.widgets['widget_formConsultarFac_btnBuscar'].enable()" />
+
+					<h:panelGroup>
+						<h:panelGrid columns="3" border="0">
+							<p:outputLabel value="Mostrar " />
+							<p:selectOneMenu id="listaPaginas" immediate="true"
+								value="#{xxcofidiFacturaTabHome.dto.registrosPorPagina}">
+								<f:selectItems value="#{listaPaginas}" var="pag"
+									itemLabel="#{pag.pagina}" itemValue="#{pag.pagina}" />
+							</p:selectOneMenu>
+							<p:outputLabel value=" registros por página" />
+						</h:panelGrid>
+					</h:panelGroup>
+
+					<h:panelGroup>
+						<h:panelGrid columns="2" border="0">
+							<p:outputLabel value="Seleccione página: " />
+							<p:selectOneMenu id="paginaActual" immediate="true"
+								value="#{xxcofidiFacturaTabHome.dto.paginaActual}">
+								<f:selectItems
+									value="#{xxcofidiFacturaTabHome.dto.paginasGeneradas}"
+									var="pag2" itemLabel="#{pag2}" itemValue="#{pag2}" />
+							</p:selectOneMenu>
+						</h:panelGrid>
+					</h:panelGroup>
+				</h:panelGrid>
+			</p:panel>
+		</h:form>
+
+		<h:form id="formTablaFacturas">
+			<p:blockUI
+				trigger="btnDescargarVarios, btnExportarExcel #{usr.eliminarReg ? ', btnEliminarVarios':''}"
+				id="blockUICargando3" block="@form" widgetVar="wvBlockUICargando3">Procesando...<br />
+				<p:graphicImage value="/img/loading.gif" />
+			</p:blockUI>
+
+			<p:panel id="pnlFactMostradas" header="Registros Mostrados">
+				<p:outputLabel
+					rendered="#{xxcofidiFacturaTabHome.dto.totalRegistros > 0}"
+					value="Total de Registros: #{xxcofidiFacturaTabHome.dto.totalRegistros}" />
+
+				<p:dataTable id="dataTableFacturas" var="fac"
+					value="#{xxcofidiFacturaTabHome.modeloConsFact}" scrollable="true"
+					scrollHeight="300" scrollWidth="auto" tableStyle="width:100%;"
+					emptyMessage="Sin registros para mostrar"
+					selection="#{xxcofidiFacturaTabHome.facturasSelecc}"
+					filterEvent="enter" draggableColumns="false"
+					rowSelectMode="multiple" rowKey="#{fac.idFacturaPk}"
+					rowStyleClass="filas">
+
+					<p:column selectionMode="multiple"
+						style="width:10px; text-aling:center" />
+
+					<p:column sortBy="#{fac.fecTimbrado}" headerText="Fecha"
+						style="width:35px;">
+						<p:outputLabel id="txtFechaTimbrado" value="#{fac.fecTimbrado}">
+							<f:convertDateTime for="txtFechaTimbrado" pattern="dd/MM/yyyy" />
+						</p:outputLabel>
+					</p:column>
+
+					<p:column id="colSerie" sortBy="#{fac.serie}" headerText="Serie"
+						style="width:8px;">
+						<p:tooltip value="Serie" for="colSerie" />
+						<p:outputLabel value="#{fac.serie}" />
+					</p:column>
+
+					<p:column sortBy="#{fac.folio}" headerText="Folio"
+						style="width:40px;">
+						<p:outputLabel value="#{fac.folio}" />
+					</p:column>
+
+					<p:column sortBy="#{fac.rfcReceptor}" headerText="RFC Cliente"
+						style="width:40px;">
+						<p:outputLabel value="#{fac.rfcReceptor}" />
+					</p:column>
+
+					<p:column sortBy="#{fac.nomReceptor}" headerText="Nombre Cliente"
+						style="width:150px;">
+						<p:outputLabel value="#{fac.nomReceptor}" />
+					</p:column>
+
+					<p:column sortBy="#{fac.rfcEmisor}" headerText="RFC Emisor"
+						style="width:40px;">
+						<p:outputLabel value="#{fac.rfcEmisor}" />
+					</p:column>
+
+					<p:column sortBy="#{fac.nomEmisor}" headerText="Nombre Emisor"
+						style="width:150px;">
+						<p:outputLabel value="#{fac.nomEmisor}" />
+					</p:column>
+
+					<p:column sortBy="#{fac.uuid}" headerText="UUID"
+						style="width:120px;">
+						<p:outputLabel value="#{fac.uuid}" title="#{fac.uuid}" />
+					</p:column>
+
+					<p:column sortBy="#{fac.clienteTransaccional}"
+						headerText="Cliente Transaccional" style="width:45px;">
+						<p:outputLabel value="#{fac.clienteTransaccional}" />
+					</p:column>
+
+					<p:column headerText="PDF" style="width:20px; text-align:center;">
+						<p:commandLink id="btnGenRepPdf" immediate="true" ajax="false"
+							disabled="#{fac.xxcofidiDocumentoTabByIdDocumentoPdfFk==null || fac.xxcofidiDocumentoTabByIdDocumentoPdfFk.idDocumentoPk==null}"
+							title="Descargar el documento en formato PDF"
+							action="#{xxcofidiFacturaTabHome.descargarDocumento(fac.xxcofidiDocumentoTabByIdDocumentoPdfFk.idDocumentoPk)}"
+							onclick="PF('wvBlockUICargando3').show();PF('wvBlockUICargando3').hide();">
+							<p:graphicImage value="/img/pdf.png" height="16" width="16" />
+						</p:commandLink>
+					</p:column>
+
+					<p:column headerText="XML" style="width:20px; text-align:center;">
+						<p:commandLink id="btnGenRepXml" immediate="true" ajax="false"
+							disabled="#{fac.xxcofidiDocumentoTabByIdDocumentoXmlFk==null || fac.xxcofidiDocumentoTabByIdDocumentoXmlFk.idDocumentoPk==null}"
+							title="Descargar el documento en formato XML"
+							action="#{xxcofidiFacturaTabHome.descargarDocumento(fac.xxcofidiDocumentoTabByIdDocumentoXmlFk.idDocumentoPk)}"
+							onclick="PF('wvBlockUICargando3').show();PF('wvBlockUICargando3').hide();">
+							<p:graphicImage value="/img/xml.png" height="16" width="16" />
+						</p:commandLink>
+					</p:column>
+
+					<p:column headerText="Borrar"
+						style="width:30px; text-align:center;"
+						rendered="#{usr.eliminarReg}">
+						<p:commandLink id="btnEliminar" immediate="true" ajax="true"
+							update=":formTablaFacturas:pnlFactMostradas, :formConsultarFac:growl"
+							title="Eliminar el registro seleccionado"
+							action="#{xxcofidiFacturaTabHome.eliminarFactura(fac)}"
+							onclick="if(!confirm('Confirma que desea eliminar el registro seleccionado?')) {return false;} PF('wvBlockUICargando3').show();PF('wvBlockUICargando3').hide();">
+							<p:graphicImage value="/img/delete.png" height="16" width="16" />
+						</p:commandLink>
+					</p:column>
+
+					<p:column style="width:30px; text-align:center;font-weight:bold;">
+						<f:facet name="header">
+							<p:outputLabel value="CFDI's" style="font-weight:bold;"
+								title="CFDI's Relacionados a la factura" />
+						</f:facet>
+						<p:commandLink id="btnDescargarCFDI" immediate="true" ajax="true"
+							actionListener="#{xxcofidiFacturaTabHome.colocaInstancia(fac)}"
+							update=":dlgCFDIRelacionados, :formConsultarFac:growl"
+							title="Descargar los CFDI's relacionados a la factura"
+							oncomplete="PF('wvDlgCFDIRelacionados').show();">
+							<p:graphicImage value="/img/iconos/descargarDocRelFac.png"
+								height="16" width="16" />
+						</p:commandLink>
+					</p:column>
+
+				</p:dataTable>
+
+			</p:panel>
+
+			<p:panel id="pnlDescargar">
+				<h:panelGrid columns="3" style="text-align:center;" border="0"
+					cellspacing="10" cellpadding="0"
+					rendered="#{xxcofidiFacturaTabHome.dto.totalRegistros > 0}">
+
+					<p:commandButton id="btnDescargarVarios" ajax="true"
+						icon="ui-icon-arrowthickstop-1-s" value="Descargar"
+						title="Realiza la descarga de varias facturas seleccionadas"
+						update=":formConsultarFac:growl, btnDescargarVarios"
+						process="@form"
+						onclick="PrimeFaces.widgets['widget_formTablaFacturas_btnDescargarVarios'].disable();PF('wvDlgExportarFacturas').show();"
+						oncomplete="PrimeFaces.widgets['widget_formTablaFacturas_btnDescargarVarios'].enable();" />
+
+					<p:commandButton id="btnEliminarVarios" ajax="true"
+						rendered="#{usr.eliminarReg}" icon="ui-icon-trash"
+						value="Eliminar" title="Elimina las facturas seleccionadas"
+						update=":formConsultarFac:growl, :formTablaFacturas:pnlFactMostradas"
+						process="@form"
+						action="#{xxcofidiFacturaTabHome.eliminarFacturas()}"
+						onclick="PrimeFaces.widgets['widget_formTablaFacturas_btnEliminarVarios'].disable();if(!confirm('Confirma que desea eliminar los registros seleccionados?')) {PrimeFaces.widgets['widget_formTablaFacturas_btnEliminarVarios'].enable();return false;} PrimeFaces.widgets['widget_formTablaFacturas_btnEliminarVarios'].enable();"
+						oncomplete="PrimeFaces.widgets['widget_formTablaFacturas_btnEliminarVarios'].enable();" />
+
+					<h:commandLink id="btnExportarExcel" immediate="true"
+						style="font-size:18px;text-align:center"
+						title="Genera un reporte con los resultados de la búsqueda"
+						action="#{xxcofidiFacturaTabHome.lanzarReporteFacturas()}"
+						onclick="PF('wvBlockUICargando3').show();PF('wvBlockUICargando3').hide();">
+						<p:graphicImage value="/img/excel.png" />
+						<p:outputLabel id="lblExportarExcel" value="Exportar a Excel"
+							style="cursor: pointer;" />
+					</h:commandLink>
+
+				</h:panelGrid>
+			</p:panel>
+
+		</h:form>
+
+		<!-- dialogo exportar -->
+		<p:dialog header="Exportar Facturas" id="dlgExportarFacturas"
+			widgetVar="wvDlgExportarFacturas" resizable="false" width="640"
+			height="450" appendTo="@(body)" showEffect="fade"
+			hideEffect="explode" modal="true">
+			<ui:include
+				src="/Pantallas/includesConsultarFacturas/ExportarFacturas.xhtml" />
+		</p:dialog>
+
+		<!-- dialogo CFDI's Relacionados -->
+		<p:dialog header="CFDI's Relacionados" id="dlgCFDIRelacionados"
+			widgetVar="wvDlgCFDIRelacionados" resizable="false" height="450"
+			appendTo="@(body)" showEffect="fade" hideEffect="explode"
+			modal="true">
+			<ui:include
+				src="/Pantallas/includesConsultarFacturas/CFDIRelacionados.xhtml" />
+		</p:dialog>
+
+	</ui:define>
+
+</ui:composition>

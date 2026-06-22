@@ -1,0 +1,178 @@
+<!DOCTYPE composition PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<ui:composition xmlns="http://www.w3.org/1999/xhtml"
+	xmlns:s="http://jboss.org/schema/seam/taglib"
+	xmlns:ui="http://java.sun.com/jsf/facelets"
+	xmlns:f="http://java.sun.com/jsf/core"
+	xmlns:h="http://java.sun.com/jsf/html"
+	xmlns:rich="http://richfaces.org/rich"
+	xmlns:p="http://primefaces.org/ui" xmlns:a="http://richfaces.org/a4j"
+	template="/layout/templateSesion.xhtml">
+
+	<ui:define name="body">
+
+		<link type="text/css" rel="stylesheet"
+			href="#{request.contextPath}/themes/css/CssGeneral.css" />
+		<script type="text/javascript"
+			src="#{request.contextPath}/themes/javascript/JsGeneral.js" />
+
+		<p:breadCrumb>
+			<p:menuitem value="Menú" url="/Pantallas/Menu.seam" />
+			<p:menuitem value="Menú" url="/Pantallas/Menu.seam" />
+		</p:breadCrumb>
+
+		<p:panel id="pnlFiltros" header="Consulta de Usuarios">
+			<h:form id="formConsultarUsu">
+				<p:growl id="growl" showDetail="false" globalOnly="true" life="3000" />
+				<p:blockUI
+					trigger="formConsultarUsu:btnBuscar, formConsultarUsu:btnNuevo, formConsultarUsu:btnEditar, formConsultarUsu:btnReporteUsuarios, formConsultarUsu:btnCancelar"
+					id="blockUICargando" block="@form" widgetVar="wvBlockUICargando">Procesando...<br />
+					<p:graphicImage value="/img/loading.gif" />
+				</p:blockUI>
+
+				<p:panelGrid columns="2" width="100%">
+					<p:panelGrid id="pnlGridFiltros">
+
+						<p:row>
+							<p:column>ID Usuario:</p:column>
+							<p:column>
+								<p:inputText id="idUsuario" required="true"
+									requiredMessage="El id de usuario (username) es requerido"
+									style="width: 300px;"
+									value="#{xxcofidiUsuarioTabHome.dto.claveUsuario}"
+									title="Identificador de usuario (username)" maxlength="50" />
+								<p:message for="idUsuario" />
+							</p:column>
+						</p:row>
+
+						<p:row>
+							<p:column>Tipo:</p:column>
+							<p:column width="100%">
+								<p:selectOneMenu id="listaTipos" immediate="true"
+									style="width: 305px;"
+									value="#{xxcofidiUsuarioTabHome.dto.tipoUsuario}">
+									<f:selectItem itemLabel="DIRECTORIO COFIDI" itemValue="#{true}" />
+									<f:selectItem itemLabel="DIRECTORIO ACTIVO"
+										itemValue="#{false}" />
+								</p:selectOneMenu>
+							</p:column>
+						</p:row>
+
+						<p:row>
+							<p:column colspan="2">
+								<h:inputHidden value="xxx" required="false" immediate="true" />
+								<p:separator style="heigth: 25px;" />
+							</p:column>
+						</p:row>
+
+						<p:row>
+							<p:column>Nombre:</p:column>
+							<p:column>
+								<p:outputLabel
+									value="#{xxcofidiUsuarioTabHome.instance.nomUsuario}" />
+							</p:column>
+						</p:row>
+
+						<p:row>
+							<p:column>Rol:</p:column>
+							<p:column>
+								<p:outputLabel
+									value="#{xxcofidiUsuarioTabHome.instance.xxcofidiRolCtTab.rol}" />
+							</p:column>
+						</p:row>
+
+						<p:row>
+							<p:column>Origen:</p:column>
+							<p:column>
+								<p:outputLabel
+									rendered="#{xxcofidiUsuarioTabHome.dto.origenesUsuario.size() == 0}"
+									value="Usuario sin origenes relacionados" />
+								<p:dataList
+									rendered="#{xxcofidiUsuarioTabHome.dto.origenesUsuario.size() > 0}"
+									value="#{xxcofidiUsuarioTabHome.dto.origenesUsuario}"
+									var="origen" type="ordered">
+									<p:outputLabel value="#{origen}" />
+								</p:dataList>
+							</p:column>
+						</p:row>
+
+						<p:row>
+							<p:column>Correo:</p:column>
+							<p:column>
+								<p:outputLabel
+									value="#{xxcofidiUsuarioTabHome.instance.correoElectronico}" />
+							</p:column>
+						</p:row>
+
+						<p:row>
+							<p:column>Puesto:</p:column>
+							<p:column>
+								<p:outputLabel value="#{xxcofidiUsuarioTabHome.instance.puesto}" />
+							</p:column>
+						</p:row>
+
+						<p:row>
+							<p:column>Tipo:</p:column>
+							<p:column>
+								<p:outputLabel
+									rendered="#{xxcofidiUsuarioTabHome.xxcofidiUsuarioTabUsuarioPk!=null and !xxcofidiUsuarioTabHome.instance.tipoUsuario}"
+									value="DIRECTORIO ACTIVO" />
+								<p:outputLabel
+									rendered="#{xxcofidiUsuarioTabHome.xxcofidiUsuarioTabUsuarioPk!=null and xxcofidiUsuarioTabHome.instance.tipoUsuario}"
+									value="DIRECTORIO COFIDI" />
+							</p:column>
+						</p:row>
+
+					</p:panelGrid>
+
+					<p:panel>
+						<h:panelGrid border="0">
+							<p:commandButton id="btnBuscar" ajax="false"
+								icon="ui-icon-search" value="Buscar"
+								title="Realiza la busqueda del usuario especificado"
+								action="#{xxcofidiUsuarioTabHome.buscarUsuario()}"
+								update="@form" process="pnlGridFiltros" style="width: 175px;"
+								onclick="PF('wvBlockUICargando').show();PF('wvBlockUICargando').hide();" />
+
+							<p:commandButton id="btnNuevo" ajax="true"
+								icon="ui-icon-document" value="Nuevo" immediate="true"
+								title="Abre la ventana para realizar el alta manual de un usuario"
+								actionListener="#{xxcofidiUsuarioTabHome.limpiarInstancias()}"
+								action="/Pantallas/AltaUsuarios.seam" style="width: 175px;" />
+
+							<p:commandButton id="btnEditar" ajax="true"
+								disabled="#{xxcofidiUsuarioTabHome.xxcofidiUsuarioTabUsuarioPk == null}"
+								icon="ui-icon-pencil" value="Editar"
+								title="Abre la pantalla de edición del usuario encontrado en la búsqueda"
+								actionListener="#{xxcofidiUsuarioTabHome.inicializaListas()}"
+								action="/Pantallas/EditarUsuarios.seam" process="@this"
+								style="width: 175px;" />
+
+							<p:commandButton id="btnReporteUsuarios" ajax="true"
+								immediate="true" icon="ui-icon-note" value="Reporte Usuarios"
+								disabled="#{!usr.generarReporteUsuarios}"
+								title="Genera un reporte de todos los usuarios almacenados en el sistema"
+								onclick="document.getElementById('formConsultarUsu:cmdLinkReporte').click();PrimeFaces.widgets['widget_formConsultarUsu_btnReporteUsuarios'].disable();"
+								oncomplete="PrimeFaces.widgets['widget_formConsultarUsu_btnReporteUsuarios'].enable();"
+								process="@this" style="width: 175px;">
+								<h:commandLink id="cmdLinkReporte" immediate="true"
+									value="ejecutarReporte" style="display:none;"
+									action="#{xxcofidiUsuarioTabHome.lanzarReporteUsuarios()}" />
+							</p:commandButton>
+
+							<p:commandButton id="btnCancelar" ajax="true"
+								icon="ui-icon-power" value="Cancelar" title="Regresa al menú"
+								actionListener="#{xxcofidiUsuarioTabHome.limpiarInstancias()}"
+								action="/Pantallas/Menu.seam" process="@this"
+								style="width: 175px;" />
+
+						</h:panelGrid>
+					</p:panel>
+				</p:panelGrid>
+
+			</h:form>
+		</p:panel>
+
+	</ui:define>
+
+</ui:composition>

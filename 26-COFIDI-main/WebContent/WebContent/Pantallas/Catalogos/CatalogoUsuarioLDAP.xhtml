@@ -1,0 +1,222 @@
+<!DOCTYPE composition PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<ui:composition xmlns="http://www.w3.org/1999/xhtml"
+	xmlns:s="http://jboss.org/schema/seam/taglib"
+	xmlns:ui="http://java.sun.com/jsf/facelets"
+	xmlns:f="http://java.sun.com/jsf/core"
+	xmlns:h="http://java.sun.com/jsf/html"
+	xmlns:rich="http://richfaces.org/rich"
+	xmlns:p="http://primefaces.org/ui" xmlns:a="http://richfaces.org/a4j"
+	template="/layout/templateSesion.xhtml">
+
+	<ui:define name="body">
+
+		<link type="text/css" rel="stylesheet"
+			href="#{request.contextPath}/themes/css/CssGeneral.css" />
+		<script type="text/javascript"
+			src="#{request.contextPath}/themes/javascript/JsGeneral.js" />
+
+		<p:breadCrumb>
+			<p:menuitem value="Menú" url="/Pantallas/Menu.seam" />
+			<p:menuitem value="Menú" url="/Pantallas/Menu.seam" />
+			<p:menuitem value="Administración de Catálogos"
+				url="/Pantallas/Catalogos/AdmonCats.seam" />
+		</p:breadCrumb>
+
+		<h:form id="formTablaUsuariosLDAP">
+			<p:growl id="growl" showDetail="false" globalOnly="true" life="3000" />
+			<p:blockUI trigger="btnDesbloquear" id="blockUICargando"
+				block="@form" widgetVar="wvBlockUICargando">Procesando...<br />
+				<p:graphicImage value="/img/loading.gif" />
+			</p:blockUI>
+
+			<p:panel id="pnlCatalogoUsuariosLDAP"
+				header="Catálogo de usuarios del directorio activo">
+
+				<p:panelGrid id="pnlGridFiltros">
+
+					<p:row>
+						<p:column styleClass="pnlSinBorde">
+							<p:commandButton id="btnAlta" ajax="true" icon="ui-icon-plus"
+								value="Nuevo" title="Dar de alta un usuario"
+								update=":formDialog:pnlDialog" process="@this"
+								action="#{xxcofidiUsuarioLdapTabHome.limpiarInstancia()}"
+								onclick="PrimeFaces.widgets['widget_formTablaUsuariosLDAP_btnAlta'].disable();PF('wvDlgAlta').show();"
+								oncomplete="PrimeFaces.widgets['widget_formTablaUsuariosLDAP_btnAlta'].enable();" />
+						</p:column>
+
+						<p:column styleClass="pnlSinBorde">
+							<p:commandButton id="btnDesbloquear" ajax="true"
+								icon="ui-icon-unlocked"
+								value="Desbloquear Usuarios Administradores"
+								title="Desbloquea todos los usuarios administradores"
+								update=":formTablaUsuariosLDAP:growl" process="@this"
+								action="#{xxcofidiUsuarioLdapTabHome.desbloquearAdmins()}"
+								onclick="PrimeFaces.widgets['widget_formTablaUsuariosLDAP_btnDesbloquear'].disable();"
+								oncomplete="PrimeFaces.widgets['widget_formTablaUsuariosLDAP_btnDesbloquear'].enable();" />
+						</p:column>
+					</p:row>
+
+				</p:panelGrid>
+
+				<p:separator style="heigth: 25px;" />
+				<h:outputLabel
+					value="Registros encontrados #{xxcofidiUsuarioLdapTabHome.modeloConsUsuarioLDAP.rowCount}" />
+
+				<p:dataTable id="dataTableUsuariosLDAP" var="usu"
+					value="#{xxcofidiUsuarioLdapTabHome.modeloConsUsuarioLDAP}"
+					scrollable="true" scrollHeight="300" scrollWidth="none"
+					tableStyle="width:100%" emptyMessage="Sin registros para mostrar"
+					filterEvent="enter" draggableColumns="true"
+					rowKey="#{usu.idUsuarioLdapPk}">
+
+					<p:column sortBy="#{usu.nomUsuarioLdap}" headerText="Usuario"
+						width="50%">
+						<h:outputText value="#{usu.nomUsuarioLdap}" />
+					</p:column>
+
+					<p:column sortBy="#{usu.host}" headerText="Host" width="25%">
+						<h:outputText value="#{usu.host}" />
+					</p:column>
+
+					<p:column sortBy="#{usu.puerto}" headerText="Puerto"
+						style="text-align:center;" width="15%">
+						<h:outputText value="#{usu.puerto}" />
+					</p:column>
+
+					<p:column headerText="Editar" style="text-align:center;" width="5%">
+						<p:commandLink id="btnEditar" immediate="true" ajax="true"
+							title="Editar el registro seleccionado"
+							update=":formDialog:pnlDialog"
+							actionListener="#{xxcofidiUsuarioLdapTabHome.colocaInstancia(usu)}"
+							oncomplete="PF('wvDlgAlta').show();">
+							<p:graphicImage value="/img/editar.png" height="16" width="16" />
+						</p:commandLink>
+					</p:column>
+
+				</p:dataTable>
+
+			</p:panel>
+
+		</h:form>
+
+		<!-- dialogo editar -->
+		<p:dialog header="Usuario LDAP" id="dlgAlta" widgetVar="wvDlgAlta"
+			resizable="false" width="650" height="300" appendTo="@(body)"
+			showEffect="fade" hideEffect="explode" modal="true">
+			<h:form id="formDialog">
+				<p:blockUI id="blockUICargando2" trigger="btnGuardar" block="@form"
+					widgetVar="wvBlockUICargando2">Procesando...<br />
+					<p:graphicImage value="/img/loading.gif" />
+				</p:blockUI>
+				<p:panel id="pnlDialog">
+					<p:panelGrid id="pnlAltaUsuarioLDAP">
+
+						<p:row>
+							<p:column styleClass="pnlSinBorde">Usuario:</p:column>
+							<p:column styleClass="pnlSinBorde">
+								<p:inputText id="txtUsuario" style="width: 175px;"
+									value="#{xxcofidiUsuarioLdapTabHome.instance.nomUsuarioLdap}"
+									title="Usuario" required="true"
+									requiredMessage="El usuario es requerido" maxlength="50" />
+								<p:message for="txtUsuario" />
+							</p:column>
+							<p:column styleClass="pnlSinBorde">Clave:</p:column>
+							<p:column>
+								<p:watermark for="txtClave" value="Clave usuario" />
+								<p:password id="txtClave" style="width: 175px;" redisplay="true"
+									label="Clave" required="true"
+									requiredMessage="Clave es requerida"
+									validatorMessage="Error en la clave"
+									value="#{xxcofidiUsuarioLdapTabHome.clave}"
+									title="Claves del usuario" feedback="false" maxlength="50" />
+								<p:message for="txtClave" />
+							</p:column>
+						</p:row>
+						<p:row>
+							<p:column styleClass="pnlSinBorde">Puerto:</p:column>
+							<p:column styleClass="pnlSinBorde">
+								<p:inputText id="txtPuerto" style="width: 175px;"
+									value="#{xxcofidiUsuarioLdapTabHome.instance.puerto}"
+									title="Puerto" required="true"
+									requiredMessage="El puerto es requerido" maxlength="10" />
+								<p:message for="txtPuerto" />
+							</p:column>
+							<p:column styleClass="pnlSinBorde">Host:</p:column>
+							<p:column styleClass="pnlSinBorde">
+								<p:inputText id="txtHost" style="width: 175px;"
+									value="#{xxcofidiUsuarioLdapTabHome.instance.host}"
+									title="Host" required="true"
+									requiredMessage="El host es requerido" maxlength="50" />
+								<p:message for="txtHost" />
+							</p:column>
+						</p:row>
+						<p:row>
+							<p:column styleClass="pnlSinBorde">Dominio:</p:column>
+							<p:column styleClass="pnlSinBorde">
+								<p:inputText id="txtDominio" style="width: 175px;"
+									value="#{xxcofidiUsuarioLdapTabHome.instance.dominio}"
+									title="Dominio" required="true"
+									requiredMessage="El dominio es requerido" maxlength="50" />
+								<p:message for="txtDominio" />
+							</p:column>
+							<p:column styleClass="pnlSinBorde">Tipo autenticación:</p:column>
+							<p:column styleClass="pnlSinBorde">
+								<p:inputText id="txtTipoAutenticacion" style="width: 175px;"
+									value="#{xxcofidiUsuarioLdapTabHome.instance.tipoAutenticacion}"
+									title="Tipo autenticación" required="true"
+									requiredMessage="El tipo autenticación es requerido"
+									maxlength="50" />
+								<p:message for="txtTipoAutenticacion" />
+							</p:column>
+						</p:row>
+						<p:row>
+							<p:column styleClass="pnlSinBorde">DC1:</p:column>
+							<p:column styleClass="pnlSinBorde">
+								<p:inputText style="width: 175px;"
+									value="#{xxcofidiUsuarioLdapTabHome.instance.dc1}" title="DC1"
+									maxlength="20" />
+							</p:column>
+							<p:column styleClass="pnlSinBorde">DC2:</p:column>
+							<p:column styleClass="pnlSinBorde">
+								<p:inputText style="width: 175px;"
+									value="#{xxcofidiUsuarioLdapTabHome.instance.dc2}" title="DC2"
+									maxlength="20" />
+							</p:column>
+						</p:row>
+						<p:row>
+							<p:column styleClass="pnlSinBorde">DC3:</p:column>
+							<p:column styleClass="pnlSinBorde">
+								<p:inputText style="width: 175px;"
+									value="#{xxcofidiUsuarioLdapTabHome.instance.dc3}" title="DC3"
+									maxlength="20" />
+							</p:column>
+							<p:column styleClass="pnlSinBorde">DC4:</p:column>
+							<p:column styleClass="pnlSinBorde">
+								<p:inputText style="width: 175px;"
+									value="#{xxcofidiUsuarioLdapTabHome.instance.dc4}" title="DC4"
+									maxlength="20" />
+							</p:column>
+						</p:row>
+
+					</p:panelGrid>
+					<br />
+					<h:panelGrid columns="2" cellpadding="0" border="0"
+						style="padding:none;width:100%;text-align:center;">
+						<p:commandButton id="btnGuardar" ajax="true" icon="ui-icon-disk"
+							immediate="false" value="Guardar" title="Guardar el usuario"
+							process="@form"
+							update="@form, :formTablaUsuariosLDAP:pnlCatalogoUsuariosLDAP, :formTablaUsuariosLDAP:growl"
+							action="#{xxcofidiUsuarioLdapTabHome.altaUsuarioLdap()}"
+							onclick="PrimeFaces.widgets['widget_formDialog_btnGuardar'].disable();"
+							oncomplete="PrimeFaces.widgets['widget_formDialog_btnGuardar'].enable();" />
+						<p:commandButton value="Cerrar" immediate="true"
+							onclick="PF('wvDlgAlta').hide();" />
+					</h:panelGrid>
+				</p:panel>
+			</h:form>
+		</p:dialog>
+
+	</ui:define>
+
+</ui:composition>

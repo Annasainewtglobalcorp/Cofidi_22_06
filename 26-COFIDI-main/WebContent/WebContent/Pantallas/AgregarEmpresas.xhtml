@@ -1,0 +1,129 @@
+<!DOCTYPE composition PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<ui:composition xmlns="http://www.w3.org/1999/xhtml"
+	xmlns:s="http://jboss.org/schema/seam/taglib"
+	xmlns:ui="http://java.sun.com/jsf/facelets"
+	xmlns:f="http://java.sun.com/jsf/core"
+	xmlns:h="http://java.sun.com/jsf/html"
+	xmlns:rich="http://richfaces.org/rich"
+	xmlns:p="http://primefaces.org/ui" xmlns:a="http://richfaces.org/a4j"
+	template="/layout/templateSesion.xhtml">
+
+	<ui:define name="body">
+
+		<link type="text/css" rel="stylesheet"
+			href="#{request.contextPath}/themes/css/CssGeneral.css" />
+
+		<p:breadCrumb>
+			<p:menuitem value="Menú" url="/Pantallas/Menu.seam" />
+			<p:menuitem value="Menú" url="/Pantallas/Menu.seam" />
+			<p:menuitem value="Consultar Usuarios"
+				url="/Pantallas/ConsultarUsuarios.seam" />
+			<p:menuitem value="Editar Usuario"
+				url="/Pantallas/EditarUsuarios.seam" />
+		</p:breadCrumb>
+
+		<p:panel id="pnlFiltros" header="Agregar empresas al usuario">
+			<h:form id="formAgregarEmp">
+				<p:growl id="growl" showDetail="false" globalOnly="true" life="3000" />
+				<p:blockUI trigger="btnGuardar, btnCancelar, dataTableOrigenes"
+					id="blockUICargando" block="@form" widgetVar="wvBlockUICargando">Procesando...<br />
+					<p:graphicImage value="/img/loading.gif" />
+				</p:blockUI>
+
+				<p:panel id="pnlAgregarEmp"
+					header="Nombre del Usuario: #{utils.getNombreCompleto(xxcofidiUsuarioTabHome.getInstance())}">
+
+					<p:panelGrid columns="2">
+						<p:panelGrid columns="3">
+							<p:dataTable id="dataTableOrigenes" var="origen"
+								widgetVar="wvDataTableOrigenes"
+								value="#{xxcofidiUsuarioTabHome.modeloOrigen}" scrollable="true"
+								scrollHeight="300" scrollWidth="auto" tableStyle="width:200px;"
+								emptyMessage="Sin registros para mostrar"
+								selection="#{xxcofidiUsuarioTabHome.origenesSelecc}"
+								rowKey="#{origen.idOrigenPk}">
+
+								<f:facet name="header">Origenes: #{xxcofidiUsuarioTabHome.modeloOrigen.rowCount}</f:facet>
+
+								<p:ajax event="rowSelect" process="dataTableOrigenes" delay="50"
+									listener="#{xxcofidiUsuarioTabHome.buscarEmpresas()}"
+									update=":formAgregarEmp:dataTableEmpresas" />
+								<p:ajax event="rowUnselect" process="dataTableOrigenes"
+									delay="50"
+									listener="#{xxcofidiUsuarioTabHome.buscarEmpresas()}"
+									update=":formAgregarEmp:dataTableEmpresas" />
+								<p:ajax event="rowSelectCheckbox" process="dataTableOrigenes"
+									delay="50"
+									listener="#{xxcofidiUsuarioTabHome.buscarEmpresas()}"
+									update=":formAgregarEmp:dataTableEmpresas" />
+								<p:ajax event="rowUnselectCheckbox" process="dataTableOrigenes"
+									delay="50"
+									listener="#{xxcofidiUsuarioTabHome.buscarEmpresas()}"
+									update=":formAgregarEmp:dataTableEmpresas" />
+								<p:ajax event="toggleSelect" process="dataTableOrigenes"
+									delay="50"
+									listener="#{xxcofidiUsuarioTabHome.buscarEmpresas()}"
+									update=":formAgregarEmp:dataTableEmpresas" />
+								<p:column selectionMode="multiple" style="width:18px" />
+
+								<p:column sortBy="#{origen.origen}" headerText="Origenes">
+									<h:outputText id="txtOrigen" value="#{origen.origen}" />
+								</p:column>
+
+							</p:dataTable>
+
+							<p:dataTable id="dataTableEmpresas" var="emp"
+								widgetVar="wvDataTableEmpresas"
+								value="#{xxcofidiUsuarioTabHome.modeloEmpresa}"
+								scrollable="true" scrollHeight="300" scrollWidth="auto"
+								tableStyle="width:510px;"
+								emptyMessage="Sin registros para mostrar"
+								selection="#{xxcofidiUsuarioTabHome.empSelecc}"
+								draggableColumns="true" rowSelectMode="multiple"
+								rowKey="#{emp.idEmpresaPk}">
+
+								<f:facet name="header">Empresas: #{xxcofidiUsuarioTabHome.modeloEmpresa.rowCount}</f:facet>
+
+								<p:column selectionMode="multiple" style="width:18px" />
+
+								<p:column sortBy="#{emp.nomEmpresa}" headerText="Empresas"
+									width="60%">
+									<h:outputText id="txtEmpresa" value="#{emp.nomEmpresa}" />
+								</p:column>
+
+								<p:column sortBy="#{emp.rfc}" headerText="RFC" width="22%"
+									style="text-align:center;">
+									<h:outputText id="txtRfcEmpresa" value="#{emp.rfc}" />
+								</p:column>
+
+							</p:dataTable>
+
+						</p:panelGrid>
+
+						<h:panelGroup>
+							<p:commandButton id="btnGuardar" ajax="true" icon="ui-icon-disk"
+								value="Guardar"
+								action="#{xxcofidiUsuarioTabHome.agregarEmpresasUsuario()}"
+								title="Guarda la información del usuario que ha sido modificada"
+								update="@form" process="@form" style="width: 110px;" />
+							<br />
+							<br />
+
+							<p:commandButton id="btnCancelar" ajax="true"
+								icon="ui-icon-cancel" value="Cancelar"
+								title="Regresa al menú sin realizar ningún cambio"
+								action="/Pantallas/EditarUsuarios.seam"
+								onclick="PF('wvDataTableEmpresas').unselectAllRows();PF('wvDlgAlta').hide();"
+								process="@this" style="width: 110px;" />
+
+						</h:panelGroup>
+					</p:panelGrid>
+				</p:panel>
+
+			</h:form>
+		</p:panel>
+
+	</ui:define>
+
+</ui:composition>

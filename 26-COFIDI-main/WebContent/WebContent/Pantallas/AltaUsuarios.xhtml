@@ -1,0 +1,323 @@
+<!DOCTYPE composition PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<ui:composition xmlns="http://www.w3.org/1999/xhtml"
+	xmlns:s="http://jboss.org/schema/seam/taglib"
+	xmlns:ui="http://java.sun.com/jsf/facelets"
+	xmlns:f="http://java.sun.com/jsf/core"
+	xmlns:h="http://java.sun.com/jsf/html"
+	xmlns:rich="http://richfaces.org/rich"
+	xmlns:p="http://primefaces.org/ui" xmlns:a="http://richfaces.org/a4j"
+	template="/layout/templateSesion.xhtml">
+
+	<ui:define name="body">
+
+		<script language="JavaScript">
+function limpiar() {
+	if (document.getElementById('formAdmonUsu:txtOculto').value == '0') {
+		document.getElementById('formAdmonUsu:txtOculto').value = '1';
+		document.getElementById('formAdmonUsu:userName').value = '';
+		document.getElementById('formAdmonUsu:apMaterno').value = '';
+		document.getElementById('formAdmonUsu:apPaterno').value = '';
+		document.getElementById('formAdmonUsu:contrasenia1').value = '';
+		document.getElementById('formAdmonUsu:contrasenia2').value = '';
+	}
+}
+</script>
+
+		<body onload="limpiar();" />
+
+		<link type="text/css" rel="stylesheet"
+			href="#{request.contextPath}/themes/css/CssGeneral.css" />
+		<script type="text/javascript"
+			src="#{request.contextPath}/themes/javascript/JsGeneral.js" />
+
+		<p:breadCrumb>
+			<p:menuitem value="Menú" url="/Pantallas/Menu.seam" />
+			<p:menuitem value="Menú" url="/Pantallas/Menu.seam" />
+			<p:menuitem value="Consultar Usuarios"
+				url="/Pantallas/ConsultarUsuarios.seam" />
+		</p:breadCrumb>
+
+		<p:panel id="pnlFiltros" header="Alta de Usuarios">
+			<h:form id="formAdmonUsu">
+				<p:inputText id="txtOculto" value="0" style="display:none;" />
+				<p:growl id="growl" showDetail="false" globalOnly="true" life="3000" />
+				<p:blockUI id="blockUICargando" block="@form"
+					trigger="btnModificarPerfil, btnAgregarEmpresas, btnGuardar, btnCancelar"
+					widgetVar="wvBlockUICargando">Procesando...<br />
+					<p:graphicImage value="/img/loading.gif" />
+				</p:blockUI>
+
+				<p:panelGrid id="pnlGridFiltros">
+
+					<p:row>
+						<p:column>ID Usuario:</p:column>
+						<p:column colspan="3">
+							<p:watermark for="userName" value="username" />
+							<p:inputText id="userName" style="width: 380px;" required="true"
+								disabled="#{xxcofidiUsuarioTabHome.xxcofidiUsuarioTabUsuarioPk != null}"
+								requiredMessage="El id de usuario (username) es requerido"
+								autocomplete="off"
+								value="#{xxcofidiUsuarioTabHome.instance.userName}"
+								title="Identificador de usuario (username)" maxlength="50" />
+							<p:message for="userName" />
+						</p:column>
+					</p:row>
+
+					<p:row>
+						<p:column>Tipo:</p:column>
+						<p:column colspan="3">
+							<p:selectOneMenu id="listaTipoUsuarioAlta" rendered="true"
+								requiredMessage="El tipo de usuario es requerido"
+								style="width: 305px;"
+								value="#{xxcofidiUsuarioTabHome.dto.tipoUsuario}">
+								<f:selectItem itemLabel="DIRECTORIO ACTIVO" itemValue="#{true}" />
+								<f:selectItem itemLabel="DIRECTORIO COFIDI" itemValue="#{false}" />
+							</p:selectOneMenu>
+							<p:message for="listaTipoUsuarioAlta" />
+						</p:column>
+					</p:row>
+
+					<p:row>
+						<p:column>Nombre:</p:column>
+						<p:column colspan="3">
+							<p:inputText id="nombre" style="width: 380px;" required="true"
+								requiredMessage="El nombre del es requerido" autocomplete="off"
+								value="#{xxcofidiUsuarioTabHome.instance.nomUsuario}"
+								title="Nombre(s) del usuario" maxlength="255" />
+							<p:message for="nombre" />
+						</p:column>
+					</p:row>
+
+					<p:row>
+						<p:column>Apellido Paterno:</p:column>
+						<p:column colspan="3">
+							<p:inputText id="apPaterno" style="width: 380px;" required="true"
+								requiredMessage="El apellido paterno es requerido"
+								autocomplete="off"
+								value="#{xxcofidiUsuarioTabHome.instance.apPaterno}"
+								title="Apellido paterno del usuario" maxlength="255" />
+							<p:message for="apPaterno" />
+						</p:column>
+					</p:row>
+
+					<p:row>
+						<p:column>Apellido Materno:</p:column>
+						<p:column colspan="3">
+							<p:inputText id="apMaterno" style="width: 380px;" required="true"
+								requiredMessage="El apellido materno  es requerido"
+								autocomplete="off"
+								value="#{xxcofidiUsuarioTabHome.instance.apMaterno}"
+								title="Apellido materno del usuario" maxlength="255" />
+							<p:message for="apMaterno" />
+						</p:column>
+					</p:row>
+
+					<p:row>
+						<p:column>Contraseña:</p:column>
+						<p:column>
+							<p:watermark for="contrasenia1" value="Contraseña" />
+							<p:password id="contrasenia1" style="width: 380px;"
+								redisplay="true" label="Contraseña" required="true"
+								requiredMessage="La contraseña es requerida" autocomplete="off"
+								match="contrasenia2"
+								validatorMessage="Las contraseñas no coinciden"
+								value="#{xxcofidiUsuarioTabHome.dto.contrasenia1}"
+								title="Contraseña del usuario" feedback="true"
+								weakLabel="Contraseña Insegura (No válida)"
+								goodLabel="Contraseña Normal (No válida)"
+								strongLabel="Contraseña Segura (Válida)" maxlength="50" />
+							<p:message for="contrasenia1" />
+						</p:column>
+					</p:row>
+
+					<p:row>
+						<p:column>Confirmar Contraseña:</p:column>
+						<p:column>
+							<p:watermark for="contrasenia2" value="Reescriba la contraseña" />
+							<p:password id="contrasenia2" style="width: 380px;"
+								redisplay="true" label="Confirmar contraseña" required="true"
+								requiredMessage="Confirmar contraseña es requerida"
+								autocomplete="off"
+								validatorMessage="Error en confirmar contraseña"
+								value="#{xxcofidiUsuarioTabHome.dto.contrasenia2}"
+								title="Confirmar la contraseña del usuario" feedback="true"
+								weakLabel="Contraseña Insegura (No válida)"
+								goodLabel="Contraseña Normal (No válida)"
+								strongLabel="Contraseña Segura (Válida)" maxlength="50" />
+							<p:message for="contrasenia2" />
+						</p:column>
+					</p:row>
+
+					<p:row>
+						<p:column>Puesto:</p:column>
+						<p:column colspan="3">
+							<p:inputText id="puesto" style="width: 380px;" required="true"
+								requiredMessage="El puesto es requerido"
+								value="#{xxcofidiUsuarioTabHome.instance.puesto}"
+								title="Puesto actual del usuario" maxlength="255" />
+							<p:message for="puesto" />
+						</p:column>
+					</p:row>
+
+					<p:row>
+						<p:column>Correo Electrónico:</p:column>
+						<p:column colspan="3">
+							<p:watermark for="correoElectronico"
+								value="correo@televisa.com.mx" />
+							<p:inputText id="correoElectronico" style="width: 380px;"
+								required="true"
+								requiredMessage="El correo electrónico es requerido"
+								validatorMessage="#{constantes.getMsgErrorMail()}"
+								value="#{xxcofidiUsuarioTabHome.instance.correoElectronico}"
+								title="Correo Electrónico del usuario (e-mail)" maxlength="255" />
+							<p:message for="correoElectronico" />
+						</p:column>
+					</p:row>
+
+					<p:row>
+						<p:column>Estado:</p:column>
+						<p:column>
+							<p:selectOneMenu id="listaEstados" immediate="true"
+								value="#{xxcofidiEstadoCtTabHome.xxcofidiEstadoCtTabIdEstadoPk}">
+								<f:selectItems value="#{listaEstados}" var="sts"
+									itemLabel="#{sts.estado}" itemValue="#{sts.idEstadoPk}" />
+							</p:selectOneMenu>
+						</p:column>
+						<p:column colspan="2">
+							<p:commandButton id="btnModificarPerfil" ajax="true"
+								disabled="#{xxcofidiUsuarioTabHome.xxcofidiUsuarioTabUsuarioPk == null}"
+								style="width:180px;" icon="ui-icon-disk"
+								value="Modificar Perfil"
+								title="Abre la pantalla de modificación del perfil del usuario"
+								actionListener="#{xxcofidiUsuarioTabHome.buscarUsuario()}"
+								action="/Pantallas/ModificarPerfil.seam" process="@this" />
+						</p:column>
+					</p:row>
+
+					<p:row>
+						<p:column>Fecha de Vigencia:</p:column>
+						<p:column>
+							<p:calendar style="width: 380px;" id="fechaVigencia"
+								requiredMessage="La fecha de vigencia es requerida para el Rol Auditoría"
+								validatorMessage="Error en la fecha, debe tener el formato dd/MM/yyyy"
+								converterMessage="Error en la fecha, debe tener el formato dd/MM/yyyy"
+								navigator="true" locale="es"
+								required="#{xxcofidiRolCtTabHome.xxcofidiRolCtTabIdRolPk.intValue()==constantes.getRolAuditoria()}"
+								value="#{xxcofidiUsuarioTabHome.instance.fecVigencia}"
+								title="Fecha de vigencia de los usuarios temporales"
+								pattern="dd/MM/yyyy" showOn="button">
+
+							</p:calendar>
+							<p:message for="fechaVigencia" />
+						</p:column>
+						<p:column colspan="2">
+							<p:commandButton id="btnAgregarEmpresas" ajax="true"
+								disabled="#{xxcofidiUsuarioTabHome.xxcofidiUsuarioTabUsuarioPk == null}"
+								style="width:180px;" icon="ui-icon-newwin"
+								value="Agregar Empresas"
+								title="Abre la ventana para agregar y quitar empresas a un usuario"
+								action="#{xxcofidiUsuarioTabHome.leerOrigenesEmpresasSeriesUsuario(xxcofidiUsuarioTabHome.instance)}"
+								process="@this" />
+						</p:column>
+					</p:row>
+
+					<p:row>
+						<p:column>Cambiar contraseña en el siguiente inicio de sesión:</p:column>
+						<p:column colspan="3">
+							<p:selectBooleanCheckbox
+								value="#{xxcofidiUsuarioTabHome.instance.cambiarContrasenia}" />
+						</p:column>
+					</p:row>
+
+					<p:row>
+						<p:column>El usuario puede eliminar registros:</p:column>
+						<p:column colspan="3">
+							<p:selectBooleanCheckbox
+								value="#{xxcofidiUsuarioTabHome.instance.eliminarReg}" />
+						</p:column>
+					</p:row>
+
+					<p:row>
+						<p:column>Comentarios:</p:column>
+						<p:column colspan="3">
+							<p:inputTextarea autoResize="false" style="width:98%"
+								maxlength="255"
+								value="#{xxcofidiUsuarioTabHome.instance.comentarios}" />
+						</p:column>
+					</p:row>
+
+					<p:row>
+						<p:column>Rol:</p:column>
+						<p:column>
+							<p:selectOneMenu id="listaRoles" immediate="true"
+								style="width:300px;"
+								value="#{xxcofidiRolCtTabHome.xxcofidiRolCtTabIdRolPk}">
+								<f:selectItems value="#{listaRoles}" var="rol"
+									itemLabel="#{rol.rol}" itemValue="#{rol.idRolPk}" />
+								<p:ajax event="change" update="fechaVigencia" process="@this"
+									immediate="true" />
+							</p:selectOneMenu>
+						</p:column>
+						<p:column>
+							<p:commandButton id="btnGuardar" ajax="true" icon="ui-icon-disk"
+								value="Guardar" update="@form, :dlgConfirm" process="@form" immediate="false"
+								actionListener="#{xxcofidiUsuarioTabHome.validarTipoUsuario()}"
+								title="Guarda los cambios realizados el usuario"
+								onsuccess="PrimeFaces.widgets['widget_formAdmonUsu_btnGuardar'].enable();"
+								onclick="PrimeFaces.widgets['widget_formAdmonUsu_btnGuardar'].disable();"
+								oncomplete="document.getElementById('formAdmonUsu:btnOculto').click();" />
+
+							<p:commandButton id="btnOculto" ajax="true" widgetVar="wvOculto"
+								style="display:none;" value="Oculto" update="@this"
+								process="@this" immediate="true"
+								onclick="#{facesMessages.currentMessages.isEmpty() ? 'PF(\'wvDlgConfirm\').show();':'PF(\'wvDlgConfirm\').hide();'}" />
+						</p:column>
+						<p:column>
+							<p:commandButton id="btnCancelar" ajax="true"
+								icon="ui-icon-power" value="Cancelar"
+								title="Regresa al menú sin guardar ningún cambio"
+								actionListener="#{xxcofidiUsuarioTabHome.limpiarInstancias()}"
+								action="/Pantallas/ConsultarUsuarios.seam" process="@this" />
+						</p:column>
+					</p:row>
+
+				</p:panelGrid>
+
+				<h:panelGrid columns="6" border="0"
+					style="font-family: 'Times New Roman'">
+					<h:outputLabel
+						title="Fecha de creación del registro en formato dd/MM/yyyy"
+						value="Creado el: " />
+					<h:outputLabel style="font-weight: bold;"
+						title="Fecha de creación del registro en formato dd/MM/yyyy"
+						value="#{utils.formatearFecha(xxcofidiUsuarioTabHome.instance.fecCreacion,3)}" />
+
+					<h:outputLabel
+						value="&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;" />
+
+					<h:outputLabel
+						title="Fecha de la última modificación del registro en formato dd/MM/yyyy"
+						value="Última modificación:" />
+					<h:outputLabel style="font-weight: bold;"
+						title="Fecha de la última modificación del registro en formato dd/MM/yyyy"
+						value="#{utils.formatearFecha(xxcofidiUsuarioTabHome.instance.fecUltimaModificacion,3)}" />
+				</h:panelGrid>
+
+			</h:form>
+		</p:panel>
+
+		<!-- Dialogo De confirmacion -->
+		<p:dialog header="Confirmación Alta" id="dlgConfirm"
+			widgetVar="wvDlgConfirm" resizable="true" width="350" height="110"
+			appendTo="@(body)" showEffect="fade" hideEffect="explode"
+			modal="true" visible="false" closeOnEscape="true" closable="true"
+			dynamic="true">
+
+			<ui:include src="/Pantallas/popups/ConfirmAltaUsuario.xhtml" />
+
+		</p:dialog>
+
+	</ui:define>
+
+</ui:composition>

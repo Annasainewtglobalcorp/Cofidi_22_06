@@ -1,0 +1,35 @@
+<ui:composition xmlns="http://www.w3.org/1999/xhtml"
+	xmlns:s="http://jboss.org/schema/seam/taglib"
+	xmlns:ui="http://java.sun.com/jsf/facelets"
+	xmlns:f="http://java.sun.com/jsf/core"
+	xmlns:h="http://java.sun.com/jsf/html"
+	xmlns:rich="http://richfaces.org/rich"
+	xmlns:p="http://primefaces.org/ui">
+
+	<h:form>
+		<p:growl id="messages" globalOnly="true" />
+		<h:graphicImage value="/img/logoTelevisa.jpg" />
+		<p:menubar style="border:0">
+			<f:facet name="options">
+				<h:outputText id="menuWelcomeId" style="font-weight: bold"
+					value="#{utils.getNombreCompleto(usr)}#{'  |  '}"
+					rendered="#{identity.loggedIn}" icon="ui-icon-extlink" />
+				<s:link view="/login.xhtml" value=" ACCESO" style="color:black"
+					action="#{identity.logout}"
+					rendered="#{not identity.loggedIn and !(usr.xxcofidiRolCtTab.idRolPk==constantes.getRolAdminSistema() or usr.xxcofidiRolCtTab.idRolPk==constantes.getRolAdminUsuario())}"
+					propagation="none" />
+				<s:link style="color:black" action="#{identity.logout}"
+					value="  SALIR"
+					rendered="#{identity.loggedIn and !(usr.xxcofidiRolCtTab.idRolPk==constantes.getRolAdminSistema() or usr.xxcofidiRolCtTab.idRolPk==constantes.getRolAdminUsuario())}" />
+
+				<s:link view="/admin/loginAdmin.xhtml" value=" ACCESO"
+					style="color:black" action="#{identity.logout}"
+					rendered="#{not identity.loggedIn and (usr.xxcofidiRolCtTab.idRolPk==constantes.getRolAdminSistema() or usr.xxcofidiRolCtTab.idRolPk==constantes.getRolAdminUsuario())}"
+					propagation="none" />
+				<s:link style="color:black" action="#{identity.logout}"
+					view="/admin/loginAdmin.xhtml" value="  SALIR"
+					rendered="#{identity.loggedIn and (usr.xxcofidiRolCtTab.idRolPk==constantes.getRolAdminSistema() or usr.xxcofidiRolCtTab.idRolPk==constantes.getRolAdminUsuario())}" />
+			</f:facet>
+		</p:menubar>
+	</h:form>
+</ui:composition>

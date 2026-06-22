@@ -1,0 +1,698 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="generico" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="218d4ca0-3c4e-48d5-bcea-1b956d5928ed">
+	<property name="ireport.zoom" value="1.8150000000000004"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="407"/>
+	<parameter name="SUBREPORT_DIR" class="java.lang.String" isForPrompting="false">
+		<defaultValueExpression><![CDATA["subreporte_generico.jasper"]]></defaultValueExpression>
+	</parameter>
+	<queryString>
+		<![CDATA[]]>
+	</queryString>
+	<field name="class" class="java.lang.Class">
+		<fieldDescription><![CDATA[class]]></fieldDescription>
+	</field>
+	<field name="paConceptos" class="java.util.List">
+		<fieldDescription><![CDATA[paConceptos]]></fieldDescription>
+	</field>
+	<field name="psCadenaOriginalCertificado" class="java.lang.String">
+		<fieldDescription><![CDATA[psCadenaOriginalCertificado]]></fieldDescription>
+	</field>
+	<field name="psCertificadoSat" class="java.lang.String">
+		<fieldDescription><![CDATA[psCertificadoSat]]></fieldDescription>
+	</field>
+	<field name="psClaveCliente" class="java.lang.String">
+		<fieldDescription><![CDATA[psClaveCliente]]></fieldDescription>
+	</field>
+	<field name="psClienteCalle" class="java.lang.String">
+		<fieldDescription><![CDATA[psClienteCalle]]></fieldDescription>
+	</field>
+	<field name="psClienteCiudad" class="java.lang.String">
+		<fieldDescription><![CDATA[psClienteCiudad]]></fieldDescription>
+	</field>
+	<field name="psClienteCodigoPostal" class="java.lang.String">
+		<fieldDescription><![CDATA[psClienteCodigoPostal]]></fieldDescription>
+	</field>
+	<field name="psClienteColonia" class="java.lang.String">
+		<fieldDescription><![CDATA[psClienteColonia]]></fieldDescription>
+	</field>
+	<field name="psClienteDelegacion" class="java.lang.String">
+		<fieldDescription><![CDATA[psClienteDelegacion]]></fieldDescription>
+	</field>
+	<field name="psClienteEstado" class="java.lang.String">
+		<fieldDescription><![CDATA[psClienteEstado]]></fieldDescription>
+	</field>
+	<field name="psClienteMetodoPago" class="java.lang.String">
+		<fieldDescription><![CDATA[psClienteMetodoPago]]></fieldDescription>
+	</field>
+	<field name="psClienteNombre" class="java.lang.String">
+		<fieldDescription><![CDATA[psClienteNombre]]></fieldDescription>
+	</field>
+	<field name="psClienteNumeroCuentaPago" class="java.lang.String">
+		<fieldDescription><![CDATA[psClienteNumeroCuentaPago]]></fieldDescription>
+	</field>
+	<field name="psClienteNumeroExterior" class="java.lang.String">
+		<fieldDescription><![CDATA[psClienteNumeroExterior]]></fieldDescription>
+	</field>
+	<field name="psClienteNumeroInterior" class="java.lang.String">
+		<fieldDescription><![CDATA[psClienteNumeroInterior]]></fieldDescription>
+	</field>
+	<field name="psClienteRegimenFiscal" class="java.lang.String">
+		<fieldDescription><![CDATA[psClienteRegimenFiscal]]></fieldDescription>
+	</field>
+	<field name="psClienteRfc" class="java.lang.String">
+		<fieldDescription><![CDATA[psClienteRfc]]></fieldDescription>
+	</field>
+	<field name="psCompaniaEquivalente" class="java.lang.String">
+		<fieldDescription><![CDATA[psCompaniaEquivalente]]></fieldDescription>
+	</field>
+	<field name="psDireccion" class="java.lang.String">
+		<fieldDescription><![CDATA[psDireccion]]></fieldDescription>
+	</field>
+	<field name="psEncabezado" class="java.lang.String">
+		<fieldDescription><![CDATA[psEncabezado]]></fieldDescription>
+	</field>
+	<field name="psFechaCertificadoCFDI" class="java.lang.String">
+		<fieldDescription><![CDATA[psFechaCertificadoCFDI]]></fieldDescription>
+	</field>
+	<field name="psFechaEmision" class="java.lang.String">
+		<fieldDescription><![CDATA[psFechaEmision]]></fieldDescription>
+	</field>
+	<field name="psFolioFiscal" class="java.lang.String">
+		<fieldDescription><![CDATA[psFolioFiscal]]></fieldDescription>
+	</field>
+	<field name="psImporteIva" class="java.lang.String">
+		<fieldDescription><![CDATA[psImporteIva]]></fieldDescription>
+	</field>
+	<field name="psImporteSubtotal" class="java.lang.String">
+		<fieldDescription><![CDATA[psImporteSubtotal]]></fieldDescription>
+	</field>
+	<field name="psImporteTotal" class="java.lang.String">
+		<fieldDescription><![CDATA[psImporteTotal]]></fieldDescription>
+	</field>
+	<field name="psImporteTotalLetra" class="java.lang.String">
+		<fieldDescription><![CDATA[psImporteTotalLetra]]></fieldDescription>
+	</field>
+	<field name="psLugarExpedicion" class="java.lang.String">
+		<fieldDescription><![CDATA[psLugarExpedicion]]></fieldDescription>
+	</field>
+	<field name="psNumeroCertificadoDigital" class="java.lang.String">
+		<fieldDescription><![CDATA[psNumeroCertificadoDigital]]></fieldDescription>
+	</field>
+	<field name="psNumeroFatura" class="java.lang.String">
+		<fieldDescription><![CDATA[psNumeroFatura]]></fieldDescription>
+	</field>
+	<field name="psRfc" class="java.lang.String">
+		<fieldDescription><![CDATA[psRfc]]></fieldDescription>
+	</field>
+	<field name="psSelloDigitalEmisor" class="java.lang.String">
+		<fieldDescription><![CDATA[psSelloDigitalEmisor]]></fieldDescription>
+	</field>
+	<field name="psSelloDigitalSat" class="java.lang.String">
+		<fieldDescription><![CDATA[psSelloDigitalSat]]></fieldDescription>
+	</field>
+	<field name="psSerie" class="java.lang.String">
+		<fieldDescription><![CDATA[psSerie]]></fieldDescription>
+	</field>
+	<field name="psTasaImpuesto" class="java.lang.String">
+		<fieldDescription><![CDATA[psTasaImpuesto]]></fieldDescription>
+	</field>
+	<field name="psDescripcionTipoComprobante" class="java.lang.String">
+		<fieldDescription><![CDATA[psDescripcionTipoComprobante]]></fieldDescription>
+	</field>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="79" splitType="Stretch">
+			<textField isBlankWhenNull="true">
+				<reportElement uuid="5904569a-daae-4831-8a87-9addbf1546ae" x="151" y="30" width="276" height="22"/>
+				<textElement textAlignment="Justified">
+					<font size="8"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{psDireccion}]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="true">
+				<reportElement uuid="9e6459a3-c13c-4cbb-9bec-8c3ea0543d12" x="151" y="52" width="276" height="15"/>
+				<textElement textAlignment="Justified">
+					<font size="8"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{psRfc}]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="true">
+				<reportElement uuid="9f48def3-8bb0-422c-b39b-b2bc17acd5b8" x="151" y="0" width="276" height="20"/>
+				<textElement>
+					<font size="14"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{psEncabezado}]]></textFieldExpression>
+			</textField>
+		</band>
+	</title>
+	<pageHeader>
+		<band height="39" splitType="Stretch">
+			<staticText>
+				<reportElement uuid="a256856b-7b90-4661-87fb-90471b97333b" x="491" y="0" width="64" height="20"/>
+				<textElement/>
+				<text><![CDATA[FACTURA]]></text>
+			</staticText>
+			<textField>
+				<reportElement uuid="ca1b6e4f-144d-4ca6-bde2-fbd67ec9cc3c" x="436" y="19" width="80" height="20"/>
+				<textElement textAlignment="Right">
+					<font size="8"/>
+				</textElement>
+				<textFieldExpression><![CDATA["Página "+$V{PAGE_NUMBER}+" of"]]></textFieldExpression>
+			</textField>
+			<textField evaluationTime="Report">
+				<reportElement uuid="edf78471-c614-4dcb-9990-12f52c4338c2" x="516" y="19" width="39" height="20"/>
+				<textElement>
+					<font size="8"/>
+				</textElement>
+				<textFieldExpression><![CDATA[" " + $V{PAGE_NUMBER}]]></textFieldExpression>
+			</textField>
+		</band>
+	</pageHeader>
+	<columnHeader>
+		<band splitType="Stretch"/>
+	</columnHeader>
+	<detail>
+		<band height="250" splitType="Stretch">
+			<frame>
+				<reportElement uuid="5e976328-8b14-4b9b-9c9f-d0e128a7932a" mode="Opaque" x="0" y="144" width="555" height="18" backcolor="#CCCCCC"/>
+			</frame>
+			<frame>
+				<reportElement uuid="55d9f6cb-6acd-4411-a870-9da9e5a654fc" mode="Opaque" x="0" y="108" width="555" height="18" backcolor="#CCCCCC"/>
+			</frame>
+			<frame>
+				<reportElement uuid="3435c7e2-b49b-4ec3-9a65-6b584a3e144a" mode="Opaque" x="0" y="70" width="555" height="20" backcolor="#CCCCCC"/>
+				<textField isBlankWhenNull="true">
+					<reportElement uuid="b4d2d751-3637-4f49-8e0e-5d47a2d8a5d9" x="78" y="0" width="259" height="20"/>
+					<textElement/>
+					<textFieldExpression><![CDATA[$F{psClienteNombre}]]></textFieldExpression>
+				</textField>
+				<textField isBlankWhenNull="true">
+					<reportElement uuid="b77764e5-32df-43c2-b3ab-02943ae45ef7" x="427" y="0" width="128" height="20"/>
+					<textElement/>
+					<textFieldExpression><![CDATA[$F{psClienteRfc}]]></textFieldExpression>
+				</textField>
+			</frame>
+			<staticText>
+				<reportElement uuid="13df6ae9-63dd-45a2-a564-1e70f31011af" mode="Opaque" x="0" y="32" width="125" height="18" backcolor="#CCCCCC"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="8" isBold="true"/>
+				</textElement>
+				<text><![CDATA[NO. DE CERTIFICADO DIGITAL]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="d40c68e7-b67f-4860-a5be-b35dfc784800" mode="Opaque" x="125" y="32" width="91" height="18" backcolor="#CCCCCC"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="8" isBold="true"/>
+				</textElement>
+				<text><![CDATA[CLAVE DEL CLIENTE]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="51452dae-4162-4ad4-b3a5-269a87158f57" mode="Opaque" x="261" y="32" width="76" height="18" backcolor="#CCCCCC"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="8" isBold="true"/>
+				</textElement>
+				<text><![CDATA[FACTURA No.]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="9a3c7892-74d2-4214-b4fb-b0694031cc49" mode="Opaque" x="216" y="32" width="45" height="18" backcolor="#CCCCCC"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="8" isBold="true"/>
+				</textElement>
+				<text><![CDATA[SERIE]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="5d6b463f-f438-4e78-8917-e621886daa3b" mode="Opaque" x="337" y="32" width="90" height="18" backcolor="#CCCCCC"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="8" isBold="true"/>
+				</textElement>
+				<text><![CDATA[FECHA DE EMISIÓN]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="34202314-3350-4a89-82b9-2faec8094426" mode="Opaque" x="427" y="32" width="128" height="18" backcolor="#CCCCCC"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="8" isBold="true"/>
+				</textElement>
+				<text><![CDATA[FOLIO FISCAL]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="1db555f6-60f2-490f-acd6-4673b416fd2d" mode="Opaque" x="337" y="72" width="90" height="18" backcolor="#CCCCCC"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="8" isBold="true"/>
+				</textElement>
+				<text><![CDATA[R.F.C.:]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="4dcb61da-983e-4a84-9ae1-6dff55923949" mode="Opaque" x="0" y="70" width="78" height="20" backcolor="#CCCCCC"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="8" isBold="true"/>
+				</textElement>
+				<text><![CDATA[CLIENTE:]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="07aa0b6c-cb4e-4e96-89f0-3aed51280334" mode="Transparent" x="0" y="90" width="78" height="18" backcolor="#CCCCCC"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="8" isBold="true"/>
+				</textElement>
+				<text><![CDATA[CALLE:]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="0ab9aadd-f094-4fed-bfeb-aee47e793109" mode="Opaque" x="0" y="108" width="78" height="18" backcolor="#CCCCCC"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="8" isBold="true"/>
+				</textElement>
+				<text><![CDATA[COLONIA:]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="e11fbb64-5cab-44d9-887d-45bb20f450cd" mode="Transparent" x="0" y="126" width="78" height="18" backcolor="#CCCCCC"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="8" isBold="true"/>
+				</textElement>
+				<text><![CDATA[CIUDAD:]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="6f60a5f6-4be3-4522-b4d9-7d3160e993b6" mode="Transparent" x="216" y="126" width="99" height="18" backcolor="#CCCCCC"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="8" isBold="true"/>
+				</textElement>
+				<text><![CDATA[ESTADO:]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="e0ee416d-c5ce-4da5-b75a-df0ce61d15e4" mode="Opaque" x="216" y="108" width="99" height="18" backcolor="#CCCCCC"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="8" isBold="true"/>
+				</textElement>
+				<text><![CDATA[DELEGEACIÓN O MPO.:]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="9fff555e-1d82-4645-bf72-cc9f7b2accc3" mode="Transparent" x="216" y="90" width="99" height="18" backcolor="#CCCCCC"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="8" isBold="true"/>
+				</textElement>
+				<text><![CDATA[NÚMERO EXTERIOR:]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="ca64300f-28aa-4d2e-a2b5-c232b5b366b3" mode="Transparent" x="427" y="126" width="53" height="18" backcolor="#CCCCCC"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="8" isBold="true"/>
+				</textElement>
+				<text><![CDATA[C.P.:]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="65fc235e-9366-4ec0-ace1-c12742aefc97" mode="Transparent" x="390" y="90" width="90" height="18" backcolor="#CCCCCC"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="8" isBold="true"/>
+				</textElement>
+				<text><![CDATA[NÚMERO INTERIOR:]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="3af6a9c9-52c8-4ac5-a86b-96d84c65ca6a" mode="Opaque" x="0" y="144" width="78" height="18" backcolor="#CCCCCC"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="8" isBold="true"/>
+				</textElement>
+				<text><![CDATA[MÉTODO DE PAGO]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="b8b8c156-788f-47bb-80df-809f5495b6f6" mode="Transparent" x="0" y="161" width="78" height="18" backcolor="#CCCCCC"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="8" isBold="true"/>
+				</textElement>
+				<text><![CDATA[RÉGIMEN FISCAL]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="a16106e7-f3da-40cd-acdd-31fc477e4219" mode="Opaque" x="261" y="143" width="129" height="18" backcolor="#CCCCCC"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="8" isBold="true"/>
+				</textElement>
+				<text><![CDATA[NÚMERO DE CUENTA DE PAGO]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="06b7c063-2040-43cf-8fd3-271d35caac02" mode="Opaque" x="151" y="196" width="253" height="18" backcolor="#CCCCCC"/>
+				<box>
+					<topPen lineWidth="1.0"/>
+					<rightPen lineWidth="1.0"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="8" isBold="true"/>
+				</textElement>
+				<text><![CDATA[CONCEPTO]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="3da3ca15-554e-47af-9e1e-18e5ae27a21f" mode="Opaque" x="480" y="196" width="75" height="18" backcolor="#CCCCCC"/>
+				<box>
+					<topPen lineWidth="1.0"/>
+					<rightPen lineWidth="1.0"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="8" isBold="true"/>
+				</textElement>
+				<text><![CDATA[IMPORTE]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="cddb132e-c475-471d-9b1f-b769009291ff" mode="Opaque" x="0" y="196" width="59" height="18" backcolor="#CCCCCC"/>
+				<box>
+					<topPen lineWidth="1.0"/>
+					<leftPen lineWidth="1.0"/>
+					<rightPen lineWidth="1.0"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="8" isBold="true"/>
+				</textElement>
+				<text><![CDATA[CANTIDAD]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="7ae631f8-3e08-4c69-9b56-6d5fc127f980" mode="Opaque" x="404" y="196" width="76" height="18" backcolor="#CCCCCC"/>
+				<box>
+					<topPen lineWidth="1.0"/>
+					<leftPen lineWidth="1.0"/>
+					<rightPen lineWidth="1.0"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="8" isBold="true"/>
+				</textElement>
+				<text><![CDATA[PRECIO UNIT.]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="bc277d73-8360-43b3-917f-1868409cb6b7" mode="Opaque" x="59" y="196" width="92" height="18" backcolor="#CCCCCC"/>
+				<box>
+					<topPen lineWidth="1.0"/>
+					<rightPen lineWidth="1.0"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="8" isBold="true"/>
+				</textElement>
+				<text><![CDATA[UNIDAD]]></text>
+			</staticText>
+			<textField isBlankWhenNull="true">
+				<reportElement uuid="ad947e43-5ca1-47e1-82d4-281886110eda" x="0" y="50" width="125" height="20"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$F{psNumeroCertificadoDigital}]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="true">
+				<reportElement uuid="da8b52c2-bc56-43a7-9a1e-8aebd3576079" x="125" y="50" width="91" height="20"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$F{psClaveCliente}]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="true">
+				<reportElement uuid="acb995e3-78c6-4850-bf04-ee7dc6935bce" x="216" y="50" width="45" height="20"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$F{psSerie}]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="true">
+				<reportElement uuid="07acb69a-dfdf-4f5d-b1b0-22a1ea2d4924" x="260" y="50" width="77" height="20"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$F{psNumeroFatura}]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="true">
+				<reportElement uuid="60a8619c-838c-4370-9e33-9c7d028b6a8a" x="337" y="50" width="90" height="20"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$F{psFechaEmision}]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="true">
+				<reportElement uuid="693218bf-b503-452c-9f99-6b957279b05c" x="427" y="50" width="128" height="20"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$F{psFolioFiscal}]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="true">
+				<reportElement uuid="74d9f171-7103-4986-bdcc-52fcb2f05bf0" x="78" y="90" width="138" height="18"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$F{psClienteCalle}]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="true">
+				<reportElement uuid="8c6a28db-877f-45fa-9f6c-5d0bae81a5c3" x="314" y="90" width="76" height="18"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$F{psClienteNumeroExterior}]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="true">
+				<reportElement uuid="ce587b28-e562-4dc4-9360-a819b8e7b258" x="480" y="90" width="75" height="18"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$F{psClienteNumeroInterior}]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="true">
+				<reportElement uuid="dcad5727-8d1b-454f-a12b-f4166a6276c1" x="78" y="108" width="138" height="18"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$F{psClienteColonia}]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="true">
+				<reportElement uuid="6e3f6ab2-7c65-494b-a582-936782092b89" x="314" y="108" width="241" height="18"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$F{psClienteDelegacion}]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="true">
+				<reportElement uuid="a9698c31-5356-4124-952c-0b5f77c32cde" x="78" y="126" width="138" height="18"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$F{psClienteCiudad}]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="true">
+				<reportElement uuid="71539a68-22f6-4fdc-96ee-36fb5637e712" x="314" y="126" width="114" height="17"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$F{psClienteEstado}]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="true">
+				<reportElement uuid="215cf4c8-6d69-45af-a687-56600c35b1a1" x="480" y="126" width="75" height="17"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$F{psClienteCodigoPostal}]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="true">
+				<reportElement uuid="d0c96f1f-9cea-47ce-b8f6-d87271621b13" x="78" y="144" width="182" height="17"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$F{psClienteMetodoPago}]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="true">
+				<reportElement uuid="2c7a0252-7260-435c-a7f5-9a770f3770a4" x="390" y="144" width="165" height="18"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$F{psClienteNumeroCuentaPago}]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="true">
+				<reportElement uuid="5c51f664-f5df-4f0c-9fa4-7cb07f5555f6" x="78" y="162" width="312" height="17"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$F{psClienteRegimenFiscal}]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="true">
+				<reportElement uuid="16868c81-bf61-477f-bd99-f4eef249898d" x="2" y="0" width="448" height="32"/>
+				<textElement>
+					<font size="8"/>
+				</textElement>
+				<textFieldExpression><![CDATA["Lugar de Expedición: "+$F{psLugarExpedicion}]]></textFieldExpression>
+			</textField>
+			<subreport>
+				<reportElement uuid="ab5585c9-02c7-4836-a7fc-0f69d446b206" stretchType="RelativeToTallestObject" x="0" y="214" width="555" height="36"/>
+				<dataSourceExpression><![CDATA[new net.sf.jasperreports.engine.data.JRBeanCollectionDataSource($F{paConceptos})]]></dataSourceExpression>
+				<subreportExpression><![CDATA["subreporte_generico.jasper"]]></subreportExpression>
+			</subreport>
+		</band>
+		<band height="350">
+			<frame>
+				<reportElement uuid="ee228ae1-6e32-4201-9254-0abcaaa4733c" mode="Opaque" x="0" y="0" width="555" height="54" backcolor="#CCCCCC"/>
+				<box>
+					<topPen lineWidth="1.0"/>
+					<leftPen lineWidth="1.0"/>
+					<bottomPen lineWidth="1.0"/>
+					<rightPen lineWidth="1.0"/>
+				</box>
+				<textField isBlankWhenNull="true">
+					<reportElement uuid="c0696f5f-615a-483c-ad57-825cc7328b24" x="125" y="34" width="279" height="20"/>
+					<textElement/>
+					<textFieldExpression><![CDATA[$F{psImporteTotalLetra}]]></textFieldExpression>
+				</textField>
+				<textField isBlankWhenNull="true">
+					<reportElement uuid="0584e0d7-b157-4a30-8194-d9948f8d76bd" x="491" y="18" width="64" height="18"/>
+					<textElement/>
+					<textFieldExpression><![CDATA[$F{psImporteIva}]]></textFieldExpression>
+				</textField>
+				<textField isBlankWhenNull="true">
+					<reportElement uuid="93e73a42-b272-4029-bd77-4ba6319dbafb" x="491" y="36" width="64" height="18"/>
+					<textElement/>
+					<textFieldExpression><![CDATA[$F{psImporteTotal}]]></textFieldExpression>
+				</textField>
+				<textField isBlankWhenNull="true">
+					<reportElement uuid="1ed6a1fc-338c-4b38-9951-e3f9c986d18c" x="125" y="16" width="279" height="20"/>
+					<textElement/>
+					<textFieldExpression><![CDATA[$F{psCompaniaEquivalente}]]></textFieldExpression>
+				</textField>
+				<staticText>
+					<reportElement uuid="98873f46-fa38-4755-8ce8-8a8a19586834" mode="Opaque" x="5" y="18" width="78" height="18" backcolor="#CCCCCC"/>
+					<textElement textAlignment="Center" verticalAlignment="Middle">
+						<font size="8" isBold="true"/>
+					</textElement>
+					<text><![CDATA[CIA. EQUIVALENTE]]></text>
+				</staticText>
+				<staticText>
+					<reportElement uuid="0d9281ec-d8e0-4796-8cc6-48f2223958ae" mode="Opaque" x="2" y="36" width="123" height="18" backcolor="#CCCCCC"/>
+					<textElement textAlignment="Center" verticalAlignment="Middle">
+						<font size="8" isBold="true"/>
+					</textElement>
+					<text><![CDATA[IMPORTE TOTAL CON LETRA]]></text>
+				</staticText>
+				<staticText>
+					<reportElement uuid="09d0d1c6-cf2e-4366-ba78-e4c65b08780e" mode="Opaque" x="404" y="36" width="76" height="18" backcolor="#CCCCCC"/>
+					<box>
+						<leftPen lineWidth="1.0"/>
+						<bottomPen lineWidth="1.0"/>
+						<rightPen lineWidth="1.0"/>
+					</box>
+					<textElement textAlignment="Right" verticalAlignment="Middle">
+						<font size="8" isBold="true"/>
+					</textElement>
+					<text><![CDATA[TOTAL]]></text>
+				</staticText>
+				<staticText>
+					<reportElement uuid="c3c24a39-b6a7-43e9-b96f-911fc4be16ad" mode="Opaque" x="404" y="0" width="76" height="18" backcolor="#CCCCCC"/>
+					<box>
+						<topPen lineWidth="1.0"/>
+						<leftPen lineWidth="1.0"/>
+						<rightPen lineWidth="1.0"/>
+					</box>
+					<textElement textAlignment="Right" verticalAlignment="Middle">
+						<font size="8" isBold="true"/>
+					</textElement>
+					<text><![CDATA[SUB-TOTAL]]></text>
+				</staticText>
+				<textField isBlankWhenNull="true">
+					<reportElement uuid="d989a234-84f0-40db-a32c-09ce7cd5a9e6" mode="Opaque" x="404" y="18" width="76" height="18" backcolor="#FFFFFF"/>
+					<box>
+						<leftPen lineWidth="1.0"/>
+						<rightPen lineWidth="1.0"/>
+					</box>
+					<textElement textAlignment="Right" verticalAlignment="Middle" markup="none">
+						<font size="8" isBold="true"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{psTasaImpuesto}]]></textFieldExpression>
+				</textField>
+				<textField isBlankWhenNull="true">
+					<reportElement uuid="f9ec6876-9f91-4d77-8fa9-8325df6e9f6a" x="491" y="0" width="64" height="18"/>
+					<textElement/>
+					<textFieldExpression><![CDATA[$F{psImporteSubtotal}]]></textFieldExpression>
+				</textField>
+			</frame>
+			<frame>
+				<reportElement uuid="7f33a03c-094d-4d25-a4a5-4f13979851ec" x="1" y="56" width="554" height="162"/>
+				<box>
+					<topPen lineWidth="1.0"/>
+					<leftPen lineWidth="1.0"/>
+					<bottomPen lineWidth="1.0"/>
+					<rightPen lineWidth="1.0"/>
+				</box>
+				<textField isBlankWhenNull="true">
+					<reportElement uuid="6ad73e21-e310-42c4-aac3-de1a1ca7e98e" positionType="FixRelativeToBottom" x="82" y="142" width="181" height="12"/>
+					<textElement>
+						<font size="8"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{psFolioFiscal}]]></textFieldExpression>
+				</textField>
+				<textField isBlankWhenNull="true">
+					<reportElement uuid="b4c7b0c0-b201-4ff8-9194-7fb5f7c75d33" positionType="FixRelativeToBottom" x="5" y="55" width="538" height="27"/>
+					<textElement>
+						<font size="9"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{psSelloDigitalEmisor}]]></textFieldExpression>
+				</textField>
+				<textField isBlankWhenNull="true">
+					<reportElement uuid="b7ba39aa-30e3-4b36-a8c1-05ff54ad42e2" positionType="FixRelativeToBottom" x="5" y="94" width="538" height="20"/>
+					<textElement>
+						<font size="9"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{psSelloDigitalSat}]]></textFieldExpression>
+				</textField>
+				<textField isBlankWhenNull="true">
+					<reportElement uuid="0014f08f-adb1-488c-ac46-9df6132412c3" positionType="FixRelativeToBottom" x="413" y="130" width="141" height="12"/>
+					<textElement>
+						<font size="8"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{psFechaCertificadoCFDI}]]></textFieldExpression>
+				</textField>
+				<textField isBlankWhenNull="true">
+					<reportElement uuid="1fa22283-9562-46fa-b5c2-9e442f619512" positionType="FixRelativeToBottom" x="83" y="130" width="180" height="12"/>
+					<textElement>
+						<font size="8"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{psCertificadoSat}]]></textFieldExpression>
+				</textField>
+				<textField isStretchWithOverflow="true" isBlankWhenNull="true">
+					<reportElement uuid="5a5ff7e8-0fd9-4d34-9dd4-258c78968a84" x="5" y="14" width="538" height="29"/>
+					<textElement>
+						<font size="7"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{psCadenaOriginalCertificado}]]></textFieldExpression>
+				</textField>
+				<staticText>
+					<reportElement uuid="f0bc5e12-2ed4-4f1c-b69f-37f9de121c2f" x="5" y="2" width="258" height="12"/>
+					<textElement>
+						<font size="8" isBold="true"/>
+					</textElement>
+					<text><![CDATA[Cadena original del complemento de certificación digital del SAT]]></text>
+				</staticText>
+				<staticText>
+					<reportElement uuid="502d7351-abd3-45c8-a2f6-53fa5359d9ca" positionType="FixRelativeToBottom" x="4" y="43" width="258" height="12"/>
+					<textElement>
+						<font size="8" isBold="true"/>
+					</textElement>
+					<text><![CDATA[Sello digital emisor]]></text>
+				</staticText>
+				<staticText>
+					<reportElement uuid="d9e74540-ef57-45b6-a059-546adb7c0f0d" positionType="FixRelativeToBottom" x="5" y="82" width="258" height="12"/>
+					<textElement>
+						<font size="8" isBold="true"/>
+					</textElement>
+					<text><![CDATA[Sello digital SAT]]></text>
+				</staticText>
+				<staticText>
+					<reportElement uuid="090e6bb5-623a-4202-a013-a87b1827f9d2" positionType="FixRelativeToBottom" x="5" y="118" width="77" height="12"/>
+					<textElement>
+						<font size="8" isBold="true"/>
+					</textElement>
+					<text><![CDATA[DATOS TIMBRADO]]></text>
+				</staticText>
+				<staticText>
+					<reportElement uuid="392cad87-8dc8-4e62-b317-7b592fdf4cb1" positionType="FixRelativeToBottom" x="5" y="130" width="77" height="12"/>
+					<textElement>
+						<font size="8" isBold="true"/>
+					</textElement>
+					<text><![CDATA[Certificado SAT]]></text>
+				</staticText>
+				<staticText>
+					<reportElement uuid="83a9b12b-7bfe-4c63-9c62-0ffd97a3312c" positionType="FixRelativeToBottom" x="5" y="142" width="77" height="12"/>
+					<textElement>
+						<font size="8" isBold="true"/>
+					</textElement>
+					<text><![CDATA[Fólio fiscal]]></text>
+				</staticText>
+				<staticText>
+					<reportElement uuid="b1c35418-ab8a-4c2f-90d1-b371ba166db0" positionType="FixRelativeToBottom" x="336" y="130" width="77" height="12">
+						<printWhenExpression><![CDATA[$F{psFechaCertificadoCFDI} != null]]></printWhenExpression>
+					</reportElement>
+					<textElement>
+						<font size="8" isBold="true"/>
+					</textElement>
+					<text><![CDATA[F. certif. CFDI]]></text>
+				</staticText>
+			</frame>
+		</band>
+	</detail>
+	<columnFooter>
+		<band splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band height="20" splitType="Stretch">
+			<staticText>
+				<reportElement uuid="74960e61-5091-4b37-8d8d-aeacffb81021" x="0" y="0" width="151" height="20"/>
+				<textElement>
+					<font size="8"/>
+				</textElement>
+				<text><![CDATA[PAGO EN UNA SOLA EXHIBICION]]></text>
+			</staticText>
+			<textField isBlankWhenNull="true">
+				<reportElement uuid="692b3374-d15c-4a18-908d-53df011c3203" x="248" y="0" width="307" height="20"/>
+				<textElement markup="none">
+					<font size="8"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{psDescripcionTipoComprobante}]]></textFieldExpression>
+			</textField>
+		</band>
+	</pageFooter>
+	<summary>
+		<band splitType="Stretch"/>
+	</summary>
+</jasperReport>

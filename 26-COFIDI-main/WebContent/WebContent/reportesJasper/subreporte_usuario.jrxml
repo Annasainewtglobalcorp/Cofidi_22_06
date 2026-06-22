@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="subreporte_generico" pageWidth="600" pageHeight="842" whenNoDataType="NoDataSection" columnWidth="600" leftMargin="0" rightMargin="0" topMargin="0" bottomMargin="10" uuid="2b783191-9136-45be-ba64-a5a917c6cb97">
+	<property name="ireport.zoom" value="1.5"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="0"/>
+	<queryString>
+		<![CDATA[]]>
+	</queryString>
+	<field name="xxcofidiEmpresaCtTab" class="mx.com.televisa.cofidi.entity.XxcofidiEmpresaCtTab">
+		<fieldDescription><![CDATA[xxcofidiEmpresaCtTab]]></fieldDescription>
+	</field>
+	<columnHeader>
+		<band height="20">
+			<staticText>
+				<reportElement uuid="5f44dfaf-746f-4e99-8dc2-d6c8c6e666ce" mode="Opaque" x="0" y="0" width="372" height="20" isPrintInFirstWholeBand="true" backcolor="#CCCCCC"/>
+				<box>
+					<topPen lineWidth="0.75"/>
+					<leftPen lineWidth="0.75"/>
+					<bottomPen lineWidth="0.75"/>
+					<rightPen lineWidth="0.75"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="8" isBold="true"/>
+				</textElement>
+				<text><![CDATA[NOMBRE EMPRESA]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="cafdecad-da17-44f9-8f5a-2804d6a18ff8" mode="Opaque" x="372" y="0" width="120" height="20" isPrintInFirstWholeBand="true" backcolor="#CCCCCC"/>
+				<box>
+					<topPen lineWidth="0.75"/>
+					<leftPen lineWidth="0.75"/>
+					<bottomPen lineWidth="0.75"/>
+					<rightPen lineWidth="0.75"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="8" isBold="true"/>
+				</textElement>
+				<text><![CDATA[RFC]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="af05c571-a177-4758-8ec9-8714c321a6b1" mode="Opaque" x="492" y="0" width="108" height="20" isPrintInFirstWholeBand="true" backcolor="#CCCCCC"/>
+				<box>
+					<topPen lineWidth="0.75"/>
+					<leftPen lineWidth="0.75"/>
+					<bottomPen lineWidth="0.75"/>
+					<rightPen lineWidth="0.75"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="8" isBold="true"/>
+				</textElement>
+				<text><![CDATA[CODIGO COMPANIA]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="18">
+			<textField>
+				<reportElement uuid="7dbf6f1a-596b-42cb-8639-b65fea42bb80" stretchType="RelativeToTallestObject" x="0" y="0" width="372" height="18"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$F{xxcofidiEmpresaCtTab}.getNomEmpresa()]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement uuid="c9ce5b75-6979-407b-b301-504d8f53c543" stretchType="RelativeToTallestObject" x="492" y="0" width="108" height="18"/>
+				<textElement textAlignment="Center"/>
+				<textFieldExpression><![CDATA[$F{xxcofidiEmpresaCtTab}.getCodCia()]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement uuid="77807e69-dd1d-4316-9973-f0f38173b625" stretchType="RelativeToTallestObject" x="372" y="0" width="120" height="18"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$F{xxcofidiEmpresaCtTab}.getRfc()]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<noData>
+		<band height="18">
+			<staticText>
+				<reportElement uuid="d9cc0bfc-6836-4734-9a7f-5bc61d2b7990" stretchType="RelativeToTallestObject" mode="Opaque" x="0" y="0" width="600" height="18" isPrintInFirstWholeBand="true" backcolor="#CCCCCC"/>
+				<box leftPadding="10">
+					<topPen lineWidth="0.75"/>
+					<leftPen lineWidth="0.75"/>
+					<bottomPen lineWidth="0.75"/>
+					<rightPen lineWidth="0.75"/>
+				</box>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font size="8" isBold="false"/>
+				</textElement>
+				<text><![CDATA[SIN EMPRESAS ASIGNADAS]]></text>
+			</staticText>
+		</band>
+	</noData>
+</jasperReport>

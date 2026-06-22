@@ -1,0 +1,42 @@
+<ui:composition xmlns="http://www.w3.org/1999/xhtml"
+	xmlns:s="http://jboss.org/schema/seam/taglib"
+	xmlns:h="http://java.sun.com/jsf/html"
+	xmlns:f="http://java.sun.com/jsf/core"
+	xmlns:ui="http://java.sun.com/jsf/facelets"
+	xmlns:p="http://primefaces.org/ui" xmlns:a="http://richfaces.org/a4j">
+
+	<h:form id="formDialog">
+		<p:growl id="growl" showDetail="false" globalOnly="true" life="3000" />
+		<p:blockUI id="blockUICargando2" trigger="btnAceptar" block="@form"
+			widgetVar="wvBlockUICargando2">Procesando...<br />
+			<p:graphicImage value="/img/loading.gif" />
+		</p:blockUI>
+		<p:panel id="pnlDialog">
+			<p:panelGrid id="pnlConfirmAltaUsuario">
+				<p:outputLabel
+					rendered="#{xxcofidiUsuarioTabHome.instance.tipoUsuario}"
+					value="El usuario se dara de alta como tipo COFIDI" />
+				<p:outputLabel
+					rendered="#{!xxcofidiUsuarioTabHome.instance.tipoUsuario}"
+					value="El usuario se dara de alta como tipo LDAP" />
+
+			</p:panelGrid>
+			<br />
+
+			<p:panelGrid columns="2">
+				<p:commandButton id="btnAceptar" ajax="true" icon="ui-icon-disk"
+					immediate="false" value="Aceptar" title="Guardar el usuario"
+					process="@form" style="width:120px"
+					update="@form, formDialog:growl"
+					action="#{xxcofidiUsuarioTabHome.altaUsuario()}"
+					onclick="PrimeFaces.widgets['widget_formDialog_btnAceptar'].disable();"
+					oncomplete="PrimeFaces.widgets['widget_formDialog_btnAceptar'].enable();" />
+
+				<p:commandButton value="Cerrar" immediate="true" style="width:120px"
+					icon="ui-icon-cancel" onclick="PF('dlgConfirm').hide();" />
+
+			</p:panelGrid>
+
+		</p:panel>
+	</h:form>
+</ui:composition>

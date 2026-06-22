@@ -1,0 +1,95 @@
+<!DOCTYPE composition PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<ui:composition xmlns="http://www.w3.org/1999/xhtml"
+	xmlns:s="http://jboss.org/schema/seam/taglib"
+	xmlns:ui="http://java.sun.com/jsf/facelets"
+	xmlns:f="http://java.sun.com/jsf/core"
+	xmlns:h="http://java.sun.com/jsf/html"
+	xmlns:rich="http://richfaces.org/rich"
+	xmlns:p="http://primefaces.org/ui" xmlns:a="http://richfaces.org/a4j"
+	template="/layout/templateSesion.xhtml">
+
+	<ui:define name="body">
+
+		<p:panel id="pnlFiltros" header="Cambio de contraseña de usuarios">
+			<h:form id="formCambioContrasUsu">
+				<p:growl id="growl" showDetail="false" globalOnly="true" life="3000" />
+				<p:blockUI id="blockUICargando" block="@form"
+					trigger="btnGuardar, btnCancelar" widgetVar="wvBlockUICargando">Procesando...<br />
+					<p:graphicImage value="/img/loading.gif" />
+				</p:blockUI>
+
+				<p:panelGrid id="pnlGridFiltros" style="width: 600px;">
+
+					<p:row>
+						<p:column>Constrasenia actual:</p:column>
+						<p:column>
+							<p:watermark for="idContraseniaActual" value="Contraseña Actual" />
+							<p:password id="idContraseniaActual" style="width: 350px;"
+								redisplay="true" label="Confirmar contraseña" required="true"
+								requiredMessage="Contraseña Actual es requerida"
+								validatorMessage="Error en la contraseña actual"
+								value="#{xxcofidiUsuarioTabHome.dto.contraseniaActual}"
+								title="Contraseña actual del usuario" feedback="false"
+								maxlength="50" />
+							<p:message for="idContraseniaActual" />
+						</p:column>
+					</p:row>
+
+					<p:row>
+						<p:column>Contraseña Nueva:</p:column>
+						<p:column>
+							<p:watermark for="contrasenia1" value="Contraseña Nueva" />
+							<p:password id="contrasenia1" style="width: 350px;"
+								redisplay="true" label="Contraseña" required="true"
+								requiredMessage="La contraseña es requerida"
+								match="contrasenia2"
+								validatorMessage="Las contraseñas no coinciden"
+								value="#{xxcofidiUsuarioTabHome.dto.contrasenia1}"
+								title="Contraseña del usuario" feedback="true"
+								weakLabel="Contraseña Insegura (No válida)"
+								goodLabel="Contraseña Normal (No válida)"
+								strongLabel="Contraseña Segura (Válida)" maxlength="50" />
+							<p:message for="contrasenia1" />
+						</p:column>
+					</p:row>
+
+					<p:row>
+						<p:column>Confirmar Contraseña:</p:column>
+						<p:column>
+							<p:watermark for="contrasenia2" value="Reescriba la contraseña" />
+							<p:password id="contrasenia2" style="width: 350px;"
+								redisplay="true" label="Confirmar contraseña" required="true"
+								requiredMessage="Confirmar contraseña es requerida"
+								validatorMessage="Error en confirmar contraseña"
+								value="#{xxcofidiUsuarioTabHome.dto.contrasenia2}"
+								title="Confirmar la contraseña del usuario" feedback="true"
+								weakLabel="Contraseña Insegura (No válida)"
+								goodLabel="Contraseña Normal (No válida)"
+								strongLabel="Contraseña Segura (Válida)" maxlength="50" />
+							<p:message for="contrasenia2" />
+						</p:column>
+					</p:row>
+				</p:panelGrid>
+
+				<p:panelGrid id="pnlBotones" columns="3"
+					style="width: 600px; text-align:center;">
+					<h:inputHidden value="vacio" required="false" />
+					<p:commandButton id="btnGuardar" ajax="true" icon="ui-icon-disk"
+						value="Guardar"
+						action="#{xxcofidiUsuarioTabHome.cambiarContraseniaUsuario(usr)}"
+						title="Guarda la nueva contraseña del usuario" process="@form"
+						update="@form" />
+					<p:commandButton id="btnCancelar" ajax="true" icon="ui-icon-power"
+						value="Cancelar" title="Regresa al menú sin guardar ningún cambio"
+						action="/Pantallas/Menu.seam" process="@this"
+						actionListener="#{identity.logout}"
+						rendered="#{identity.loggedIn}" />
+				</p:panelGrid>
+
+			</h:form>
+		</p:panel>
+
+	</ui:define>
+
+</ui:composition>

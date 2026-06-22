@@ -1,0 +1,31 @@
+<!DOCTYPE composition PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<ui:composition xmlns="http://www.w3.org/1999/xhtml"
+	xmlns:s="http://jboss.org/schema/seam/taglib"
+	xmlns:ui="http://java.sun.com/jsf/facelets"
+	xmlns:f="http://java.sun.com/jsf/core"
+	xmlns:h="http://java.sun.com/jsf/html"
+	xmlns:rich="http://richfaces.org/rich"
+	xmlns:p="http://primefaces.org/ui" xmlns:a="http://richfaces.org/a4j"
+	template="/layout/templateSesion.xhtml">
+
+	<ui:define name="body">
+
+		<body
+			onload="document.getElementById('carga_inicial2:btnProcesar').click();" />
+
+		<h:form id="carga_inicial2">
+
+			<h:outputLabel value="Ejecundo la carga Inicial..." />
+			
+			<img src="img/iconos/loading19.gif" />
+
+			<p:commandLink id="btnProcesar" ajax="false"
+				value="Procesar la Carga Inicial" style="display:none;"
+				action="#{cargas.cargaInicialFile()}" />
+
+		</h:form>
+
+	</ui:define>
+
+</ui:composition>

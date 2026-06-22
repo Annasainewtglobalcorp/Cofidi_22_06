@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="subreporte_generico33" pageWidth="554" pageHeight="842" whenNoDataType="AllSectionsNoDetail" columnWidth="554" leftMargin="0" rightMargin="0" topMargin="0" bottomMargin="0" uuid="2b783191-9136-45be-ba64-a5a917c6cb97">
+	<property name="ireport.zoom" value="2.9230756500000017"/>
+	<property name="ireport.x" value="333"/>
+	<property name="ireport.y" value="0"/>
+	<queryString>
+		<![CDATA[]]>
+	</queryString>
+	<field name="class" class="java.lang.Class">
+		<fieldDescription><![CDATA[class]]></fieldDescription>
+	</field>
+	<field name="psCantidad" class="java.lang.String">
+		<fieldDescription><![CDATA[psCantidad]]></fieldDescription>
+	</field>
+	<field name="psDescripcion" class="java.lang.String">
+		<fieldDescription><![CDATA[psDescripcion]]></fieldDescription>
+	</field>
+	<field name="psImporte" class="java.lang.String">
+		<fieldDescription><![CDATA[psImporte]]></fieldDescription>
+	</field>
+	<field name="psPrecioUnitario" class="java.lang.String">
+		<fieldDescription><![CDATA[psPrecioUnitario]]></fieldDescription>
+	</field>
+	<field name="psUnidad" class="java.lang.String">
+		<fieldDescription><![CDATA[psUnidad]]></fieldDescription>
+	</field>
+	<field name="psClave" class="java.lang.String"/>
+	<field name="psClaveProductoServicio" class="java.lang.String"/>
+	<field name="psClaveUnidad" class="java.lang.String"/>
+	<field name="psMaterial" class="java.lang.String"/>
+	<field name="psPedimento" class="java.lang.String"/>
+	<detail>
+		<band height="20" splitType="Stretch">
+			<textField isBlankWhenNull="true">
+				<reportElement uuid="7dbf6f1a-596b-42cb-8639-b65fea42bb80" x="378" y="0" width="52" height="20"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$F{psCantidad}]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="true">
+				<reportElement uuid="fe86ed39-632a-48cd-ad61-3eedc77ba608" x="192" y="0" width="134" height="20"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$F{psDescripcion}]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="true">
+				<reportElement uuid="c9ce5b75-6979-407b-b301-504d8f53c543" x="486" y="0" width="67" height="20"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$F{psImporte}]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="true">
+				<reportElement uuid="91506739-bd6d-4fed-8c1f-e41bccc45134" x="431" y="0" width="54" height="20"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$F{psPrecioUnitario}]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="true">
+				<reportElement uuid="77807e69-dd1d-4316-9973-f0f38173b625" x="96" y="0" width="41" height="20"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$F{psUnidad}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement uuid="2ac5efa9-a8ab-4f84-bc2b-80bc9e47aadd" x="0" y="0" width="46" height="20"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$F{psClaveProductoServicio}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement uuid="ee7eb5d1-36b2-4bea-a406-6ea50d0d9324" x="47" y="0" width="49" height="20"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$F{psClaveUnidad}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement uuid="d8177e2d-f21c-410e-a379-2b52724fa2f6" x="137" y="0" width="55" height="20"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$F{psMaterial}]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="true">
+				<reportElement uuid="06451ff4-f662-4cfc-8c00-c354653df0c2" x="326" y="0" width="52" height="20"/>
+				<textElement markup="html"/>
+				<textFieldExpression><![CDATA[$F{psPedimento}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+</jasperReport>

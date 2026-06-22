@@ -1,0 +1,121 @@
+<!DOCTYPE composition PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<ui:composition xmlns="http://www.w3.org/1999/xhtml"
+	xmlns:s="http://jboss.org/schema/seam/taglib"
+	xmlns:ui="http://java.sun.com/jsf/facelets"
+	xmlns:f="http://java.sun.com/jsf/core"
+	xmlns:h="http://java.sun.com/jsf/html"
+	xmlns:rich="http://richfaces.org/rich"
+	xmlns:p="http://primefaces.org/ui" xmlns:a="http://richfaces.org/a4j"
+	template="/layout/templateSesion.xhtml">
+
+	<ui:define name="body">
+
+		<link type="text/css" rel="stylesheet"
+			href="#{request.contextPath}/themes/css/CssGeneral.css" />
+		<script type="text/javascript"
+			src="#{request.contextPath}/themes/javascript/JsGeneral.js" />
+
+		<p:breadCrumb>
+			<p:menuitem value="Menú" url="/Pantallas/Menu.seam" />
+			<p:menuitem value="Menú" url="/Pantallas/Menu.seam" />
+			<p:menuitem value="Administración de Cátalogos"
+				url="/Pantallas/Catalogos/AdmonCats.seam" />
+		</p:breadCrumb>
+
+
+		<h:form id="formTablaParametros">
+			<p:growl id="growl" showDetail="false" globalOnly="true" life="3000" />
+			<p:blockUI id="blockUICargando3" block="@form"
+				widgetVar="wvBlockUICargando3">Procesando...<br />
+				<p:graphicImage value="/img/loading.gif" />
+			</p:blockUI>
+
+			<p:panel id="pnlCatalogoParametros" header="Catálogo de Parámetros">
+
+				<p:dataTable id="dataTableParametros" var="para"
+					value="#{xxcofidiParametroCtTabHome.modeloConsParametro}"
+					scrollable="true" scrollHeight="300" scrollWidth="auto"
+					tableStyle="width:100%" emptyMessage="Sin registros para mostrar"
+					filterEvent="enter" draggableColumns="true"
+					rowKey="#{para.idParametroPk}">
+
+					<p:column sortBy="#{para.valor}" headerText="Valor"
+						filterMatchMode="contains">
+						<h:outputText value="#{para.valor}" />
+					</p:column>
+					<p:column sortBy="#{para.des}" headerText="Descripción"
+						filterMatchMode="contains">
+						<h:outputText value="#{para.desParametro}" />
+					</p:column>
+					<p:column headerText="Editar" style="width:55px">
+						<p:commandLink id="btnEditar" immediate="true" ajax="true"
+							title="Editar el registro seleccionado"
+							update=":formDialog:pnlDialog"
+							actionListener="#{xxcofidiParametroCtTabHome.setInstance(para)}"
+							oncomplete="PF('wvDlgEditar').show();">
+							<p:graphicImage value="/img/editar.png" height="16" width="16" />
+						</p:commandLink>
+					</p:column>
+
+				</p:dataTable>
+
+			</p:panel>
+
+		</h:form>
+
+		<!-- dialogo editar -->
+		<p:dialog header="Edición de Parámetros" id="dlgEditar"
+			widgetVar="wvDlgEditar" resizable="false" width="700" height="350"
+			appendTo="@(body)" showEffect="fade" hideEffect="explode"
+			modal="true">
+			<h:form id="formDialog">
+				<p:blockUI id="blockUICargando2" trigger="btnGuardar" block="@form"
+					widgetVar="wvBlockUICargando2">Procesando...<br />
+					<p:graphicImage value="/img/loading.gif" />
+				</p:blockUI>
+				<p:panel id="pnlDialog">
+					<p:panelGrid id="pnlEditarParametro" style="width:100%">
+
+						<p:row>
+							<p:column styleClass="pnlSinBorde">Valor:</p:column>
+							<p:column styleClass="pnlSinBorde">
+								<p:inputTextarea id="txtValor"
+									value="#{xxcofidiParametroCtTabHome.instance.valor}"
+									style="width:100%" title="Valor del Parámetro" required="true"
+									requiredMessage="El valor es requerido" autoResize="false"
+									maxlength="255" />
+								<p:message for="txtValor" />
+							</p:column>
+						</p:row>
+						<p:row>
+							<p:column styleClass="pnlSinBorde">Descripción:</p:column>
+							<p:column styleClass="pnlSinBorde">
+								<p:inputTextarea
+									value="#{xxcofidiParametroCtTabHome.instance.desParametro}"
+									style="width:100%" title="Descripción del Parámetro"
+									autoResize="false" maxlength="255" />
+							</p:column>
+						</p:row>
+
+					</p:panelGrid>
+					<br />
+					<h:panelGrid columns="2" cellpadding="0" border="0"
+						style="padding:none;width:100%;text-align:center;">
+						<p:commandButton id="btnGuardar" ajax="true" icon="ui-icon-disk"
+							immediate="false" value="Guardar" title="Editar el parámetro"
+							process="@form"
+							update="@form, :formTablaParametros:pnlCatalogoParametros, :formTablaParametros:growl"
+							action="#{xxcofidiParametroCtTabHome.editarParametro()}"
+							onclick="PrimeFaces.widgets['widget_formDialog_btnGuardar'].disable();"
+							oncomplete="PrimeFaces.widgets['widget_formDialog_btnGuardar'].enable();" />
+						<p:commandButton value="Cerrar" immediate="true"
+							onclick="PF('wvDlgEditar').hide();" />
+					</h:panelGrid>
+				</p:panel>
+			</h:form>
+		</p:dialog>
+
+	</ui:define>
+
+</ui:composition>

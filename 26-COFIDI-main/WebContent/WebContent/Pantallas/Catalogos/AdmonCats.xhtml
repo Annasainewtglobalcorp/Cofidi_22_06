@@ -1,0 +1,124 @@
+<!DOCTYPE composition PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<ui:composition xmlns="http://www.w3.org/1999/xhtml"
+	xmlns:s="http://jboss.org/schema/seam/taglib"
+	xmlns:ui="http://java.sun.com/jsf/facelets"
+	xmlns:f="http://java.sun.com/jsf/core"
+	xmlns:h="http://java.sun.com/jsf/html"
+	xmlns:rich="http://richfaces.org/rich"
+	xmlns:p="http://primefaces.org/ui" xmlns:a="http://richfaces.org/a4j"
+	template="/layout/templateSesion.xhtml">
+
+	<ui:define name="body">
+
+		<link type="text/css" rel="stylesheet"
+			href="#{request.contextPath}/themes/css/CssGeneral.css" />
+		<script type="text/javascript"
+			src="#{request.contextPath}/themes/javascript/JsGeneral.js" />
+
+		<p:breadCrumb>
+			<p:menuitem value="Menú" url="/Pantallas/Menu.seam" />
+			<p:menuitem value="Menú" url="/Pantallas/Menu.seam" />
+		</p:breadCrumb>
+
+		<h:form id="formAdmonCat">
+			<p:blockUI id="blockUICargando3" block="@form"
+				widgetVar="wvBlockUICargando3">Procesando...<br />
+				<p:graphicImage value="/img/loading.gif" />
+			</p:blockUI>
+			<p:panel id="pnlCatalogoSeries" header="Administración de Catálogos">
+				<h:panelGrid columns="4" cellpadding="0"
+					style=" width : 100%; text-align:center; border:none;"
+					cellspacing="0">
+
+					<h:panelGroup>
+						<s:link action="/Pantallas/Catalogos/CatalogoEmpresa.xhtml">
+							<p:graphicImage value="/img/iconos/Empresas.png" style="border:0"
+								title="Empresas. " />
+						</s:link>
+						<br />
+						<h:outputLink value="./CatalogoEmpresa.seam" title="Empresas. ">Empresas</h:outputLink>
+						<p:separator style="heigth: 25px;" />
+					</h:panelGroup>
+
+					<h:panelGroup>
+						<s:link action="/Pantallas/Catalogos/CatalogoSeries.xhtml">
+							<p:graphicImage value="/img/iconos/Series.png" style="border:0"
+								title="Serie " />
+						</s:link>
+						<br />
+						<h:outputLink value="./CatalogoSeries.seam" title="Serie ">Serie</h:outputLink>
+						<p:separator style="heigth: 25px;" />
+					</h:panelGroup>
+
+					<h:panelGroup>
+						<s:link action="/Pantallas/Catalogos/CatalogoPACS.xhtml">
+							<p:graphicImage value="/img/iconos/Packs.png" style="border:0"
+								title="PAC's " />
+						</s:link>
+						<br />
+						<h:outputLink value="./CatalogoPACS.seam" title="PAC's ">PAC's</h:outputLink>
+						<p:separator style="heigth: 25px;" />
+					</h:panelGroup>
+
+					<h:panelGroup>
+						<s:link action="/Pantallas/Catalogos/CatalogoPaginacion.xhtml">
+							<p:graphicImage value="/img/iconos/Paginacion.png"
+								style="border:0" title="Paginación" />
+						</s:link>
+						<br />
+						<h:outputLink value="./CatalogoPaginacion.seam" title="Paginación">Paginación</h:outputLink>
+						<p:separator style="heigth: 25px;" />
+					</h:panelGroup>
+
+
+					<h:panelGroup>
+						<s:link action="/Pantallas/Catalogos/CatalogoOrigenes.xhtml">
+							<p:graphicImage value="/img/iconos/Origenes.png" style="border:0"
+								title="Origenes" />
+						</s:link>
+						<br />
+						<h:outputLink value="./CatalogoOrigenes.seam" title="Origenes">Origenes</h:outputLink>
+					</h:panelGroup>
+
+					<h:panelGroup>
+						<s:link action="/Pantallas/Catalogos/CatalogoParametros.xhtml">
+							<p:graphicImage value="/img/iconos/Parametros.png"
+								style="border:0" title="Parámetros" />
+						</s:link>
+						<br />
+						<h:outputLink value="./CatalogoParametros.seam" title="Parámetros">Parámetros</h:outputLink>
+					</h:panelGroup>
+
+					<h:panelGroup>
+						<s:link action="/Pantallas/Catalogos/CatalogoUsuarioLDAP.xhtml">
+							<p:graphicImage value="/img/iconos/AdminLDAP.png"
+								style="border:0" title="Usuarios del directorios activo" />
+						</s:link>
+						<br />
+						<h:outputLink value="./CatalogoUsuarioLDAP.seam"
+							title="Usuarios del directorios activo">Usuarios LDAP</h:outputLink>
+					</h:panelGroup>
+
+					<h:panelGroup>
+						<s:link action="/Pantallas/Catalogos/CatalogoUsuarioCorreo.xhtml">
+							<p:graphicImage value="/img/iconos/AdminCorreos.png"
+								style="border:0"
+								title="Usuarios para envio de correo electrónico" />
+						</s:link>
+						<br />
+						<h:outputLink value="./CatalogoUsuarioCorreo.seam"
+							title="Usuarios para envio de correo electrónico">Usuarios Correo</h:outputLink>
+					</h:panelGroup>
+
+
+				</h:panelGrid>
+				<p:separator style="heigth: 25px;" />
+
+			</p:panel>
+
+		</h:form>
+
+	</ui:define>
+
+</ui:composition>

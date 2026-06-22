@@ -1,0 +1,99 @@
+<!DOCTYPE composition PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<ui:composition xmlns="http://www.w3.org/1999/xhtml"
+	xmlns:s="http://jboss.org/schema/seam/taglib"
+	xmlns:ui="http://java.sun.com/jsf/facelets"
+	xmlns:f="http://java.sun.com/jsf/core"
+	xmlns:h="http://java.sun.com/jsf/html"
+	xmlns:rich="http://richfaces.org/rich"
+	xmlns:p="http://primefaces.org/ui"
+	template="/layout/templateSesion.xhtml">
+	<ui:define name="body">
+		<style type="text/css">
+.ui-layout-north {
+	z-index: 20 !important;
+	overflow: visible !important;;
+}
+
+.ui-layout-north .ui-layout-unit-content {
+	overflow: visible !important;
+}
+
+.button-width {
+	width: 200px;
+	height: 40px;
+}
+
+.button-color {
+	width: 200px;
+	height: 100px;
+}
+</style>
+		<p:breadCrumb>
+			<p:menuitem value="Menú" url="/Pantallas/Menu.seam" />
+
+		</p:breadCrumb>
+		<p:panel>
+			<f:facet name="header">MENÚ PRINCIPAL</f:facet>
+			<div class="dialog">
+				<h:form style="margin:0px">
+					<h:panelGrid columns="4"
+						style=" width : 100%; text-align:center; border:none;"
+						cellspacing="0">
+
+						<h:panelGroup rendered="#{usr.consultarDocumentos}">
+							<s:link action="/Pantallas/ConsultarFacturas.xhtml">
+								<p:graphicImage value="/img/iconos/busca_reporte.png"
+									style="border:0" title="Consultar Facturas. " />
+							</s:link>
+							<br />
+							<h:outputLink value="./ConsultarFacturas.seam"
+								title="Consultar Facturas. ">
+			  Consultar Facturas</h:outputLink>
+						</h:panelGroup>
+
+
+						<h:panelGroup rendered="#{usr.consultarBitacora}">
+							<s:link action="/Pantallas/ConsultarBitacora.xhtml">
+								<p:graphicImage value="/img/iconos/auditor.png"
+									title="Auditoría."
+									style="border:0" />
+							</s:link>
+							<br />
+							<h:outputLink value="./ConsultarBitacora.seam"
+								title="Auditoría. ">
+				Auditoría</h:outputLink>
+						</h:panelGroup>
+
+
+
+						<h:panelGroup rendered="#{usr.administrarCatalogos}">
+							<s:link action="/Pantallas/Catalogos/AdmonCats.xhtml">
+								<p:graphicImage value="/img/iconos/AdmonCatalogos.png"
+									style="border:0" title="Administración de Catálogos. " />
+							</s:link>
+							<br />
+							<h:outputLink value="./Catalogos/AdmonCats.seam"
+								title="Administración de Catálogos. ">
+			  Administración de Catálogos</h:outputLink>
+						</h:panelGroup>
+
+
+
+						<h:panelGroup rendered="#{usr.consultarUsuarios}">
+							<s:link action="/Pantallas/ConsultarUsuarios.xhtml">
+								<p:graphicImage value="/img/iconos/AdminUsuarios.png"
+									style="border:0" title="Administración de Usuarios. " />
+							</s:link>
+							<br />
+							<h:outputLink value="./ConsultarUsuarios.seam"
+								title="Administración de Usuarios. ">
+			  Administración de Usuarios</h:outputLink>
+						</h:panelGroup>
+
+					</h:panelGrid>
+				</h:form>
+			</div>
+		</p:panel>
+	</ui:define>
+</ui:composition>

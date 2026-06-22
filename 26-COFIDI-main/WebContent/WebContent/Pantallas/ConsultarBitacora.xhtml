@@ -1,0 +1,200 @@
+<!DOCTYPE composition PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<ui:composition xmlns="http://www.w3.org/1999/xhtml"
+	xmlns:s="http://jboss.org/schema/seam/taglib"
+	xmlns:ui="http://java.sun.com/jsf/facelets"
+	xmlns:f="http://java.sun.com/jsf/core"
+	xmlns:h="http://java.sun.com/jsf/html"
+	xmlns:rich="http://richfaces.org/rich"
+	xmlns:p="http://primefaces.org/ui" xmlns:a="http://richfaces.org/a4j"
+	template="/layout/templateSesion.xhtml">
+
+	<ui:define name="body">
+
+		<link type="text/css" rel="stylesheet"
+			href="#{request.contextPath}/themes/css/CssGeneral.css" />
+		<script type="text/javascript"
+			src="#{request.contextPath}/themes/javascript/JsGeneral.js" />
+
+		<p:breadCrumb>
+			<p:menuitem value="Menú" url="/Pantallas/Menu.seam" />
+			<p:menuitem value="Menú" url="/Pantallas/Menu.seam" />
+		</p:breadCrumb>
+
+		<h:form id="formConsultarBitac">
+			<p:growl id="growl" showDetail="false" globalOnly="true" life="3000" />
+			<p:blockUI
+				trigger="btnBuscar, btnReporteUsuarios, btnReporteBitcoraABC"
+				id="blockUICargando" block="@form" widgetVar="wvBlockUICargando">Procesando...<br />
+				<p:graphicImage value="/img/loading.gif" />
+			</p:blockUI>
+
+			<p:panel id="pnlFiltros" header="Consulta de bitácora"
+				toggleable="true">
+
+				<p:panelGrid id="pnlGridFiltros">
+
+					<p:row>
+						<p:column>Id Usuario:</p:column>
+						<p:column>
+							<p:inputText value="#{xxcofidiBitacoraTabHome.dto.idUsuario}"
+								title="Identificador del usuario (username)" maxlength="50" />
+						</p:column>
+					</p:row>
+
+					<p:row>
+						<p:column>Fecha Inicial:</p:column>
+						<p:column>
+							<p:calendar id="fechaInicial" navigator="true" locale="es"
+								required="false"
+								value="#{xxcofidiBitacoraTabHome.dto.fechaInicial}"
+								title="Fecha inicial del evento" pattern="dd/MM/yyyy"
+								showOn="button" />
+							<p:message for="fechaInicial" />
+						</p:column>
+					</p:row>
+
+					<p:row>
+						<p:column>Fecha Final:</p:column>
+						<p:column>
+							<p:calendar id="fechaFinal" navigator="true" locale="es"
+								required="false"
+								value="#{xxcofidiBitacoraTabHome.dto.fechaFinal}"
+								title="Fecha final del evento" pattern="dd/MM/yyyy"
+								showOn="button" />
+							<p:message for="fechaFinal" />
+						</p:column>
+					</p:row>
+
+					<p:row>
+						<p:column>Evento:</p:column>
+						<p:column>
+							<p:selectOneMenu id="eventos" immediate="true" required="false"
+								value="#{xxcofidiBitacoraTabHome.dto.evento}">
+								<f:selectItem itemValue="#{null}" itemLabel="TODOS" />
+								<f:selectItems value="#{constantes.getEventos()}" />
+							</p:selectOneMenu>
+						</p:column>
+					</p:row>
+
+				</p:panelGrid>
+
+				<p:separator style="heigth: 25px;" />
+
+				<h:panelGrid id="pnlBotones" columns="5" border="0" cellspacing="5"
+					cellpadding="2">
+					<p:commandButton id="btnBuscar" ajax="true" icon="ui-icon-search"
+						immediate="false" value="Buscar"
+						title="Realiza la búsqueda de registros en la bitácora del sistema"
+						process="@form"
+						update="growl, :formTablaBitacora:pnlBitacoraMostradas, :formTablaBitacora:pnlDescargar, pnlBotones, pnlFiltros"
+						action="#{xxcofidiBitacoraTabHome.buscarBitacora()}"
+						onclick="PrimeFaces.widgets['widget_formConsultarBitac_btnBuscar'].disable()"
+						oncomplete="PrimeFaces.widgets['widget_formConsultarBitac_btnBuscar'].enable()" />
+
+					<h:panelGroup>
+						<h:panelGrid columns="3" border="0">
+							<p:outputLabel value="Mostrar " />
+							<p:selectOneMenu id="listaPaginas" immediate="true"
+								value="#{xxcofidiBitacoraTabHome.dto.registrosPorPagina}">
+								<f:selectItems value="#{listaPaginas}" var="pag"
+									itemLabel="#{pag.pagina}" itemValue="#{pag.pagina}" />
+							</p:selectOneMenu>
+							<p:outputLabel value=" registros por página" />
+						</h:panelGrid>
+					</h:panelGroup>
+
+					<h:panelGroup>
+						<h:panelGrid columns="2" border="0">
+							<p:outputLabel value="Seleccione página: " />
+							<p:selectOneMenu id="paginaActual" immediate="true"
+								value="#{xxcofidiBitacoraTabHome.dto.paginaActual}">
+								<f:selectItems
+									value="#{xxcofidiBitacoraTabHome.dto.paginasGeneradas}"
+									var="pag2" itemLabel="#{pag2}" itemValue="#{pag2}" />
+							</p:selectOneMenu>
+						</h:panelGrid>
+					</h:panelGroup>
+
+					<p:commandButton id="btnReporteUsuarios" ajax="true"
+						immediate="true" icon="ui-icon-note" value="Reporte Usuarios"
+						disabled="#{!usr.generarReporteUsuarios}"
+						title="Genera un reporte de todos los usuarios almacenados en el sistema"
+						onclick="document.getElementById('formConsultarBitac:cmdLinkReporteUsuarios').click();PrimeFaces.widgets['widget_formConsultarBitac_btnReporteUsuarios'].disable();"
+						oncomplete="PrimeFaces.widgets['widget_formConsultarBitac_btnReporteUsuarios'].enable();"
+						process="@this" style="width: 170px;">
+						<h:commandLink id="cmdLinkReporteUsuarios" immediate="true"
+							value="ejecutarReporteUsuarios" style="display:none;"
+							action="#{xxcofidiUsuarioTabHome.lanzarReporteUsuarios()}" />
+					</p:commandButton>
+
+					<p:commandButton id="btnReporteBitcoraABC" ajax="true"
+						immediate="true" icon="ui-icon-note" value="Reporte Bitácora ABC"
+						title="Genera un reporte de movimientos ABC de los usuarios del sistema"
+						onclick="PrimeFaces.widgets['widget_formConsultarBitac_btnReporteBitcoraABC'].disable();"
+						oncomplete="PrimeFaces.widgets['widget_formConsultarBitac_btnReporteBitcoraABC'].enable();document.getElementById('formConsultarBitac:cmdLinkReporteABC').click();"
+						process="@form" update="@form" style="width: 200px;">
+						<h:commandLink id="cmdLinkReporteABC" immediate="false"
+							value="ejecutarReporteABC" style="display:none;"
+							action="#{xxcofidiBitacoraTabHome.lanzarReporteBitacoraABC()}" />
+					</p:commandButton>
+
+				</h:panelGrid>
+			</p:panel>
+		</h:form>
+
+		<h:form id="formTablaBitacora">
+			<p:blockUI trigger="btnExportarExcel" id="blockUICargando3"
+				block="@form" widgetVar="wvBlockUICargando3">Procesando...<br />
+				<p:graphicImage value="/img/loading.gif" />
+			</p:blockUI>
+
+			<p:panel id="pnlBitacoraMostradas" header="Registros Mostrados">
+				<p:outputLabel
+					rendered="#{xxcofidiBitacoraTabHome.dto.totalRegistros > 0}"
+					value="Total de Registros: #{xxcofidiBitacoraTabHome.dto.totalRegistros}" />
+
+				<p:dataTable id="dataTableBitacora" var="bitacora"
+					value="#{xxcofidiBitacoraTabHome.listaBitacora}" scrollable="true"
+					scrollHeight="250" scrollWidth="auto" tableStyle="width:100%"
+					emptyMessage="Sin registros para mostrar" draggableColumns="true"
+					rowKey="#{bitacora.idBitacoraPk}">
+
+					<p:column headerText="Fecha">
+						<h:outputText id="txtFechaTimbrado"
+							value="#{utils.formatearFecha(bitacora.fecEvento, 6) }" />
+					</p:column>
+
+					<p:column headerText="Usuario">
+						<h:outputText value="#{bitacora.xxcofidiUsuarioTab.userName}" />
+					</p:column>
+
+					<p:column headerText="Evento">
+						<h:outputText value="#{bitacora.evento}" />
+					</p:column>
+
+				</p:dataTable>
+
+			</p:panel>
+
+			<p:panel id="pnlDescargar">
+
+				<h:commandLink id="btnExportarExcel" immediate="true"
+					rendered="#{xxcofidiBitacoraTabHome.dto.totalRegistros > 0}"
+					style="font-size:18px;text-align:center"
+					title="Genera un reporte con los resultados de la búsqueda"
+					onclick="PF('wvBlockUICargando3').show();PF('wvBlockUICargando3').hide();">
+					<p:dataExporter target="formTablaBitacora:dataTableBitacora"
+						type="xls" fileName="TablaBitacora" />
+					<p:graphicImage value="/img/excel.png" />
+					<p:outputLabel id="lblExportarExcel" value="Exportar a Excel"
+						style="cursor: pointer;" />
+				</h:commandLink>
+
+			</p:panel>
+
+		</h:form>
+
+	</ui:define>
+
+</ui:composition>

@@ -1,0 +1,130 @@
+<!DOCTYPE composition PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<ui:composition xmlns="http://www.w3.org/1999/xhtml"
+	xmlns:s="http://jboss.org/schema/seam/taglib"
+	xmlns:ui="http://java.sun.com/jsf/facelets"
+	xmlns:f="http://java.sun.com/jsf/core"
+	xmlns:h="http://java.sun.com/jsf/html"
+	xmlns:rich="http://richfaces.org/rich"
+	xmlns:p="http://primefaces.org/ui" xmlns:a="http://richfaces.org/a4j"
+	template="/layout/templateSesion.xhtml">
+
+	<ui:define name="body">
+
+		<p:breadCrumb>
+			<p:menuitem value="Menú" url="/Pantallas/Menu.seam" />
+			<p:menuitem value="Menú" url="/Pantallas/Menu.seam" />
+			<p:menuitem value="Consultar Usuarios"
+				url="/Pantallas/ConsultarUsuarios.seam" />
+			<p:menuitem value="Editar Usuario" url="/Pantallas/EditarUsuarios.seam" />
+		</p:breadCrumb>
+
+		<p:panel id="pnlFiltros" header="Modificar Perfil de Usuarios">
+			<h:form id="formModifPerfil">
+				<p:growl id="growl" showDetail="false" globalOnly="true" life="3000" />
+				<p:blockUI trigger="btnGuardar, btnCancelar" id="blockUICargando"
+					block="@form" widgetVar="wvBlockUICargando">Procesando...<br />
+					<p:graphicImage value="/img/loading.gif" />
+				</p:blockUI>
+
+				<p:outputLabel
+					value="ROL: #{xxcofidiUsuarioTabHome.instance.xxcofidiRolCtTab.rol}" />
+				<br />
+
+				<p:panelGrid columns="2">
+
+
+					<p:panelGrid id="pnlGridFiltros">
+						<p:row>
+							<p:column styleClass="encabezadoTabla">Acción</p:column>
+							<p:column styleClass="encabezadoTabla">Tiene Permiso</p:column>
+						</p:row>
+
+						<p:row>
+							<p:column>
+								<p:outputLabel value="Puede consultar usuarios" />
+							</p:column>
+							<p:column style="text-align:center;">
+								<h:selectBooleanCheckbox
+									disabled="#{xxcofidiUsuarioTabHome.validarPermisoPerfil(1)}"
+									value="#{xxcofidiUsuarioTabHome.instance.consultarUsuarios}" />
+							</p:column>
+						</p:row>
+
+						<p:row>
+							<p:column>
+								<p:outputLabel value="Puede generar reporte de usuarios" />
+							</p:column>
+							<p:column style="text-align:center;">
+								<h:selectBooleanCheckbox
+									disabled="#{xxcofidiUsuarioTabHome.validarPermisoPerfil(2)}"
+									value="#{xxcofidiUsuarioTabHome.instance.generarReporteUsuarios}" />
+							</p:column>
+						</p:row>
+
+						<p:row>
+							<p:column>
+								<p:outputLabel value="Administrar usuarios" />
+							</p:column>
+							<p:column style="text-align:center;">
+								<h:selectBooleanCheckbox
+									disabled="#{xxcofidiUsuarioTabHome.validarPermisoPerfil(3)}"
+									value="#{xxcofidiUsuarioTabHome.instance.administrarUsuarios}" />
+							</p:column>
+						</p:row>
+
+						<p:row>
+							<p:column>
+								<p:outputLabel value="Puede consultar bitácora" />
+							</p:column>
+							<p:column style="text-align:center;">
+								<h:selectBooleanCheckbox
+									disabled="#{xxcofidiUsuarioTabHome.validarPermisoPerfil(4)}"
+									value="#{xxcofidiUsuarioTabHome.instance.consultarBitacora}" />
+							</p:column>
+						</p:row>
+
+						<p:row>
+							<p:column>
+								<p:outputLabel value="Consultar documentos" />
+							</p:column>
+							<p:column style="text-align:center;">
+								<h:selectBooleanCheckbox
+									disabled="#{xxcofidiUsuarioTabHome.validarPermisoPerfil(5)}"
+									value="#{xxcofidiUsuarioTabHome.instance.consultarDocumentos}" />
+							</p:column>
+						</p:row>
+
+						<p:row>
+							<p:column>
+								<p:outputLabel value="Administrar catálogos" />
+							</p:column>
+							<p:column style="text-align:center;">
+								<h:selectBooleanCheckbox
+									disabled="#{xxcofidiUsuarioTabHome.validarPermisoPerfil(6)}"
+									value="#{xxcofidiUsuarioTabHome.instance.administrarCatalogos}" />
+							</p:column>
+						</p:row>
+					</p:panelGrid>
+
+					<h:panelGrid>
+						<p:commandButton id="btnGuardar" ajax="true" icon="ui-icon-disk"
+							value="Guardar"
+							title="Guarda la información del usuario que ha sido modificada"
+							action="#{xxcofidiUsuarioTabHome.modificarPerfilUsuario()}"
+							update="@form" process="@form" style="width: 150px;" />
+
+						<p:commandButton id="btnCancelar" ajax="true" icon="ui-icon-power"
+							value="Cancelar"
+							title="Regresa al menú sin realizar ningún cambio"
+							action="/Pantallas/EditarUsuarios.seam" process="@this"
+							style="width: 150px;" />
+					</h:panelGrid>
+				</p:panelGrid>
+
+			</h:form>
+		</p:panel>
+
+	</ui:define>
+
+</ui:composition>

@@ -1,0 +1,46 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+   "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<f:view xmlns="http://www.w3.org/1999/xhtml"
+	xmlns:ui="http://java.sun.com/jsf/facelets"
+	xmlns:f="http://java.sun.com/jsf/core"
+	xmlns:h="http://java.sun.com/jsf/html"
+	xmlns:a="http://richfaces.org/a4j"
+	xmlns:s="http://jboss.org/schema/seam/taglib"
+	xmlns:p="http://primefaces.org/ui" contentType="text/html">
+	<h:head>
+		<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+		<link type="text/css" rel="stylesheet"
+			href="#{request.contextPath}/themes/TemaCofidi/theme.css" />
+		<title>COFIDI</title>
+		<ui:insert name="head" />
+	</h:head>
+	<h:body>
+		<script language="JavaScript">
+   var BM = 2; // button middle
+   var BR = 3; // button right
+   var msg ="No se permite dar clic derecho en la pantalla";
+   
+   function mouseDown(e) { 
+     try {
+     	if (event.button==BM||event.button==BR) {
+     		return false;
+         } 
+     } catch (e) {
+     	if (e.which == BR) {
+     		return false;
+     	}
+     } 
+   }
+   document.oncontextmenu = function() { return false; }
+   document.onmousedown   = mouseDown;
+
+</script>
+		<div class="body">
+			<ui:include src="menuSesion.xhtml" />
+			<h:messages id="messages" globalOnly="true" styleClass="message"
+				errorClass="errormsg" infoClass="infomsg" warnClass="warnmsg"
+				rendered="#{showGlobalMessages != 'false'}" />
+			<ui:insert name="body" />
+		</div>
+	</h:body>
+</f:view>

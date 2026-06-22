@@ -1,0 +1,118 @@
+<!DOCTYPE composition PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<ui:composition xmlns="http://www.w3.org/1999/xhtml"
+	xmlns:s="http://jboss.org/schema/seam/taglib"
+	xmlns:ui="http://java.sun.com/jsf/facelets"
+	xmlns:f="http://java.sun.com/jsf/core"
+	xmlns:h="http://java.sun.com/jsf/html"
+	xmlns:rich="http://richfaces.org/rich"
+	xmlns:p="http://primefaces.org/ui" template="layout/template.xhtml">
+
+	<ui:define name="body">
+
+		<style>
+.tooltip {
+	background-color: #FFFBC6;
+	border-color: black;
+	border-width: 1px;
+	text-align: justify;
+	padding: 10px;
+}
+
+.tooltip-text {
+	width: 350px;
+	height: 200px;
+	cursor: arrow;
+	border-width: 2px;
+	text-align: justify;
+	display: table-cell;
+	vertical-align: middle;
+}
+
+.tooltipData {
+	font-weight: bold;
+}
+
+.ui-panelgrid td,.ui-panelgrid tr {
+	border-style: none !important
+}
+
+.panelGridCenter td,.panelGridCenter tr {
+	text-align: center;
+}
+</style>
+		<div style="clear: both;" align="center">
+			<h:form id="loginForm">
+
+				<p:growl id="growl" showDetail="false" life="8000" />
+				<p:blockUI id="blockUICargando" block="@form"
+					trigger="btnIniciarSesion" widgetVar="wvBlockUICargando">Procesando...<br />
+					<p:graphicImage value="/img/loading.gif" />
+				</p:blockUI>
+
+				<p:spacer width="100" />
+				<p:panel
+					menuTitle="#{messages['datos.acceso.boton.acceso.etiqueta']}"
+					header="COFIDI" style=" width : 600px">
+					<br />
+					<h:graphicImage value="/img/rsz_1logotelevisa.jpg" />
+					<br />
+					<br />
+					<br />
+
+					<div class="dialog" style="text-align: center">
+						<p:panelGrid columns="2" style="width :500px; border:0;">
+
+							<h:panelGroup>
+								<p:outputLabel value="Usuario:" style="font-size: 1.1em;" />
+								<h:outputLabel value="*" style="color:red" />
+							</h:panelGroup>
+							<h:panelGroup>
+								<p:inputText id="txtUsername" value="#{credentials.username}"
+									style=" width : 134px;" required="true"
+									requiredMessage="#{messages['datos.acceso.usuario.mensaje.requerido']}"
+									title="#{messages['datos.acceso.usuario.tooltip']}" />
+								<p:tooltip for="txtUsername" showEvent="focus" hideEvent="blur" />
+								<p:message for="txtUsername" />
+							</h:panelGroup>
+
+							<h:panelGroup>
+								<p:outputLabel value="Contraseña:" style="font-size: 1.1em;" />
+								<h:outputLabel value="*" style="color:red" />
+							</h:panelGroup>
+							<h:panelGroup>
+								<p:password id="txtPassword" value="#{credentials.password}"
+									widgetVar="wvPassword" style=" width : 134px;" required="true"
+									requiredMessage="#{messages['datos.acceso.contrasena.mensaje.requerido']}"
+									title="#{messages['datos.acceso.contrasena.tooltip']}" />
+								<p:tooltip for="txtPassword" showEvent="focus" hideEvent="blur" />
+								<p:message for="txtPassword" />
+							</h:panelGroup>
+							<h:outputLabel value="" />
+							<p:commandButton id="btnIniciarSesion"
+								value="#{messages['datos.acceso.boton.acceso.etiqueta']}"
+								action="#{identity.login}"
+								actionListener="#{authenticator.setPbLoginAdmin(false)}"
+								update="growl" ajax="true" />
+
+							<h:outputLabel value="" />
+							<a href="/COFIDI/RecuperarContrasenia.seam">¿Ha Olvidado su
+								Contaseña?</a>
+							<br />
+
+						</p:panelGrid>
+						<div style="clear: both; width: 400px;" align="left">
+							<span class="required"> <h:outputLabel value="*"
+									style="color:red" />
+							</span>
+							<p:outputLabel value="Campos Obligatorios"
+								style="font-size: 0.8em;" />
+						</div>
+
+					</div>
+				</p:panel>
+			</h:form>
+
+		</div>
+	</ui:define>
+</ui:composition>

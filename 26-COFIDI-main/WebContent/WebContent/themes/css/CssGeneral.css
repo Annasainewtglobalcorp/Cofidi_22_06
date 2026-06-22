@@ -1,0 +1,33 @@
+/**Hoja de estilo de proposito general, aqui se deben declarar los 
+estilos personalizados 
+*/
+.encabezadoTabla {
+    text-align: center;
+    background: #485178;
+    color: WHITE;
+    font-weight: bold;
+    font-size: 0.6em;
+}
+
+.pnlSinBorde {
+    /*
+    border: none !important;
+    padding: 0px;
+    border-style: none !important;
+*/
+    
+}
+
+a.disabled {
+    pointer-events: none;
+    cursor: default;
+    color: gray;
+}
+
+.ui-datatable-odd {
+    background: #ffffff;
+}
+
+.ui-datatable-even {
+    background: #F2F5F9;
+}

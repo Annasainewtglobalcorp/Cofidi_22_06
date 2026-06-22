@@ -1,0 +1,226 @@
+<!DOCTYPE composition PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<ui:composition xmlns="http://www.w3.org/1999/xhtml"
+	xmlns:s="http://jboss.org/schema/seam/taglib"
+	xmlns:ui="http://java.sun.com/jsf/facelets"
+	xmlns:f="http://java.sun.com/jsf/core"
+	xmlns:h="http://java.sun.com/jsf/html"
+	xmlns:rich="http://richfaces.org/rich"
+	xmlns:p="http://primefaces.org/ui" xmlns:a="http://richfaces.org/a4j"
+	template="/layout/templateSesion.xhtml">
+
+	<ui:define name="body">
+
+		<link type="text/css" rel="stylesheet"
+			href="#{request.contextPath}/themes/css/CssGeneral.css" />
+		<script type="text/javascript"
+			src="#{request.contextPath}/themes/javascript/JsGeneral.js" />
+
+		<p:breadCrumb>
+			<p:menuitem value="Menú" url="/Pantallas/Menu.seam" />
+			<p:menuitem value="Menú" url="/Pantallas/Menu.seam" />
+			<p:menuitem value="Administración de Catálogos"
+				url="/Pantallas/Catalogos/AdmonCats.seam" />
+		</p:breadCrumb>
+
+		<h:form id="formTablaOrigenes">
+			<p:growl id="growl" showDetail="false" globalOnly="true" life="3000" />
+			<p:blockUI trigger="btnBuscar" id="blockUICargando3" block="@form"
+				widgetVar="wvBlockUICargando3">Procesando...<br />
+				<p:graphicImage value="/img/loading.gif" />
+			</p:blockUI>
+
+			<p:panel id="pnlCatalogoOrigenes" header="Catálogo de Origenes">
+
+				<p:panelGrid id="pnlGridFiltros">
+
+					<p:row>
+						<p:column styleClass="pnlSinBorde">Origen:</p:column>
+						<p:column styleClass="pnlSinBorde">
+							<p:inputText value="#{xxcofidiOrigenCtTabHome.origen}"
+								title="Origen a filtrar" maxlength="255" />
+						</p:column>
+						<p:column styleClass="pnlSinBorde">
+							<p:commandButton id="btnBuscar" ajax="true" icon="ui-icon-search"
+								immediate="false" value="Buscar"
+								title="Realiza la búsqueda de Origenes" process="@form"
+								update="pnlCatalogoOrigenes"
+								action="#{xxcofidiOrigenCtTabHome.buscarOrigen()}"
+								onclick="PrimeFaces.widgets['widget_formTablaOrigenes_btnBuscar'].disable()"
+								oncomplete="PrimeFaces.widgets['widget_formTablaOrigenes_btnBuscar'].enable()" />
+						</p:column>
+						<p:column styleClass="pnlSinBorde">
+							<p:commandButton id="btnAlta" ajax="true" icon="ui-icon-disk"
+								actionListener="#{xxcofidiOrigenCtTabHome.limpiarInstancia()}"
+								value="Nuevo" title="Dar de alta un origen"
+								update=":dlgAlta, btnAlta, growl" process="@this"
+								onclick="PrimeFaces.widgets['widget_formTablaOrigenes_btnAlta'].disable();"
+								oncomplete="PrimeFaces.widgets['widget_formTablaOrigenes_btnAlta'].enable();PF('wvDlgAlta').show();" />
+						</p:column>
+					</p:row>
+
+
+				</p:panelGrid>
+
+				<p:separator style="heigth: 25px;" />
+
+				<p:dataTable id="dataTableOrigenes" var="ori"
+					value="#{xxcofidiOrigenCtTabHome.modeloConsOrigen}"
+					scrollable="true" scrollHeight="300" scrollWidth="auto"
+					tableStyle="width:100%" emptyMessage="Sin registros para mostrar"
+					filterEvent="enter" draggableColumns="true"
+					rowKey="#{ori.idOrigenPk}">
+
+					<p:column sortBy="#{ori.origen}" headerText="Origen"
+						filterMatchMode="contains" style="width:180px">
+						<h:outputText value="#{ori.origen}" />
+					</p:column>
+
+					<p:column sortBy="#{ori.tipo}" headerText="Tipo"
+						style="text-align:center;width:110px">
+						<h:outputText value="#{ori.tipo ? 'EMISOR':'RECEPTOR'}" />
+					</p:column>
+
+					<p:column sortBy="#{ori.descripcion}" headerText="Descripción">
+						<p:outputLabel value="#{ori.descripcion}" />
+					</p:column>
+
+					<p:column sortBy="#{ori.folioNumerico}" headerText="Tipo de Folio"
+						style="text-align:center;width:130px">
+						<p:outputLabel
+							value="#{ori.folioNumerico ? 'Numérico':'Alfanumerico'}" />
+					</p:column>
+
+					<p:column sortBy="#{ori.procesarSoloXml}"
+						headerText="Procesamiento" style="text-align:center;width:130px">
+						<h:outputText value="#{ori.procesarSoloXml ? 'XML':'XML y PDF'}" />
+					</p:column>
+
+					<p:column headerText="Editar" style="text-align:center;width:55px;">
+						<p:commandLink id="btnEditar" immediate="true" ajax="true"
+							title="Editar el registro seleccionado" update=":dlgAlta"
+							actionListener="#{xxcofidiOrigenCtTabHome.colocaInstancia(ori)}"
+							oncomplete="PF('wvDlgAlta').show();">
+							<p:graphicImage value="/img/editar.png" height="16" width="16" />
+						</p:commandLink>
+					</p:column>
+
+					<p:column headerText="Borrar" style="text-align:center;width:55px">
+						<p:commandLink id="btnEliminar" immediate="true" ajax="true"
+							update=":formTablaOrigenes:pnlCatalogoOrigenes"
+							title="Eliminar el registro seleccionado"
+							action="#{xxcofidiOrigenCtTabHome.eliminarOrigen(ori)}"
+							onclick="if(!confirm('Confirma que desea eliminar el registro seleccionado?')) {return false;} PF('wvBlockUICargando3').show();PF('wvBlockUICargando3').hide();">
+							<p:graphicImage value="/img/delete.png" height="16" width="16" />
+						</p:commandLink>
+					</p:column>
+
+				</p:dataTable>
+
+			</p:panel>
+
+		</h:form>
+
+		<p:dialog
+			header="#{xxcofidiOrigenCtTabHome.xxcofidiOrigenCtTabIdOrigenPk > 0 ? 'Edición':'Alta'} de Origen"
+			id="dlgAlta" widgetVar="wvDlgAlta" resizable="false" width="490"
+			height="340" appendTo="@(body)" showEffect="fade"
+			hideEffect="explode" modal="true">
+			<h:form id="formDialog">
+				<p:blockUI id="blockUICargando2" trigger="btnGuardar" block="@form"
+					widgetVar="wvBlockUICargando2">Procesando...<br />
+					<p:graphicImage value="/img/loading.gif" />
+				</p:blockUI>
+				<p:panel id="pnlDialog">
+					<p:panelGrid id="pnlAltaOrigen">
+
+						<p:row>
+							<p:column styleClass="pnlSinBorde">Origen:</p:column>
+							<p:column styleClass="pnlSinBorde">
+								<p:inputText id="txtOrigen" style="width: 260px;"
+									disabled="#{xxcofidiOrigenCtTabHome.xxcofidiOrigenCtTabIdOrigenPk != null}"
+									value="#{xxcofidiOrigenCtTabHome.instance.origen}"
+									title="Origen" required="true"
+									requiredMessage="El origen es requerido" maxlength="255" />
+								<p:message for="txtOrigen" />
+							</p:column>
+						</p:row>
+
+						<p:row>
+							<p:column styleClass="pnlSinBorde">Tipo:</p:column>
+							<p:column styleClass="pnlSinBorde">
+								<p:selectOneRadio id="tipo" style="width: 260px;"
+									value="#{xxcofidiOrigenCtTabHome.instance.tipo}">
+									<f:selectItem itemLabel="EMISOR" itemValue="true" />
+									<f:selectItem itemLabel="RECEPTOR" itemValue="false" />
+								</p:selectOneRadio>
+							</p:column>
+						</p:row>
+
+						<p:row>
+							<p:column styleClass="pnlSinBorde">Procesamiento:</p:column>
+							<p:column styleClass="pnlSinBorde">
+								<p:selectOneRadio id="procesamiento" style="width: 260px;"
+									value="#{xxcofidiOrigenCtTabHome.instance.procesarSoloXml}">
+									<f:selectItem itemLabel="XML" itemValue="true" />
+									<f:selectItem itemLabel="XML y PDF" itemValue="false" />
+								</p:selectOneRadio>
+							</p:column>
+						</p:row>
+
+						<p:row>
+							<p:column styleClass="pnlSinBorde">Folio:</p:column>
+							<p:column styleClass="pnlSinBorde">
+								<p:selectOneRadio id="folio" style="width: 260px;"
+									value="#{xxcofidiOrigenCtTabHome.instance.folioNumerico}">
+									<f:selectItem itemLabel="Numérico" itemValue="true" />
+									<f:selectItem itemLabel="Alfanumérico" itemValue="false" />
+								</p:selectOneRadio>
+							</p:column>
+						</p:row>
+
+						<p:row>
+							<p:column styleClass="pnlSinBorde">Descripción:</p:column>
+							<p:column styleClass="pnlSinBorde">
+								<h:panelGroup>
+									<p:inputTextarea id="descripcion"
+										style="width: 260px;max-width: 260px;height: 50px;max-height: 50px;"
+										required="true" requiredMessage="La descripción es requerida"
+										value="#{xxcofidiOrigenCtTabHome.instance.descripcion}"
+										counter="caracteresRestantes" maxlength="150"
+										counterTemplate="{0} caracteres restantes" />
+									<br />
+									<h:outputText id="caracteresRestantes" />
+								</h:panelGroup>
+								<p:message for="descripcion" />
+							</p:column>
+						</p:row>
+
+					</p:panelGrid>
+					<br />
+					<h:panelGrid columns="3" cellpadding="0" border="0"
+						style="padding:none;width:100%;text-align:center;">
+						<p:commandButton id="btnGenerarCarpetas" ajax="true"
+							rendered="#{xxcofidiOrigenCtTabHome.xxcofidiOrigenCtTabIdOrigenPk > 0}"
+							icon="ui-icon-folder-collapsed"
+							actionListener="#{xxcofidiOrigenCtTabHome.generarCarpetas(xxcofidiOrigenCtTabHome.getInstance())}"
+							value="Generar Carpetas"
+							title="Generar las carpetas en el sistema de archivos que no existan de acuerdo a la regla: ROOT_PATH + PAC + ORIGEN"
+							update=":formTablaOrigenes:growl" process="@this" />
+						<p:commandButton id="btnGuardar" ajax="true" icon="ui-icon-disk"
+							immediate="false" value="Guardar" title="Guardar origen"
+							process="@form"
+							update="@form, :formTablaOrigenes:pnlCatalogoOrigenes, :formTablaOrigenes:growl"
+							action="#{xxcofidiOrigenCtTabHome.altaOrigen()}"
+							onclick="PrimeFaces.widgets['widget_formDialog_btnGuardar'].disable();"
+							oncomplete="PrimeFaces.widgets['widget_formDialog_btnGuardar'].enable();" />
+						<p:commandButton value="Cerrar" immediate="true"
+							onclick="PF('wvDlgAlta').hide();" />
+					</h:panelGrid>
+				</p:panel>
+			</h:form>
+		</p:dialog>
+
+	</ui:define>
+
+</ui:composition>

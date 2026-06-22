@@ -1,0 +1,71 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+   "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<f:view xmlns="http://www.w3.org/1999/xhtml"
+	xmlns:ui="http://java.sun.com/jsf/facelets"
+	xmlns:f="http://java.sun.com/jsf/core"
+	xmlns:h="http://java.sun.com/jsf/html"
+	xmlns:a="http://richfaces.org/a4j"
+	xmlns:s="http://jboss.org/schema/seam/taglib" contentType="text/html">
+	<h:head>
+		<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+		<link type="text/css" rel="stylesheet"
+			href="#{request.contextPath}/themes/TemaCofidi/theme.css" />
+		<title>COFIDI</title>
+		<ui:insert name="head" />
+	</h:head>
+	<h:body style="background-color:#26305f;">
+
+		<script language="JavaScript">
+     function getInternetExplorerVersion() {
+        var rv = -1;
+        if (navigator.appName == 'Microsoft Internet Explorer') {
+            var ua = navigator.userAgent;
+            var re = new RegExp("MSIE ([0-9]{1,}[.0-9]{0,})");
+            if (re.exec(ua) != null) {
+            	rv = parseFloat( RegExp.$1 );
+            }
+        } else if (navigator.appName == 'Netscape') {
+          var ua = navigator.userAgent;
+          var re  = new RegExp("Trident/.*rv:([0-9]{1,}[\.0-9]{0,})");
+          if (re.exec(ua) != null) {
+            rv = parseFloat( RegExp.$1 );
+          }
+        }
+        return rv;
+    }
+     window.onload = onLoad;
+     function onLoad() {
+        var valor = getInternetExplorerVersion();
+		 if(valor == -1){}
+		 else {
+			 if (9 >= valor) {
+	    		alert("La Versión de su  navegador es la : "+valor+"\n\n Esta versión no es soportada por el sistema. Requiere version 10 o superior \n\n Se redireccionara a la pagina de Microsoft para realizar la descarga. ");
+	    		window.location = "http://windows.microsoft.com/es-MX/internet-explorer/download-ie";
+			}
+		 }
+     }
+   var BM = 2; // button middle
+   var BR = 3; // button right
+   var msg ="No se permite dar clic derecho en la pantalla";
+   function mouseDown(e) { 
+     try {
+     	if (event.button==BM||event.button==BR) {
+     		return false;
+         }
+     } catch (e) {
+     	if (e.which == BR) {
+     		return false;
+     	}
+     } 
+   }
+   document.oncontextmenu = function() { return false; }
+   document.onmousedown   = mouseDown;
+</script>
+		<div class="body">
+			<ui:insert name="body" />
+		</div>
+		
+		<br />
+		<div style="font-size: smaller;text-align: right;width: 100%;">version 2.0</div>
+	</h:body>
+</f:view>

@@ -1,0 +1,98 @@
+<ui:composition xmlns="http://www.w3.org/1999/xhtml"
+	xmlns:s="http://jboss.org/schema/seam/taglib"
+	xmlns:h="http://java.sun.com/jsf/html"
+	xmlns:f="http://java.sun.com/jsf/core"
+	xmlns:ui="http://java.sun.com/jsf/facelets"
+	xmlns:p="http://primefaces.org/ui" xmlns:a="http://richfaces.org/a4j">
+
+	<h:form id="formDialog">
+		<p:blockUI id="blockUICargando2" trigger="btnGuardar" block="@form"
+			widgetVar="wvBlockUICargando2">Procesando...<br />
+			<p:graphicImage value="/img/loading.gif" />
+		</p:blockUI>
+		<p:panelGrid id="pnlDialog" columns="2">
+
+			<p:panelGrid id="pnlAltaEmpresa">
+				<p:row>
+					<p:column>Nombre:</p:column>
+					<p:column>
+						<p:inputText id="txtNombre" style="width: 400px;"
+							value="#{xxcofidiEmpresaCtTabHome.instance.nomEmpresa}"
+							title="Nombre de la empresa" required="true"
+							requiredMessage="El nombre de la empresa es requerido"
+							maxlength="255" />
+						<p:message for="txtNombre" />
+					</p:column>
+				</p:row>
+
+				<p:row>
+					<p:column>RFC:</p:column>
+					<p:column>
+						<p:inputText id="txtRfc" style="width: 400px;"
+							disabled="#{xxcofidiEmpresaCtTabHome.xxcofidiEmpresaCtTabIdEmpresaPk != null}"
+							value="#{xxcofidiEmpresaCtTabHome.instance.rfc}"
+							title="RFC de la empresa" required="true"
+							requiredMessage="El rfc es requerido" maxlength="13" />
+						<p:message for="txtRfc" />
+					</p:column>
+				</p:row>
+
+				<p:row>
+					<p:column>Código Compania:</p:column>
+					<p:column>
+						<p:inputText id="txtCodCia" style="width: 400px;"
+							value="#{xxcofidiEmpresaCtTabHome.instance.codCia}"
+							title="Código de compania de la empresa" required="true"
+							requiredMessage="El código de compania es requerido"
+							maxlength="3" />
+						<p:message for="txtCodCia" />
+					</p:column>
+				</p:row>
+
+				<p:row>
+					<p:column>Origenes Asociados:</p:column>
+					<p:column>
+						<p:dataTable id="dataTableOrigenes" var="ori"
+							widgetVar="wvDataTableOrigenes"
+							value="#{xxcofidiEmpresaCtTabHome.modeloOrigen}"
+							scrollable="true" scrollHeight="120" scrollWidth="auto"
+							tableStyle="width:380px"
+							emptyMessage="Sin registros para mostrar"
+							selection="#{xxcofidiEmpresaCtTabHome.origenesSelecc}"
+							draggableColumns="true" rowKey="#{ori.idOrigenPk}">
+
+							<p:column selectionMode="multiple" style="width:18px" />
+
+							<p:column sortBy="#{ori.origen}" headerText="Origen"
+								filterMatchMode="contains">
+								<h:outputText value="#{ori.origen}" />
+							</p:column>
+
+						</p:dataTable>
+					</p:column>
+				</p:row>
+
+			</p:panelGrid>
+
+			<h:panelGroup>
+				<p:commandButton id="btnGuardar" ajax="true" icon="ui-icon-disk"
+					immediate="false" value="Guardar" title="Guardar la empresa"
+					process="@form" style="width:140px"
+					update="@form, :formTablaEmpresas:growl"
+					action="#{xxcofidiEmpresaCtTabHome.altaEmpresa()}"
+					onclick="PrimeFaces.widgets['widget_formDialog_btnGuardar'].disable();"
+					oncomplete="PrimeFaces.widgets['widget_formDialog_btnGuardar'].enable();" />
+				<br />
+				<br />
+				<p:commandButton value="Cerrar" immediate="true"
+					action="#{xxcofidiEmpresaCtTabHome.limpiarInstancias()}"
+					update="pnlAltaEmpresa, :formTablaEmpresas:pnlCatalogoEmpresas, :formTablaEmpresas:growl"
+					style="width:140px" icon="ui-icon-cancel"
+					onclick="PF('wvDataTableOrigenes').unselectAllRows();PF('wvDataTableSeries').unselectAllRows();PF('wvDlgAlta').hide();" />
+
+			</h:panelGroup>
+
+		</p:panelGrid>
+
+	</h:form>
+</ui:composition>

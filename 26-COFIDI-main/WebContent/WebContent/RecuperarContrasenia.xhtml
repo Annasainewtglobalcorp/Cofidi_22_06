@@ -1,0 +1,64 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml"
+	xmlns:h="http://java.sun.com/jsf/html"
+	xmlns:f="http://java.sun.com/jsf/core"
+	xmlns:ui="http://java.sun.com/jsf/facelets"
+	xmlns:rich="http://richfaces.org/rich"
+	xmlns:s="http://jboss.com/products/seam/taglib"
+	xmlns:a="http://richfaces.org/a4j" xmlns:p="http://primefaces.org/ui">
+
+<ui:composition template="layout/templateNoSesion.xhtml">
+	<ui:define name="body">
+
+		<p:panel style="width:800px;  ">
+			<f:facet name="header">Recuperar Contraseña</f:facet>
+
+			<h:form>
+				<p:growl id="growl" showDetail="false" globalOnly="true" life="3000" />
+				<p:blockUI trigger="btnEnviar, btnCancelar" id="blockUICargando"
+					block="@form" widgetVar="wvBlockUICargando">Procesando...<br />
+					<p:graphicImage value="/img/loading.gif" />
+				</p:blockUI>
+
+				<h:outputText
+					value="Para poder enviar la contraseña, debe escribir primero su cuenta de usuario de COFIDI y la cuenta de correo con la que esta dado de alta."
+					style="font-weight:bold" />
+				<br />
+				<br />
+				<h:panelGrid columns="2" cellpadding="5">
+					<p:outputLabel value="Ingresa Usuario:" />
+					<h:panelGroup>
+						<p:inputText id="txtUsuario" style="width:250px"
+							value="#{recuperarContrasenia.psUserName}" required="true"
+							title="Debe de ingresar el usuario con el que esta dado de alta para entrar a COFIDI"
+							requiredMessage="El usuario es requerido" maxlength="50" />
+						<p:message for="txtUsuario" />
+					</h:panelGroup>
+
+					<p:outputLabel value="Ingresa  correo electrónico:" />
+					<h:panelGroup>
+						<p:inputText id="txtCorreo" style="width:250px"
+							value="#{recuperarContrasenia.psCorreo}" required="true"
+							title="Debe de ingresar el correo electrónico con el que se dio de alta como usuario"
+							requiredMessage="El correo es requerido" maxlength="255" />
+						<p:message for="txtCorreo" />
+					</h:panelGroup>
+				</h:panelGrid>
+
+				<h:panelGrid columns="4" cellpadding="5" style="text-align:center;">
+					<p:outputLabel value="&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;" />
+					<p:commandButton id="btnEnviar" value="Enviar" ajax="true"
+						action="#{recuperarContrasenia.enviarContrasenia()}"
+						update="@form, growl" />
+
+					<p:outputLabel value="&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;" />
+					<p:commandButton id="btnCancelar" value="Cancelar"
+						action="/login.xhtml" immediate="true" ajax="true" />
+				</h:panelGrid>
+
+			</h:form>
+		</p:panel>
+	</ui:define>
+</ui:composition>
+
+</html>

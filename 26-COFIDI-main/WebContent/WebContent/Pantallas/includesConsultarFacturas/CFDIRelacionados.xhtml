@@ -1,0 +1,47 @@
+<ui:composition xmlns="http://www.w3.org/1999/xhtml"
+	xmlns:h="http://java.sun.com/jsf/html"
+	xmlns:f="http://java.sun.com/jsf/core"
+	xmlns:ui="http://java.sun.com/jsf/facelets"
+	xmlns:p="http://primefaces.org/ui">
+
+	<h:panelGroup style="width:700px;">
+		<h:form id="formDlgCFDIRel">
+			<p:blockUI id="procesando" block="@form" widgetVar="wvProcesando">Procesando...<br />
+				<p:graphicImage value="/img/loading.gif" />
+			</p:blockUI>
+			<p:dataTable id="dtCFDIrel" var="documento"
+				value="#{xxcofidiFacturaTabHome.docRelFac}" scrollable="true"
+				scrollHeight="350" scrollWidth="auto"
+				tableStyle="width:690px;max-width:690px;"
+				emptyMessage="Sin registros para mostrar" draggableColumns="false"
+				rowStyleClass="filas">
+
+				<p:column headerText="Tipo" width="35">
+					<p:outputLabel
+						value="#{utils.getValorTipoComprobante(documento.tipoComprobante)}" />
+				</p:column>
+				<p:column headerText="Documento">
+					<p:outputLabel value="#{documento.uuid}" />
+				</p:column>
+
+				<p:column headerText="CFDI's" width="45" style="text-align:center;">
+					<p:commandLink id="btnDescargarCFDI" immediate="false" ajax="false"
+						process="@this" update=":formConsultarFac:growl"
+						title="Descargar documento"
+						action="#{xxcofidiFacturaTabHome.descargarDocumentoRelacionado(documento)}"
+						onclick="PF('wvProcesando').show();PF('wvProcesando').hide();PF('wvDlgCFDIRelacionados').hide();">
+						<p:graphicImage value="/img/iconos/descargar.png" height="20"
+							width="20" />
+					</p:commandLink>
+				</p:column>
+
+			</p:dataTable>
+			<br />
+			<h:panelGrid columns="1" cellpadding="0" border="0"
+				style="padding:none;width:100%;text-align:center;">
+				<p:commandButton value="Cerrar" immediate="true"
+					onclick="PF('wvDlgCFDIRelacionados').hide();" />
+			</h:panelGrid>
+		</h:form>
+	</h:panelGroup>
+</ui:composition>

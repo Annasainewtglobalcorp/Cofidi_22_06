@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="subreporte_generico" pageWidth="554" pageHeight="842" columnWidth="554" leftMargin="0" rightMargin="0" topMargin="0" bottomMargin="0" uuid="2b783191-9136-45be-ba64-a5a917c6cb97">
+	<property name="ireport.zoom" value="1.5"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="0"/>
+	<queryString>
+		<![CDATA[]]>
+	</queryString>
+	<field name="class" class="java.lang.Class">
+		<fieldDescription><![CDATA[class]]></fieldDescription>
+	</field>
+	<field name="psCantidad" class="java.lang.String">
+		<fieldDescription><![CDATA[psCantidad]]></fieldDescription>
+	</field>
+	<field name="psDescripcion" class="java.lang.String">
+		<fieldDescription><![CDATA[psDescripcion]]></fieldDescription>
+	</field>
+	<field name="psImporte" class="java.lang.String">
+		<fieldDescription><![CDATA[psImporte]]></fieldDescription>
+	</field>
+	<field name="psPrecioUnitario" class="java.lang.String">
+		<fieldDescription><![CDATA[psPrecioUnitario]]></fieldDescription>
+	</field>
+	<field name="psUnidad" class="java.lang.String">
+		<fieldDescription><![CDATA[psUnidad]]></fieldDescription>
+	</field>
+	<detail>
+		<band height="20" splitType="Stretch">
+			<textField isBlankWhenNull="true">
+				<reportElement uuid="7dbf6f1a-596b-42cb-8639-b65fea42bb80" x="0" y="0" width="59" height="20"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$F{psCantidad}]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="true">
+				<reportElement uuid="fe86ed39-632a-48cd-ad61-3eedc77ba608" x="151" y="0" width="253" height="20"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$F{psDescripcion}]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="true">
+				<reportElement uuid="c9ce5b75-6979-407b-b301-504d8f53c543" x="480" y="0" width="74" height="20"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$F{psImporte}]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="true">
+				<reportElement uuid="91506739-bd6d-4fed-8c1f-e41bccc45134" x="404" y="0" width="76" height="20"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$F{psPrecioUnitario}]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="true">
+				<reportElement uuid="77807e69-dd1d-4316-9973-f0f38173b625" x="59" y="0" width="92" height="20"/>
+				<textElement/>
+				<textFieldExpression><![CDATA[$F{psUnidad}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+</jasperReport>

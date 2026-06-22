@@ -1,0 +1,59 @@
+<ui:composition xmlns="http://www.w3.org/1999/xhtml"
+	xmlns:s="http://jboss.org/schema/seam/taglib"
+	xmlns:h="http://java.sun.com/jsf/html"
+	xmlns:f="http://java.sun.com/jsf/core"
+	xmlns:ui="http://java.sun.com/jsf/facelets"
+	xmlns:p="http://primefaces.org/ui" xmlns:a="http://richfaces.org/a4j">
+
+	<h:form id="formDialog">
+		<p:blockUI trigger="btnGenRepPdfVarios, btnGenRepXmlVarios"
+			id="blockUICargando2" block="@form" widgetVar="wvBlockUICargando2">Procesando...<br />
+			<p:graphicImage value="/img/loading.gif" />
+		</p:blockUI>
+		<p:panel id="pnlDialog">
+			<p:panelGrid id="panelBtnExportarVarios" columns="2" cellpadding="0"
+				style="width:100%;text-align:center;">
+
+				<p:commandLink id="btnGenRepPdfVarios" immediate="false"
+					ajax="false" title="Descargar los documentos PDF seleccionados"
+					process="@this" update="pnlDialog"
+					action="#{xxcofidiFacturaTabHome.descargarDocumentos(true)}"
+					onclick="PF('wvBlockUICargando2').show();PF('wvBlockUICargando2').hide();PF('wvDlgExportarFacturas').hide();">
+					<p:graphicImage value="/img/pdfBig.png" />
+				</p:commandLink>
+
+				<p:commandLink id="btnGenRepXmlVarios" immediate="false"
+					ajax="false" title="Descargar los documentos XML seleccionados"
+					process="@this" update="pnlDialog"
+					action="#{xxcofidiFacturaTabHome.descargarDocumentos(false)}"
+					onclick="PF('wvBlockUICargando2').show();PF('wvBlockUICargando2').hide();PF('wvDlgExportarFacturas').hide();">
+					<p:graphicImage value="/img/xmlBig.png" />
+				</p:commandLink>
+
+			</p:panelGrid>
+
+			<br />
+			<br />
+			<h:panelGrid columns="1" cellpadding="0" border="0" width="100%"
+				style="padding:none;text-align:center;">
+				<h:selectOneMenu id="comboFormatoExportacion" immediate="true"
+					required="true" requiredMessage="Debe seleccionar un servicio"
+					value="#{xxcofidiFacturaTabHome.dto.formatoExportacion}"
+					style="width:380px;">
+					<f:selectItem itemLabel="Guardar múltiples archivos en ZIP"
+						itemValue="0" />
+					<f:selectItem itemLabel="Guardar un sólo archivo concatenado"
+						itemValue="1" />
+				</h:selectOneMenu>
+				<p:message for="comboFormatoExportacion" />
+			</h:panelGrid>
+			<br />
+
+			<h:panelGrid columns="1" cellpadding="0" border="0"
+				style="padding:none;width:100%;text-align:center;">
+				<p:commandButton value="Cerrar" immediate="true"
+					onclick="PF('wvDlgExportarFacturas').hide();" />
+			</h:panelGrid>
+		</p:panel>
+	</h:form>
+</ui:composition>

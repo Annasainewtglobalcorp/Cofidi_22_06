@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pages xmlns="http://jboss.org/schema/seam/pages"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://jboss.org/schema/seam/pages http://jboss.org/schema/seam/pages-2.3.xsd"
+
+       no-conversation-view-id="/login.xhtml"
+       login-view-id="/login.xhtml">
+
+	<page login-required="true" view-id="/Pantallas/*">
+  <header name="X-UA-Compatible"/>
+ </page>
+
+    <exception class="org.hibernate.exception.JDBCConnectionException">
+  <redirect view-id="/error.xhtml">
+   <message severity="error">Error de conexion a la Base de Datos, por favor intente mas tarde</message>
+  </redirect>
+ </exception>
+
+   <exception class="org.jboss.seam.framework.EntityNotFoundException">
+  <redirect view-id="/error.xhtml">
+   <message severity="warn">Registro no encontrado</message>
+  </redirect>
+ </exception>
+ <exception class="javax.persistence.EntityNotFoundException">
+  <redirect view-id="/error.xhtml">
+   <message severity="warn">Registro no encontrado</message>
+  </redirect>
+ </exception>
+ <exception class="javax.persistence.EntityExistsException">
+  <redirect view-id="/error.xhtml">
+   <message severity="warn">Registro duplicado</message>
+  </redirect>
+ </exception>
+ <exception class="javax.persistence.OptimisticLockException">
+  <redirect view-id="/error.xhtml">
+   <message severity="warn">Otro usuario cambio el mismo dato, por favor intente despues</message>
+  </redirect>
+ </exception>
+ <exception class="org.jboss.seam.security.AuthorizationException">
+  <redirect view-id="/error.xhtml">
+   <message severity="error">Acceso denegado, su equipo sera reportado por intentar entrar a esta página.</message>
+  </redirect>
+ </exception>
+ <exception class="org.jboss.seam.security.NotLoggedInException">
+  <redirect view-id="/error.xhtml">
+   <message severity="warn">#{messages['org.jboss.seam.NotLoggedIn']}</message>
+  </redirect>
+ </exception>
+ <exception class="javax.faces.application.ViewExpiredException">
+  <redirect view-id="/error.xhtml">
+   <message severity="warn">Su sesión ha vencido, por favor intente de nuevo</message>
+  </redirect>
+ </exception>
+ <exception class="org.jboss.seam.ConcurrentRequestTimeoutException" log-level="trace">
+  <redirect view-id="/error.xhtml"/>
+ </exception>
+ <exception>
+  <redirect view-id="/error.xhtml">
+   <message severity="error">Error inesperado, por favor intente de nuevo</message>
+  </redirect>
+ </exception>
+ 
+<exception class="java.lang.Exception">
+<end-conversation/>
+<redirect view-id="/error.xhtml">
+<message severity="error">Error inesperado, por favor intente de nuevo</message>
+</redirect>
+</exception>
+
+<exception class="java.el.ELException">
+<end-conversation/>
+<redirect view-id="/error.xhtml">
+<message severity="error">Error inesperado, por favor intente de nuevo</message>
+</redirect>
+</exception>
+    
+</pages>

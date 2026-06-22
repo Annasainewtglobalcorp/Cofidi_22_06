@@ -1,0 +1,612 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="reporteUsuario" pageWidth="2300" pageHeight="595" orientation="Landscape" columnWidth="2260" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" isIgnorePagination="true" uuid="72a799c8-340e-4697-bc08-82f0a7763dfc">
+	<property name="ireport.zoom" value="2.143588810000002"/>
+	<property name="ireport.x" value="2639"/>
+	<property name="ireport.y" value="0"/>
+	<parameter name="fechasUltLog" class="java.util.Map<String, Object>"/>
+	<parameter name="origenes" class="java.util.Map<String, Object>"/>
+	<queryString>
+		<![CDATA[]]>
+	</queryString>
+	<field name="fecCreacion" class="java.util.Date">
+		<fieldDescription><![CDATA[fecCreacion]]></fieldDescription>
+	</field>
+	<field name="generarReporteUsuarios" class="java.lang.Boolean">
+		<fieldDescription><![CDATA[generarReporteUsuarios]]></fieldDescription>
+	</field>
+	<field name="apMaterno" class="java.lang.String">
+		<fieldDescription><![CDATA[apMaterno]]></fieldDescription>
+	</field>
+	<field name="administrarUsuarios" class="java.lang.Boolean">
+		<fieldDescription><![CDATA[administrarUsuarios]]></fieldDescription>
+	</field>
+	<field name="apPaterno" class="java.lang.String">
+		<fieldDescription><![CDATA[apPaterno]]></fieldDescription>
+	</field>
+	<field name="consultarBitacora" class="java.lang.Boolean">
+		<fieldDescription><![CDATA[consultarBitacora]]></fieldDescription>
+	</field>
+	<field name="consultarUsuarios" class="java.lang.Boolean">
+		<fieldDescription><![CDATA[consultarUsuarios]]></fieldDescription>
+	</field>
+	<field name="comentarios" class="java.lang.String">
+		<fieldDescription><![CDATA[comentarios]]></fieldDescription>
+	</field>
+	<field name="eliminarReg" class="java.lang.Boolean">
+		<fieldDescription><![CDATA[eliminarReg]]></fieldDescription>
+	</field>
+	<field name="consultarDocumentos" class="java.lang.Boolean">
+		<fieldDescription><![CDATA[consultarDocumentos]]></fieldDescription>
+	</field>
+	<field name="administrarCatalogos" class="java.lang.Boolean">
+		<fieldDescription><![CDATA[administrarCatalogos]]></fieldDescription>
+	</field>
+	<field name="userName" class="java.lang.String">
+		<fieldDescription><![CDATA[userName]]></fieldDescription>
+	</field>
+	<field name="puesto" class="java.lang.String">
+		<fieldDescription><![CDATA[puesto]]></fieldDescription>
+	</field>
+	<field name="correoElectronico" class="java.lang.String">
+		<fieldDescription><![CDATA[correoElectronico]]></fieldDescription>
+	</field>
+	<field name="cveUsuario" class="java.lang.String">
+		<fieldDescription><![CDATA[cveUsuario]]></fieldDescription>
+	</field>
+	<field name="cambiarContrasenia" class="java.lang.Boolean">
+		<fieldDescription><![CDATA[cambiarContrasenia]]></fieldDescription>
+	</field>
+	<field name="tipoUsuario" class="java.lang.Boolean">
+		<fieldDescription><![CDATA[tipoUsuario]]></fieldDescription>
+	</field>
+	<field name="nomUsuario" class="java.lang.String">
+		<fieldDescription><![CDATA[nomUsuario]]></fieldDescription>
+	</field>
+	<field name="fecUltimaModificacion" class="java.util.Date">
+		<fieldDescription><![CDATA[fecUltimaModificacion]]></fieldDescription>
+	</field>
+	<field name="fecVigencia" class="java.util.Date">
+		<fieldDescription><![CDATA[fecVigencia]]></fieldDescription>
+	</field>
+	<field name="xxcofidiEstadoCtTab" class="mx.com.televisa.cofidi.entity.XxcofidiEstadoCtTab">
+		<fieldDescription><![CDATA[xxcofidiEstadoCtTab]]></fieldDescription>
+	</field>
+	<field name="xxcofidiRolCtTab" class="mx.com.televisa.cofidi.entity.XxcofidiRolCtTab">
+		<fieldDescription><![CDATA[xxcofidiRolCtTab]]></fieldDescription>
+	</field>
+	<field name="xxcofidiUsuOriEmpTabs" class="java.util.Set">
+		<fieldDescription><![CDATA[xxcofidiUsuOriEmpTabs]]></fieldDescription>
+	</field>
+	<title>
+		<band height="22" splitType="Stretch">
+			<staticText>
+				<reportElement uuid="bd4f68b2-9e6a-4cdf-982b-45fa6e902b63" x="77" y="0" width="240" height="22"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[REPORTE DE USUARIOS.]]></text>
+			</staticText>
+		</band>
+	</title>
+	<columnHeader>
+		<band height="18" splitType="Stretch">
+			<staticText>
+				<reportElement uuid="279afeab-64ec-4c2f-acaf-964d2403474f" stretchType="RelativeToTallestObject" mode="Opaque" x="0" y="0" width="77" height="18" backcolor="#CCCCCC"/>
+				<box>
+					<topPen lineWidth="0.75"/>
+					<leftPen lineWidth="0.75"/>
+					<bottomPen lineWidth="0.75"/>
+					<rightPen lineWidth="0.75"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="8" isBold="true"/>
+				</textElement>
+				<text><![CDATA[USUARIO]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="bb35e4a2-51d4-41ea-b48f-80964a271162" stretchType="RelativeToTallestObject" mode="Opaque" x="77" y="0" width="240" height="18" backcolor="#CCCCCC"/>
+				<box>
+					<topPen lineWidth="0.75"/>
+					<leftPen lineWidth="0.75"/>
+					<bottomPen lineWidth="0.75"/>
+					<rightPen lineWidth="0.75"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="8" isBold="true"/>
+				</textElement>
+				<text><![CDATA[NOMBRE COMPLETO]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="68e73cbc-5a05-4c9c-bd69-ae3efc7d68c7" stretchType="RelativeToTallestObject" mode="Opaque" x="317" y="0" width="97" height="18" backcolor="#CCCCCC"/>
+				<box>
+					<topPen lineWidth="0.75"/>
+					<leftPen lineWidth="0.75"/>
+					<bottomPen lineWidth="0.75"/>
+					<rightPen lineWidth="0.75"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="8" isBold="true"/>
+				</textElement>
+				<text><![CDATA[PUESTO]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="5d649fd3-6697-4b4c-9d80-9c7691cf5ad0" stretchType="RelativeToTallestObject" mode="Opaque" x="414" y="0" width="119" height="18" backcolor="#CCCCCC"/>
+				<box>
+					<topPen lineWidth="0.75"/>
+					<leftPen lineWidth="0.75"/>
+					<bottomPen lineWidth="0.75"/>
+					<rightPen lineWidth="0.75"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="8" isBold="true"/>
+				</textElement>
+				<text><![CDATA[CORREO ELECTRÓNICO]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="a23730fb-3784-4ff4-a772-cc0c66130515" stretchType="RelativeToTallestObject" mode="Opaque" x="618" y="0" width="95" height="18" backcolor="#CCCCCC"/>
+				<box>
+					<topPen lineWidth="0.75"/>
+					<leftPen lineWidth="0.75"/>
+					<bottomPen lineWidth="0.75"/>
+					<rightPen lineWidth="0.75"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="8" isBold="true"/>
+				</textElement>
+				<text><![CDATA[FECHA VIGENCIA]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="274e1606-5b23-4a74-bdf1-c4bdfa2bb29c" stretchType="RelativeToTallestObject" mode="Opaque" x="533" y="0" width="85" height="18" backcolor="#CCCCCC"/>
+				<box>
+					<topPen lineWidth="0.75"/>
+					<leftPen lineWidth="0.75"/>
+					<bottomPen lineWidth="0.75"/>
+					<rightPen lineWidth="0.75"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="8" isBold="true"/>
+				</textElement>
+				<text><![CDATA[FECHA CREACIÓN]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="c60dca17-3c5f-4ba4-ad97-695a0645f550" stretchType="RelativeToTallestObject" mode="Opaque" x="713" y="0" width="85" height="18" backcolor="#CCCCCC"/>
+				<box>
+					<topPen lineWidth="0.75"/>
+					<leftPen lineWidth="0.75"/>
+					<bottomPen lineWidth="0.75"/>
+					<rightPen lineWidth="0.75"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="8" isBold="true"/>
+				</textElement>
+				<text><![CDATA[FECHA ULT MOD]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="a83af579-6250-4090-9a67-10404825b988" stretchType="RelativeToTallestObject" mode="Opaque" x="1083" y="0" width="168" height="18" backcolor="#CCCCCC"/>
+				<box>
+					<topPen lineWidth="0.75"/>
+					<leftPen lineWidth="0.75"/>
+					<bottomPen lineWidth="0.75"/>
+					<rightPen lineWidth="0.75"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="8" isBold="true"/>
+				</textElement>
+				<text><![CDATA[ROL]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="76c81fee-019b-47f9-8852-0249654f355a" stretchType="RelativeToTallestObject" mode="Opaque" x="1251" y="0" width="131" height="18" backcolor="#CCCCCC"/>
+				<box>
+					<topPen lineWidth="0.75"/>
+					<leftPen lineWidth="0.75"/>
+					<bottomPen lineWidth="0.75"/>
+					<rightPen lineWidth="0.75"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="8" isBold="true"/>
+				</textElement>
+				<text><![CDATA[STATUS]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="be91d6ab-1111-4b4a-abcc-a4b9a6952ae3" stretchType="RelativeToTallestObject" mode="Opaque" x="882" y="0" width="201" height="18" backcolor="#CCCCCC"/>
+				<box>
+					<topPen lineWidth="0.75"/>
+					<leftPen lineWidth="0.75"/>
+					<bottomPen lineWidth="0.75"/>
+					<rightPen lineWidth="0.75"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="8" isBold="true"/>
+				</textElement>
+				<text><![CDATA[COMENTARIOS]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="b857e227-a96c-4490-ab32-351800946c8f" stretchType="RelativeToTallestObject" mode="Opaque" x="1650" y="0" width="68" height="18" backcolor="#CCCCCC"/>
+				<box>
+					<topPen lineWidth="0.75"/>
+					<leftPen lineWidth="0.75"/>
+					<bottomPen lineWidth="0.75"/>
+					<rightPen lineWidth="0.75"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="8" isBold="true"/>
+				</textElement>
+				<text><![CDATA[ELIMINAR REG]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="ab6c2a4f-a905-4b03-80d4-5193dff509f0" stretchType="RelativeToTallestObject" mode="Opaque" x="1718" y="0" width="75" height="18" backcolor="#CCCCCC"/>
+				<box>
+					<topPen lineWidth="0.75"/>
+					<leftPen lineWidth="0.75"/>
+					<bottomPen lineWidth="0.75"/>
+					<rightPen lineWidth="0.75"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="8" isBold="true"/>
+				</textElement>
+				<text><![CDATA[CONS USUARIO]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="4ddb2266-1163-4003-9392-9282f4d85848" stretchType="RelativeToTallestObject" mode="Opaque" x="1793" y="0" width="66" height="18" backcolor="#CCCCCC"/>
+				<box>
+					<topPen lineWidth="0.75"/>
+					<leftPen lineWidth="0.75"/>
+					<bottomPen lineWidth="0.75"/>
+					<rightPen lineWidth="0.75"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="8" isBold="true"/>
+				</textElement>
+				<text><![CDATA[GENERAR REP]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="d8567825-2128-4385-917d-af4e8b2ecfd1" stretchType="RelativeToTallestObject" mode="Opaque" x="1859" y="0" width="77" height="18" backcolor="#CCCCCC"/>
+				<box>
+					<topPen lineWidth="0.75"/>
+					<leftPen lineWidth="0.75"/>
+					<bottomPen lineWidth="0.75"/>
+					<rightPen lineWidth="0.75"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="8" isBold="true"/>
+				</textElement>
+				<text><![CDATA[ADMIN USUARIO]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="935c00a5-65a6-48f4-9d10-ac23aa338e6e" stretchType="RelativeToTallestObject" mode="Opaque" x="1936" y="0" width="89" height="18" backcolor="#CCCCCC"/>
+				<box>
+					<topPen lineWidth="0.75"/>
+					<leftPen lineWidth="0.75"/>
+					<bottomPen lineWidth="0.75"/>
+					<rightPen lineWidth="0.75"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="8" isBold="true"/>
+				</textElement>
+				<text><![CDATA[CONS BITACORA]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="0b5f1399-5342-4dfc-a9ca-cf764ec1424e" stretchType="RelativeToTallestObject" mode="Opaque" x="2025" y="0" width="59" height="18" backcolor="#CCCCCC"/>
+				<box>
+					<topPen lineWidth="0.75"/>
+					<leftPen lineWidth="0.75"/>
+					<bottomPen lineWidth="0.75"/>
+					<rightPen lineWidth="0.75"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="8" isBold="true"/>
+				</textElement>
+				<text><![CDATA[CONS DOCS]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="e1c85f0f-2954-4ceb-8a20-e4b58885b492" stretchType="RelativeToTallestObject" mode="Opaque" x="2084" y="0" width="103" height="18" backcolor="#CCCCCC"/>
+				<box>
+					<topPen lineWidth="0.75"/>
+					<leftPen lineWidth="0.75"/>
+					<bottomPen lineWidth="0.75"/>
+					<rightPen lineWidth="0.75"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="8" isBold="true"/>
+				</textElement>
+				<text><![CDATA[ADMIN CATALOGOS]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="de827fa1-3380-4a74-8cf6-a5d75f8dbd4d" stretchType="RelativeToTallestObject" mode="Opaque" x="2187" y="0" width="73" height="18" backcolor="#CCCCCC"/>
+				<box>
+					<topPen lineWidth="0.75"/>
+					<leftPen lineWidth="0.75"/>
+					<bottomPen lineWidth="0.75"/>
+					<rightPen lineWidth="0.75"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="8" isBold="true"/>
+				</textElement>
+				<text><![CDATA[TIPO USUARIO]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="318debde-40d3-4eb5-99ee-edb8e46f22bd" stretchType="RelativeToTallestObject" mode="Opaque" x="1536" y="0" width="114" height="18" backcolor="#CCCCCC"/>
+				<box>
+					<topPen lineWidth="0.75"/>
+					<leftPen lineWidth="0.75"/>
+					<bottomPen lineWidth="0.75"/>
+					<rightPen lineWidth="0.75"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="8" isBold="true"/>
+				</textElement>
+				<text><![CDATA[CAMBIAR CONTRASEÑA]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="b99a7947-3b06-4272-bb5b-7450e922954d" stretchType="RelativeToTallestObject" mode="Opaque" x="1382" y="0" width="154" height="18" backcolor="#CCCCCC"/>
+				<box>
+					<topPen lineWidth="0.75"/>
+					<leftPen lineWidth="0.75"/>
+					<bottomPen lineWidth="0.75"/>
+					<rightPen lineWidth="0.75"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="8" isBold="true"/>
+				</textElement>
+				<text><![CDATA[ORIGEN(ES) ASIGNADO(S)]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="ff1ab5f9-676a-41df-aaed-563a8270be57" stretchType="RelativeToTallestObject" mode="Opaque" x="798" y="0" width="84" height="18" backcolor="#CCCCCC"/>
+				<box>
+					<topPen lineWidth="0.75"/>
+					<leftPen lineWidth="0.75"/>
+					<bottomPen lineWidth="0.75"/>
+					<rightPen lineWidth="0.75"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="8" isBold="true"/>
+				</textElement>
+				<text><![CDATA[ULTIMO ACCESO]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="20" splitType="Immediate">
+			<elementGroup>
+				<textField isStretchWithOverflow="true" isBlankWhenNull="true">
+					<reportElement uuid="5b67a101-076c-4558-a935-4d889ca1377f" stretchType="RelativeToTallestObject" mode="Transparent" x="2084" y="0" width="103" height="20" isPrintWhenDetailOverflows="true"/>
+					<box topPadding="1" leftPadding="1" bottomPadding="1" rightPadding="1">
+						<topPen lineWidth="0.5"/>
+						<leftPen lineWidth="0.5"/>
+						<bottomPen lineWidth="0.5"/>
+						<rightPen lineWidth="0.5"/>
+					</box>
+					<textElement textAlignment="Center" verticalAlignment="Middle" markup="none"/>
+					<textFieldExpression><![CDATA[mx.com.televisa.cofidi.utilities.Utils.validarSiNO($F{administrarCatalogos})]]></textFieldExpression>
+				</textField>
+				<textField isStretchWithOverflow="true" isBlankWhenNull="true">
+					<reportElement uuid="b1409d1a-8dc6-4fe1-be75-2965c9a29af8" stretchType="RelativeToTallestObject" mode="Transparent" x="2026" y="0" width="58" height="20" isPrintWhenDetailOverflows="true"/>
+					<box topPadding="1" leftPadding="1" bottomPadding="1" rightPadding="1">
+						<topPen lineWidth="0.5"/>
+						<leftPen lineWidth="0.5"/>
+						<bottomPen lineWidth="0.5"/>
+						<rightPen lineWidth="0.5"/>
+					</box>
+					<textElement textAlignment="Center" verticalAlignment="Middle" markup="none"/>
+					<textFieldExpression><![CDATA[mx.com.televisa.cofidi.utilities.Utils.validarSiNO($F{consultarDocumentos})]]></textFieldExpression>
+				</textField>
+				<textField isStretchWithOverflow="true" isBlankWhenNull="true">
+					<reportElement uuid="a6fb511e-b502-4e06-9c8d-6eaa7c3b8f87" stretchType="RelativeToTallestObject" mode="Transparent" x="1936" y="0" width="89" height="20" isPrintWhenDetailOverflows="true"/>
+					<box topPadding="1" leftPadding="1" bottomPadding="1" rightPadding="1">
+						<topPen lineWidth="0.5"/>
+						<leftPen lineWidth="0.5"/>
+						<bottomPen lineWidth="0.5"/>
+						<rightPen lineWidth="0.5"/>
+					</box>
+					<textElement textAlignment="Center" verticalAlignment="Middle" markup="none"/>
+					<textFieldExpression><![CDATA[mx.com.televisa.cofidi.utilities.Utils.validarSiNO($F{consultarBitacora})]]></textFieldExpression>
+				</textField>
+				<textField isStretchWithOverflow="true" isBlankWhenNull="true">
+					<reportElement uuid="ef9708f2-24a2-4484-a119-74495aff1799" stretchType="RelativeToTallestObject" mode="Transparent" x="1860" y="0" width="76" height="20" isPrintWhenDetailOverflows="true"/>
+					<box topPadding="1" leftPadding="1" bottomPadding="1" rightPadding="1">
+						<topPen lineWidth="0.5"/>
+						<leftPen lineWidth="0.5"/>
+						<bottomPen lineWidth="0.5"/>
+						<rightPen lineWidth="0.5"/>
+					</box>
+					<textElement textAlignment="Center" verticalAlignment="Middle" markup="none"/>
+					<textFieldExpression><![CDATA[mx.com.televisa.cofidi.utilities.Utils.validarSiNO($F{administrarUsuarios})]]></textFieldExpression>
+				</textField>
+				<textField isStretchWithOverflow="true" isBlankWhenNull="true">
+					<reportElement uuid="1ad6682b-8fdf-4387-b551-43ea6bcaf69b" stretchType="RelativeToTallestObject" mode="Transparent" x="1793" y="0" width="66" height="20" isPrintWhenDetailOverflows="true"/>
+					<box topPadding="1" leftPadding="1" bottomPadding="1" rightPadding="1">
+						<topPen lineWidth="0.5"/>
+						<leftPen lineWidth="0.5"/>
+						<bottomPen lineWidth="0.5"/>
+						<rightPen lineWidth="0.5"/>
+					</box>
+					<textElement textAlignment="Center" verticalAlignment="Middle" markup="none"/>
+					<textFieldExpression><![CDATA[mx.com.televisa.cofidi.utilities.Utils.validarSiNO($F{generarReporteUsuarios})]]></textFieldExpression>
+				</textField>
+				<textField isStretchWithOverflow="true" isBlankWhenNull="true">
+					<reportElement uuid="a7f395dc-510d-4efd-865a-f6fd5514037f" stretchType="RelativeToTallestObject" mode="Transparent" x="1718" y="0" width="75" height="20" isPrintWhenDetailOverflows="true"/>
+					<box topPadding="1" leftPadding="1" bottomPadding="1" rightPadding="1">
+						<topPen lineWidth="0.5"/>
+						<leftPen lineWidth="0.5"/>
+						<bottomPen lineWidth="0.5"/>
+						<rightPen lineWidth="0.5"/>
+					</box>
+					<textElement textAlignment="Center" verticalAlignment="Middle" markup="none"/>
+					<textFieldExpression><![CDATA[mx.com.televisa.cofidi.utilities.Utils.validarSiNO($F{consultarUsuarios})]]></textFieldExpression>
+				</textField>
+				<textField isStretchWithOverflow="true" isBlankWhenNull="true">
+					<reportElement uuid="c1d86b99-71b6-4644-88c6-8a879e057b55" stretchType="RelativeToTallestObject" mode="Transparent" x="1536" y="0" width="114" height="20" isPrintWhenDetailOverflows="true"/>
+					<box topPadding="1" leftPadding="1" bottomPadding="1" rightPadding="1">
+						<topPen lineWidth="0.5"/>
+						<leftPen lineWidth="0.5"/>
+						<bottomPen lineWidth="0.5"/>
+						<rightPen lineWidth="0.5"/>
+					</box>
+					<textElement textAlignment="Center" verticalAlignment="Middle" markup="none"/>
+					<textFieldExpression><![CDATA[mx.com.televisa.cofidi.utilities.Utils.validarSiNO($F{cambiarContrasenia})]]></textFieldExpression>
+				</textField>
+				<textField isStretchWithOverflow="true" isBlankWhenNull="true">
+					<reportElement uuid="b7b63415-a717-4f81-8cc7-5ec2fad5ac50" stretchType="RelativeToTallestObject" mode="Transparent" x="1650" y="0" width="67" height="20" isPrintWhenDetailOverflows="true"/>
+					<box topPadding="1" leftPadding="1" bottomPadding="1" rightPadding="1">
+						<topPen lineWidth="0.5"/>
+						<leftPen lineWidth="0.5"/>
+						<bottomPen lineWidth="0.5"/>
+						<rightPen lineWidth="0.5"/>
+					</box>
+					<textElement textAlignment="Center" verticalAlignment="Middle" markup="none"/>
+					<textFieldExpression><![CDATA[mx.com.televisa.cofidi.utilities.Utils.validarSiNO($F{eliminarReg})]]></textFieldExpression>
+				</textField>
+				<textField isStretchWithOverflow="true" isBlankWhenNull="true">
+					<reportElement uuid="6b9d645a-dbe3-4357-9111-2e22bbf1aba6" stretchType="RelativeToTallestObject" x="0" y="0" width="77" height="20" isPrintWhenDetailOverflows="true"/>
+					<box topPadding="1" leftPadding="1" bottomPadding="1" rightPadding="1">
+						<topPen lineWidth="0.5"/>
+						<leftPen lineWidth="0.5"/>
+						<bottomPen lineWidth="0.5"/>
+						<rightPen lineWidth="0.5"/>
+					</box>
+					<textElement verticalAlignment="Middle"/>
+					<textFieldExpression><![CDATA[$F{userName}]]></textFieldExpression>
+				</textField>
+				<textField isStretchWithOverflow="true" isBlankWhenNull="true">
+					<reportElement uuid="787737b9-5f4f-4e4a-9961-3e5e928d284c" stretchType="RelativeToTallestObject" x="317" y="0" width="97" height="20" isPrintWhenDetailOverflows="true"/>
+					<box topPadding="1" leftPadding="1" bottomPadding="1" rightPadding="1">
+						<topPen lineWidth="0.5"/>
+						<leftPen lineWidth="0.5"/>
+						<bottomPen lineWidth="0.5"/>
+						<rightPen lineWidth="0.5"/>
+					</box>
+					<textElement verticalAlignment="Middle"/>
+					<textFieldExpression><![CDATA[$F{puesto}]]></textFieldExpression>
+				</textField>
+				<textField isStretchWithOverflow="true" isBlankWhenNull="true">
+					<reportElement uuid="1574b532-9084-4564-9391-d0c4ad24484f" stretchType="RelativeToTallestObject" x="414" y="0" width="119" height="20" isPrintWhenDetailOverflows="true"/>
+					<box topPadding="1" leftPadding="1" bottomPadding="1" rightPadding="1">
+						<topPen lineWidth="0.5"/>
+						<leftPen lineWidth="0.5"/>
+						<bottomPen lineWidth="0.5"/>
+						<rightPen lineWidth="0.5"/>
+					</box>
+					<textElement verticalAlignment="Middle"/>
+					<textFieldExpression><![CDATA[$F{correoElectronico}]]></textFieldExpression>
+				</textField>
+				<textField isStretchWithOverflow="true" isBlankWhenNull="true">
+					<reportElement uuid="0168bdda-59ec-4435-a01b-58115346d03c" stretchType="RelativeToTallestObject" x="533" y="0" width="85" height="20" isPrintWhenDetailOverflows="true"/>
+					<box topPadding="1" leftPadding="1" bottomPadding="1" rightPadding="1">
+						<topPen lineWidth="0.5"/>
+						<leftPen lineWidth="0.5"/>
+						<bottomPen lineWidth="0.5"/>
+						<rightPen lineWidth="0.5"/>
+					</box>
+					<textElement verticalAlignment="Middle"/>
+					<textFieldExpression><![CDATA[mx.com.televisa.cofidi.utilities.Utils.formatearFecha($F{fecCreacion}, mx.com.televisa.cofidi.utilities.Utils.liDD_MM_YYYY)]]></textFieldExpression>
+				</textField>
+				<textField isStretchWithOverflow="true" isBlankWhenNull="true">
+					<reportElement uuid="eb176431-ff1d-4252-89ea-0046e06e22bc" stretchType="RelativeToTallestObject" x="618" y="0" width="95" height="20" isPrintWhenDetailOverflows="true"/>
+					<box topPadding="1" leftPadding="1" bottomPadding="1" rightPadding="1">
+						<topPen lineWidth="0.5"/>
+						<leftPen lineWidth="0.5"/>
+						<bottomPen lineWidth="0.5"/>
+						<rightPen lineWidth="0.5"/>
+					</box>
+					<textElement verticalAlignment="Middle"/>
+					<textFieldExpression><![CDATA[mx.com.televisa.cofidi.utilities.Utils.formatearFecha($F{fecVigencia}, mx.com.televisa.cofidi.utilities.Utils.liDD_MM_YYYY)]]></textFieldExpression>
+				</textField>
+				<textField isStretchWithOverflow="true" isBlankWhenNull="true">
+					<reportElement uuid="c6eb1f89-9f01-4d0b-a11e-6475d7013311" stretchType="RelativeToTallestObject" x="713" y="0" width="85" height="20" isPrintWhenDetailOverflows="true"/>
+					<box topPadding="1" leftPadding="1" bottomPadding="1" rightPadding="1">
+						<topPen lineWidth="0.5"/>
+						<leftPen lineWidth="0.5"/>
+						<bottomPen lineWidth="0.5"/>
+						<rightPen lineWidth="0.5"/>
+					</box>
+					<textElement verticalAlignment="Middle"/>
+					<textFieldExpression><![CDATA[mx.com.televisa.cofidi.utilities.Utils.formatearFecha($F{fecUltimaModificacion}, mx.com.televisa.cofidi.utilities.Utils.liDD_MM_YYYY)]]></textFieldExpression>
+				</textField>
+				<textField isStretchWithOverflow="true" isBlankWhenNull="true">
+					<reportElement uuid="0a342968-e6c5-4d35-a0f2-d836767d714c" stretchType="RelativeToTallestObject" x="77" y="0" width="240" height="20" isPrintWhenDetailOverflows="true"/>
+					<box topPadding="1" leftPadding="1" bottomPadding="1" rightPadding="1">
+						<topPen lineWidth="0.5"/>
+						<leftPen lineWidth="0.5"/>
+						<bottomPen lineWidth="0.5"/>
+						<rightPen lineWidth="0.5"/>
+					</box>
+					<textElement verticalAlignment="Middle"/>
+					<textFieldExpression><![CDATA[$F{apPaterno}+" "+$F{apMaterno}+" "+$F{nomUsuario}]]></textFieldExpression>
+				</textField>
+				<textField isStretchWithOverflow="true" isBlankWhenNull="true">
+					<reportElement uuid="afec26aa-f423-43c1-a936-69593f393a28" stretchType="RelativeToTallestObject" x="882" y="0" width="201" height="20" isPrintWhenDetailOverflows="true"/>
+					<box topPadding="1" leftPadding="1" bottomPadding="1" rightPadding="1">
+						<topPen lineWidth="0.5"/>
+						<leftPen lineWidth="0.5"/>
+						<bottomPen lineWidth="0.5"/>
+						<rightPen lineWidth="0.5"/>
+					</box>
+					<textElement verticalAlignment="Middle"/>
+					<textFieldExpression><![CDATA[$F{comentarios}]]></textFieldExpression>
+				</textField>
+				<textField isStretchWithOverflow="true" isBlankWhenNull="true">
+					<reportElement uuid="4f599571-5671-4027-85f5-1bb65ff7c5d3" stretchType="RelativeToTallestObject" x="1083" y="0" width="168" height="20" isPrintWhenDetailOverflows="true"/>
+					<box topPadding="1" leftPadding="1" bottomPadding="1" rightPadding="1">
+						<topPen lineWidth="0.5"/>
+						<leftPen lineWidth="0.5"/>
+						<bottomPen lineWidth="0.5"/>
+						<rightPen lineWidth="0.5"/>
+					</box>
+					<textElement textAlignment="Center" verticalAlignment="Middle"/>
+					<textFieldExpression><![CDATA[""+$F{xxcofidiRolCtTab}.getRol()]]></textFieldExpression>
+				</textField>
+				<textField isStretchWithOverflow="true" isBlankWhenNull="true">
+					<reportElement uuid="5f86d450-a430-44b2-badb-e686eceb912e" stretchType="RelativeToTallestObject" x="1251" y="0" width="131" height="20" isPrintWhenDetailOverflows="true"/>
+					<box topPadding="1" leftPadding="1" bottomPadding="1" rightPadding="1">
+						<topPen lineWidth="0.5"/>
+						<leftPen lineWidth="0.5"/>
+						<bottomPen lineWidth="0.5"/>
+						<rightPen lineWidth="0.5"/>
+					</box>
+					<textElement textAlignment="Center" verticalAlignment="Middle"/>
+					<textFieldExpression><![CDATA[""+$F{xxcofidiEstadoCtTab}.getEstado()]]></textFieldExpression>
+				</textField>
+				<textField isStretchWithOverflow="true" isBlankWhenNull="true">
+					<reportElement uuid="f32a3992-18a4-4c1f-91c8-719e6eefb774" stretchType="RelativeToTallestObject" x="2187" y="0" width="73" height="20" isPrintWhenDetailOverflows="true"/>
+					<box topPadding="1" leftPadding="1" bottomPadding="1" rightPadding="1">
+						<topPen lineWidth="0.5"/>
+						<leftPen lineWidth="0.5"/>
+						<bottomPen lineWidth="0.5"/>
+						<rightPen lineWidth="0.5"/>
+					</box>
+					<textElement textAlignment="Center" verticalAlignment="Middle"/>
+					<textFieldExpression><![CDATA[$F{tipoUsuario} ? "COFIDI" : "LDAP"]]></textFieldExpression>
+				</textField>
+				<textField isStretchWithOverflow="true" isBlankWhenNull="true">
+					<reportElement uuid="1beef5c8-6bc1-460d-85b3-761ec047691b" stretchType="RelativeToTallestObject" x="1382" y="0" width="154" height="20" isPrintWhenDetailOverflows="true"/>
+					<box topPadding="1" leftPadding="1" bottomPadding="1" rightPadding="1">
+						<topPen lineWidth="0.5"/>
+						<leftPen lineWidth="0.5"/>
+						<bottomPen lineWidth="0.5"/>
+						<rightPen lineWidth="0.5"/>
+					</box>
+					<textElement textAlignment="Center" verticalAlignment="Middle"/>
+					<textFieldExpression><![CDATA[$P{origenes}.get($F{userName})]]></textFieldExpression>
+				</textField>
+				<textField isStretchWithOverflow="true" isBlankWhenNull="true">
+					<reportElement uuid="ff6d66c1-514a-4c55-aecd-a533cad1ada6" stretchType="RelativeToTallestObject" x="798" y="0" width="84" height="20" isPrintWhenDetailOverflows="true"/>
+					<box topPadding="1" leftPadding="1" bottomPadding="1" rightPadding="1">
+						<topPen lineWidth="0.5"/>
+						<leftPen lineWidth="0.5"/>
+						<bottomPen lineWidth="0.5"/>
+						<rightPen lineWidth="0.5"/>
+					</box>
+					<textElement verticalAlignment="Middle"/>
+					<textFieldExpression><![CDATA[$P{fechasUltLog}.get($F{userName})]]></textFieldExpression>
+				</textField>
+			</elementGroup>
+		</band>
+		<band height="20" splitType="Immediate">
+			<subreport runToBottom="false">
+				<reportElement uuid="6ef76740-0b9b-4700-9340-ebdb346e8dec" stretchType="RelativeToTallestObject" x="77" y="0" width="456" height="20" isPrintWhenDetailOverflows="true"/>
+				<dataSourceExpression><![CDATA[new net.sf.jasperreports.engine.data.JRBeanCollectionDataSource(new java.util.ArrayList($F{xxcofidiUsuOriEmpTabs}))]]></dataSourceExpression>
+				<subreportExpression><![CDATA["subreporte_usuario.jasper"]]></subreportExpression>
+			</subreport>
+		</band>
+	</detail>
+</jasperReport>
