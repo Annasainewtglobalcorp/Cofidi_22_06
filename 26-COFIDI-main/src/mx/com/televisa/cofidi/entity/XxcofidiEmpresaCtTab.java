@@ -1,3 +1,4 @@
+ /* This application remediation was done for embedded Oracle SQL to make it compatible with PostgreSQL with Newt DMAP Version: v2026.05.0.2_v8.6.0.9 on Date: 22-Jun-2026 */
 /*
  * Project: COFIDI
  * 
@@ -48,13 +49,27 @@ import mx.com.televisa.cofidi.utilities.Constantes;
 */
 @Entity
 @Table(name = "XXCOFIDI_EMPRESA_CT_TAB", schema = Constantes.lsSCHEMA)
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier16
+DMAP ConvertedQuery - select e from XxcofidiEmpresaCtTab e where e.xxcofidiEstadoCtTab=1 order by e.nomEmpresa
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier15
+DMAP ConvertedQuery - select e from XxcofidiEmpresaCtTab e where e.xxcofidiEstadoCtTab=1 order by e.nomEmpresa
+**/
+
 @NamedQueries({ @NamedQuery(name = "selEmpresas", query = "select e from XxcofidiEmpresaCtTab e where e.xxcofidiEstadoCtTab=1 order by e.nomEmpresa") })
 public class XxcofidiEmpresaCtTab implements java.io.Serializable {
 
     // Variable autogenerada por la herramienta
-    private static final long               serialVersionUID            = 106366823228668827L;
+    private static final long               serialVersionUID            = 106366823228668827L; // DMAP Comment : Dead Code Detected - The Following Field has no reference serialVersionUID
 
     // Variable autogenerada por la herramienta
+/**
+DMAP TAG:  Annotation Converted 
+DMAP ConvertedQuery : @Column(precision = 22, scale = 3)
+**/
     private BigDecimal                      idEmpresaPk;
     // Variable autogenerada por la herramienta
     private XxcofidiEstadoCtTab             xxcofidiEstadoCtTab;
@@ -86,12 +101,12 @@ public class XxcofidiEmpresaCtTab implements java.io.Serializable {
     @Column(name = "ID_EMPRESA_PK", unique = true, precision = 22, scale = 0)
     @GeneratedValue(generator = "empresa_sequence")
     @SequenceGenerator(name = "empresa_sequence", sequenceName = "XXCOFIDI_EMPRESA_SQ", allocationSize = 1)
-    public BigDecimal getIdEmpresaPk() {
+    public BigDecimal getIdEmpresaPk() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getIdEmpresaPk
         return this.idEmpresaPk;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setIdEmpresaPk(BigDecimal idEmpresaPk) {
+    public void setIdEmpresaPk(BigDecimal idEmpresaPk) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setIdEmpresaPk
         this.idEmpresaPk = idEmpresaPk;
     }
 
@@ -99,24 +114,24 @@ public class XxcofidiEmpresaCtTab implements java.io.Serializable {
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "ID_ESTADO_FK", nullable = false)
     @NotNull
-    public XxcofidiEstadoCtTab getXxcofidiEstadoCtTab() {
+    public XxcofidiEstadoCtTab getXxcofidiEstadoCtTab() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getXxcofidiEstadoCtTab
         return this.xxcofidiEstadoCtTab;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setXxcofidiEstadoCtTab(XxcofidiEstadoCtTab xxcofidiEstadoCtTab) {
+    public void setXxcofidiEstadoCtTab(XxcofidiEstadoCtTab xxcofidiEstadoCtTab) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setXxcofidiEstadoCtTab
         this.xxcofidiEstadoCtTab = xxcofidiEstadoCtTab;
     }
 
     // Metodo autogenerado por la herramienta
     @Column(name = "NOM_EMPRESA", nullable = false)
     @NotNull
-    public String getNomEmpresa() {
+    public String getNomEmpresa() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getNomEmpresa
         return this.nomEmpresa;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setNomEmpresa(String nomEmpresa) {
+    public void setNomEmpresa(String nomEmpresa) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setNomEmpresa
         this.nomEmpresa = nomEmpresa;
     }
 
@@ -124,71 +139,71 @@ public class XxcofidiEmpresaCtTab implements java.io.Serializable {
     @Column(name = "RFC", nullable = false, length = 13)
     @NotNull
     @Size(max = 13)
-    public String getRfc() {
+    public String getRfc() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getRfc
         return this.rfc;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setRfc(String rfc) {
+    public void setRfc(String rfc) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setRfc
         this.rfc = rfc;
     }
 
     // Metodo autogenerado por la herramienta
     @Column(name = "COD_CIA", length = 3)
     @Size(max = 3)
-    public String getCodCia() {
+    public String getCodCia() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getCodCia
         return this.codCia;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setCodCia(String codCia) {
+    public void setCodCia(String codCia) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setCodCia
         this.codCia = codCia;
     }
 
     // Metodo autogenerado por la herramienta
     @OneToMany(fetch = FetchType.LAZY, mappedBy = "xxcofidiEmpresaCtTab")
-    public Set<XxcofidiSeriesEmpresaTab> getXxcofidiSeriesEmpresaTabs() {
+    public Set<XxcofidiSeriesEmpresaTab> getXxcofidiSeriesEmpresaTabs() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getXxcofidiSeriesEmpresaTabs
         return this.xxcofidiSeriesEmpresaTabs;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setXxcofidiSeriesEmpresaTabs(
+    public void setXxcofidiSeriesEmpresaTabs( // DMAP Comment : Dead Code Detected - The Following Method has no reference setXxcofidiSeriesEmpresaTabs
             Set<XxcofidiSeriesEmpresaTab> xxcofidiSeriesEmpresaTabs) {
         this.xxcofidiSeriesEmpresaTabs = xxcofidiSeriesEmpresaTabs;
     }
 
     // Metodo autogenerado por la herramienta
     @OneToMany(fetch = FetchType.LAZY, mappedBy = "xxcofidiEmpresaCtTab")
-    public Set<XxcofidiUsuOriEmpTab> getXxcofidiUsuOriEmpTabs() {
+    public Set<XxcofidiUsuOriEmpTab> getXxcofidiUsuOriEmpTabs() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getXxcofidiUsuOriEmpTabs
         return this.xxcofidiUsuOriEmpTabs;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setXxcofidiUsuOriEmpTabs(
+    public void setXxcofidiUsuOriEmpTabs( // DMAP Comment : Dead Code Detected - The Following Method has no reference setXxcofidiUsuOriEmpTabs
             Set<XxcofidiUsuOriEmpTab> xxcofidiUsuOriEmpTabs) {
         this.xxcofidiUsuOriEmpTabs = xxcofidiUsuOriEmpTabs;
     }
 
     // Metodo autogenerado por la herramienta
     @OneToMany(fetch = FetchType.LAZY, mappedBy = "xxcofidiEmpresaCtTab")
-    public Set<XxcofidiEmpOriSerTab> getXxcofidiEmpOriSerTabs() {
+    public Set<XxcofidiEmpOriSerTab> getXxcofidiEmpOriSerTabs() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getXxcofidiEmpOriSerTabs
         return this.xxcofidiEmpOriSerTabs;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setXxcofidiEmpOriSerTabs(
+    public void setXxcofidiEmpOriSerTabs( // DMAP Comment : Dead Code Detected - The Following Method has no reference setXxcofidiEmpOriSerTabs
             Set<XxcofidiEmpOriSerTab> xxcofidiEmpOriSerTabs) {
         this.xxcofidiEmpOriSerTabs = xxcofidiEmpOriSerTabs;
     }
 
     // Metodo autogenerado por la herramienta
     @OneToMany(fetch = FetchType.LAZY, mappedBy = "xxcofidiEmpresaCtTab")
-    public Set<XxcofidiEmpresaSerieUsuTab> getXxcofidiEmpresaSerieUsuTabs() {
+    public Set<XxcofidiEmpresaSerieUsuTab> getXxcofidiEmpresaSerieUsuTabs() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getXxcofidiEmpresaSerieUsuTabs
         return this.xxcofidiEmpresaSerieUsuTabs;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setXxcofidiEmpresaSerieUsuTabs(
+    public void setXxcofidiEmpresaSerieUsuTabs( // DMAP Comment : Dead Code Detected - The Following Method has no reference setXxcofidiEmpresaSerieUsuTabs
             Set<XxcofidiEmpresaSerieUsuTab> xxcofidiEmpresaSerieUsuTabs) {
         this.xxcofidiEmpresaSerieUsuTabs = xxcofidiEmpresaSerieUsuTabs;
     }

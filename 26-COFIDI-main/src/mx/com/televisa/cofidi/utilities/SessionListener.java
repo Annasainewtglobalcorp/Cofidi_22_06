@@ -26,7 +26,7 @@ public class SessionListener implements HttpSessionListener {
      * @return false si el usuario no tienen una sesion activa, true en caso
      *         contrario
      */
-    public static boolean validarSesion(Integer tiPkUsuario) {
+    public static boolean validarSesion(Integer tiPkUsuario) { // DMAP Comment : Dead Code Detected - The Following Method has no reference validarSesion
         poLOGGER.info("Usuarios Logeados: " + paMapaSesiones.size());
         if (paMapaSesiones.containsKey(tiPkUsuario)) {
             poLOGGER.info("Logeando usuario: " + tiPkUsuario);
@@ -50,7 +50,7 @@ public class SessionListener implements HttpSessionListener {
     /**
      * Metodo que escucha cuando una sesion es creada
      */
-    public void sessionCreated(HttpSessionEvent event) {
+    public void sessionCreated(HttpSessionEvent event) { // DMAP Comment : Dead Code Detected - The Following Method has no reference sessionCreated
         // log.info("Sesion creada...");
         // No utilizado
     }
@@ -58,7 +58,7 @@ public class SessionListener implements HttpSessionListener {
     /**
      * Metodo que escucha cuando una sesion es destruida
      */
-    public void sessionDestroyed(HttpSessionEvent event) {
+    public void sessionDestroyed(HttpSessionEvent event) { // DMAP Comment : Dead Code Detected - The Following Method has no reference sessionDestroyed
         HttpSession session = event.getSession();
         // poLOGGER.info("Destruyendo session: " + session.getId());
         XxcofidiUsuarioTab usrSesion = (XxcofidiUsuarioTab) session

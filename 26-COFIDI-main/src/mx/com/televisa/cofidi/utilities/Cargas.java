@@ -69,7 +69,7 @@ import com.google.common.io.Files;
 public class Cargas implements Serializable {
 
     // Variable autogenerada por la herramienta
-    private static final long serialVersionUID = 5092853943202564015L;
+    private static final long serialVersionUID = 5092853943202564015L; // DMAP Comment : Dead Code Detected - The Following Field has no reference serialVersionUID
     private static final Logger poLOGGER = Logger.getLogger(Cargas.class);
     public static boolean pbCargaEnEjecucion = false;
     public static boolean pbEjecutar = true;
@@ -97,11 +97,11 @@ public class Cargas implements Serializable {
         Cargas.pbCargaEnEjecucion = pbCargaEnEjecucion;
     }
 
-    public static boolean isPbEjecutar() {
+    public static boolean isPbEjecutar() { // DMAP Comment : Dead Code Detected - The Following Method has no reference isPbEjecutar
         return pbEjecutar;
     }
 
-    public static void setPbEjecutar(boolean pbEjecutar) {
+    public static void setPbEjecutar(boolean pbEjecutar) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setPbEjecutar
         Cargas.pbEjecutar = pbEjecutar;
     }
 
@@ -109,7 +109,7 @@ public class Cargas implements Serializable {
      * Metodo para hacer la carga inicial a partir de los origenes y pacs
      * definidos
      */
-    public String cargaInicialFile() {
+    public String cargaInicialFile() { // DMAP Comment : Dead Code Detected - The Following Method has no reference cargaInicialFile
 
         if (!pbCargaEnEjecucion) {
 
@@ -1746,7 +1746,7 @@ public class Cargas implements Serializable {
      * @param tsRutaCarpeta
      *            Ruta de la carpeta donde se borraran archivos
      */
-    public void limpiaCarpeta(String tsRutaCarpeta) {
+    public void limpiaCarpeta(String tsRutaCarpeta) { // DMAP Comment : Dead Code Detected - The Following Method has no reference limpiaCarpeta
 
         File[] laArhivos = readDirectoryFileNames(tsRutaCarpeta);
         Set<File> laSetArchivos = new HashSet<File>(Arrays.asList(laArhivos));
@@ -2116,7 +2116,7 @@ public class Cargas implements Serializable {
      * llamada manual a la carga continua realizada en ProcesoSchedule
      */
     @SuppressWarnings("unchecked")
-    public void cargaContinua() {
+    public void cargaContinua() { // DMAP Comment : Dead Code Detected - The Following Method has no reference cargaContinua
         poLOGGER.info("Cargas.cargaContinua: " + new Date());
 
         if (Cargas.isPbCargaEnEjecucion()) {

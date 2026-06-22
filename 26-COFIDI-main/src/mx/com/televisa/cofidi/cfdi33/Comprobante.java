@@ -625,7 +625,7 @@ public class Comprobante {
      *     {@link Comprobante.CfdiRelacionados }
      *     
      */
-    public Comprobante.CfdiRelacionados getCfdiRelacionados() {
+    public Comprobante.CfdiRelacionados getCfdiRelacionados() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getCfdiRelacionados
         return cfdiRelacionados;
     }
 
@@ -637,7 +637,7 @@ public class Comprobante {
      *     {@link Comprobante.CfdiRelacionados }
      *     
      */
-    public void setCfdiRelacionados(Comprobante.CfdiRelacionados value) {
+    public void setCfdiRelacionados(Comprobante.CfdiRelacionados value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setCfdiRelacionados
         this.cfdiRelacionados = value;
     }
 
@@ -649,7 +649,7 @@ public class Comprobante {
      *     {@link Comprobante.Emisor }
      *     
      */
-    public Comprobante.Emisor getEmisor() {
+    public Comprobante.Emisor getEmisor() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getEmisor
         return emisor;
     }
 
@@ -661,7 +661,7 @@ public class Comprobante {
      *     {@link Comprobante.Emisor }
      *     
      */
-    public void setEmisor(Comprobante.Emisor value) {
+    public void setEmisor(Comprobante.Emisor value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setEmisor
         this.emisor = value;
     }
 
@@ -673,7 +673,7 @@ public class Comprobante {
      *     {@link Comprobante.Receptor }
      *     
      */
-    public Comprobante.Receptor getReceptor() {
+    public Comprobante.Receptor getReceptor() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getReceptor
         return receptor;
     }
 
@@ -685,7 +685,7 @@ public class Comprobante {
      *     {@link Comprobante.Receptor }
      *     
      */
-    public void setReceptor(Comprobante.Receptor value) {
+    public void setReceptor(Comprobante.Receptor value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setReceptor
         this.receptor = value;
     }
 
@@ -697,7 +697,7 @@ public class Comprobante {
      *     {@link Comprobante.Conceptos }
      *     
      */
-    public Comprobante.Conceptos getConceptos() {
+    public Comprobante.Conceptos getConceptos() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getConceptos
         return conceptos;
     }
 
@@ -709,7 +709,7 @@ public class Comprobante {
      *     {@link Comprobante.Conceptos }
      *     
      */
-    public void setConceptos(Comprobante.Conceptos value) {
+    public void setConceptos(Comprobante.Conceptos value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setConceptos
         this.conceptos = value;
     }
 
@@ -721,7 +721,7 @@ public class Comprobante {
      *     {@link Comprobante.Impuestos }
      *     
      */
-    public Comprobante.Impuestos getImpuestos() {
+    public Comprobante.Impuestos getImpuestos() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getImpuestos
         return impuestos;
     }
 
@@ -733,7 +733,7 @@ public class Comprobante {
      *     {@link Comprobante.Impuestos }
      *     
      */
-    public void setImpuestos(Comprobante.Impuestos value) {
+    public void setImpuestos(Comprobante.Impuestos value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setImpuestos
         this.impuestos = value;
     }
 
@@ -759,7 +759,7 @@ public class Comprobante {
      * 
      * 
      */
-    public List<Comprobante.Complemento> getComplemento() {
+    public List<Comprobante.Complemento> getComplemento() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getComplemento
         if (complemento == null) {
             complemento = new ArrayList<Comprobante.Complemento>();
         }
@@ -774,7 +774,7 @@ public class Comprobante {
      *     {@link Comprobante.Addenda }
      *     
      */
-    public Comprobante.Addenda getAddenda() {
+    public Comprobante.Addenda getAddenda() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getAddenda
         return addenda;
     }
 
@@ -786,7 +786,7 @@ public class Comprobante {
      *     {@link Comprobante.Addenda }
      *     
      */
-    public void setAddenda(Comprobante.Addenda value) {
+    public void setAddenda(Comprobante.Addenda value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setAddenda
         this.addenda = value;
     }
 
@@ -798,7 +798,7 @@ public class Comprobante {
      *     {@link String }
      *     
      */
-    public String getVersion() {
+    public String getVersion() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getVersion
         if (version == null) {
             return "3.3";
         } else {
@@ -814,7 +814,7 @@ public class Comprobante {
      *     {@link String }
      *     
      */
-    public void setVersion(String value) {
+    public void setVersion(String value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setVersion
         this.version = value;
     }
 
@@ -826,7 +826,7 @@ public class Comprobante {
      *     {@link String }
      *     
      */
-    public String getSerie() {
+    public String getSerie() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getSerie
         return serie;
     }
 
@@ -838,7 +838,7 @@ public class Comprobante {
      *     {@link String }
      *     
      */
-    public void setSerie(String value) {
+    public void setSerie(String value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setSerie
         this.serie = value;
     }
 
@@ -850,7 +850,7 @@ public class Comprobante {
      *     {@link String }
      *     
      */
-    public String getFolio() {
+    public String getFolio() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getFolio
         return folio;
     }
 
@@ -862,7 +862,7 @@ public class Comprobante {
      *     {@link String }
      *     
      */
-    public void setFolio(String value) {
+    public void setFolio(String value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setFolio
         this.folio = value;
     }
 
@@ -874,7 +874,7 @@ public class Comprobante {
      *     {@link XMLGregorianCalendar }
      *     
      */
-    public XMLGregorianCalendar getFecha() {
+    public XMLGregorianCalendar getFecha() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getFecha
         return fecha;
     }
 
@@ -886,7 +886,7 @@ public class Comprobante {
      *     {@link XMLGregorianCalendar }
      *     
      */
-    public void setFecha(XMLGregorianCalendar value) {
+    public void setFecha(XMLGregorianCalendar value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setFecha
         this.fecha = value;
     }
 
@@ -898,7 +898,7 @@ public class Comprobante {
      *     {@link String }
      *     
      */
-    public String getSello() {
+    public String getSello() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getSello
         return sello;
     }
 
@@ -910,7 +910,7 @@ public class Comprobante {
      *     {@link String }
      *     
      */
-    public void setSello(String value) {
+    public void setSello(String value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setSello
         this.sello = value;
     }
 
@@ -922,7 +922,7 @@ public class Comprobante {
      *     {@link String }
      *     
      */
-    public String getFormaPago() {
+    public String getFormaPago() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getFormaPago
         return formaPago;
     }
 
@@ -934,7 +934,7 @@ public class Comprobante {
      *     {@link String }
      *     
      */
-    public void setFormaPago(String value) {
+    public void setFormaPago(String value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setFormaPago
         this.formaPago = value;
     }
 
@@ -946,7 +946,7 @@ public class Comprobante {
      *     {@link String }
      *     
      */
-    public String getNoCertificado() {
+    public String getNoCertificado() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getNoCertificado
         return noCertificado;
     }
 
@@ -958,7 +958,7 @@ public class Comprobante {
      *     {@link String }
      *     
      */
-    public void setNoCertificado(String value) {
+    public void setNoCertificado(String value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setNoCertificado
         this.noCertificado = value;
     }
 
@@ -970,7 +970,7 @@ public class Comprobante {
      *     {@link String }
      *     
      */
-    public String getCertificado() {
+    public String getCertificado() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getCertificado
         return certificado;
     }
 
@@ -982,7 +982,7 @@ public class Comprobante {
      *     {@link String }
      *     
      */
-    public void setCertificado(String value) {
+    public void setCertificado(String value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setCertificado
         this.certificado = value;
     }
 
@@ -994,7 +994,7 @@ public class Comprobante {
      *     {@link String }
      *     
      */
-    public String getCondicionesDePago() {
+    public String getCondicionesDePago() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getCondicionesDePago
         return condicionesDePago;
     }
 
@@ -1006,7 +1006,7 @@ public class Comprobante {
      *     {@link String }
      *     
      */
-    public void setCondicionesDePago(String value) {
+    public void setCondicionesDePago(String value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setCondicionesDePago
         this.condicionesDePago = value;
     }
 
@@ -1018,7 +1018,7 @@ public class Comprobante {
      *     {@link BigDecimal }
      *     
      */
-    public BigDecimal getSubTotal() {
+    public BigDecimal getSubTotal() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getSubTotal
         return subTotal;
     }
 
@@ -1030,7 +1030,7 @@ public class Comprobante {
      *     {@link BigDecimal }
      *     
      */
-    public void setSubTotal(BigDecimal value) {
+    public void setSubTotal(BigDecimal value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setSubTotal
         this.subTotal = value;
     }
 
@@ -1042,7 +1042,7 @@ public class Comprobante {
      *     {@link BigDecimal }
      *     
      */
-    public BigDecimal getDescuento() {
+    public BigDecimal getDescuento() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getDescuento
         return descuento;
     }
 
@@ -1054,7 +1054,7 @@ public class Comprobante {
      *     {@link BigDecimal }
      *     
      */
-    public void setDescuento(BigDecimal value) {
+    public void setDescuento(BigDecimal value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setDescuento
         this.descuento = value;
     }
 
@@ -1066,7 +1066,7 @@ public class Comprobante {
      *     {@link CMoneda }
      *     
      */
-    public CMoneda getMoneda() {
+    public CMoneda getMoneda() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getMoneda
         return moneda;
     }
 
@@ -1078,7 +1078,7 @@ public class Comprobante {
      *     {@link CMoneda }
      *     
      */
-    public void setMoneda(CMoneda value) {
+    public void setMoneda(CMoneda value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setMoneda
         this.moneda = value;
     }
 
@@ -1090,7 +1090,7 @@ public class Comprobante {
      *     {@link BigDecimal }
      *     
      */
-    public BigDecimal getTipoCambio() {
+    public BigDecimal getTipoCambio() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getTipoCambio
         return tipoCambio;
     }
 
@@ -1102,7 +1102,7 @@ public class Comprobante {
      *     {@link BigDecimal }
      *     
      */
-    public void setTipoCambio(BigDecimal value) {
+    public void setTipoCambio(BigDecimal value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setTipoCambio
         this.tipoCambio = value;
     }
 
@@ -1114,7 +1114,7 @@ public class Comprobante {
      *     {@link BigDecimal }
      *     
      */
-    public BigDecimal getTotal() {
+    public BigDecimal getTotal() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getTotal
         return total;
     }
 
@@ -1126,7 +1126,7 @@ public class Comprobante {
      *     {@link BigDecimal }
      *     
      */
-    public void setTotal(BigDecimal value) {
+    public void setTotal(BigDecimal value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setTotal
         this.total = value;
     }
 
@@ -1138,7 +1138,7 @@ public class Comprobante {
      *     {@link CTipoDeComprobante }
      *     
      */
-    public CTipoDeComprobante getTipoDeComprobante() {
+    public CTipoDeComprobante getTipoDeComprobante() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getTipoDeComprobante
         return tipoDeComprobante;
     }
 
@@ -1150,7 +1150,7 @@ public class Comprobante {
      *     {@link CTipoDeComprobante }
      *     
      */
-    public void setTipoDeComprobante(CTipoDeComprobante value) {
+    public void setTipoDeComprobante(CTipoDeComprobante value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setTipoDeComprobante
         this.tipoDeComprobante = value;
     }
 
@@ -1162,7 +1162,7 @@ public class Comprobante {
      *     {@link CMetodoPago }
      *     
      */
-    public CMetodoPago getMetodoPago() {
+    public CMetodoPago getMetodoPago() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getMetodoPago
         return metodoPago;
     }
 
@@ -1174,7 +1174,7 @@ public class Comprobante {
      *     {@link CMetodoPago }
      *     
      */
-    public void setMetodoPago(CMetodoPago value) {
+    public void setMetodoPago(CMetodoPago value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setMetodoPago
         this.metodoPago = value;
     }
 
@@ -1186,7 +1186,7 @@ public class Comprobante {
      *     {@link String }
      *     
      */
-    public String getLugarExpedicion() {
+    public String getLugarExpedicion() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getLugarExpedicion
         return lugarExpedicion;
     }
 
@@ -1198,7 +1198,7 @@ public class Comprobante {
      *     {@link String }
      *     
      */
-    public void setLugarExpedicion(String value) {
+    public void setLugarExpedicion(String value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setLugarExpedicion
         this.lugarExpedicion = value;
     }
 
@@ -1210,7 +1210,7 @@ public class Comprobante {
      *     {@link String }
      *     
      */
-    public String getConfirmacion() {
+    public String getConfirmacion() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getConfirmacion
         return confirmacion;
     }
 
@@ -1222,7 +1222,7 @@ public class Comprobante {
      *     {@link String }
      *     
      */
-    public void setConfirmacion(String value) {
+    public void setConfirmacion(String value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setConfirmacion
         this.confirmacion = value;
     }
 
@@ -1277,7 +1277,7 @@ public class Comprobante {
          * 
          * 
          */
-        public List<Object> getAny() {
+        public List<Object> getAny() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getAny
             if (any == null) {
                 any = new ArrayList<Object>();
             }
@@ -1356,7 +1356,7 @@ public class Comprobante {
          * 
          * 
          */
-        public List<Comprobante.CfdiRelacionados.CfdiRelacionado> getCfdiRelacionado() {
+        public List<Comprobante.CfdiRelacionados.CfdiRelacionado> getCfdiRelacionado() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getCfdiRelacionado
             if (cfdiRelacionado == null) {
                 cfdiRelacionado = new ArrayList<Comprobante.CfdiRelacionados.CfdiRelacionado>();
             }
@@ -1371,7 +1371,7 @@ public class Comprobante {
          *     {@link String }
          *     
          */
-        public String getTipoRelacion() {
+        public String getTipoRelacion() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getTipoRelacion
             return tipoRelacion;
         }
 
@@ -1383,7 +1383,7 @@ public class Comprobante {
          *     {@link String }
          *     
          */
-        public void setTipoRelacion(String value) {
+        public void setTipoRelacion(String value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setTipoRelacion
             this.tipoRelacion = value;
         }
 
@@ -1428,7 +1428,7 @@ public class Comprobante {
              *     {@link String }
              *     
              */
-            public String getUUID() {
+            public String getUUID() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getUUID
                 return uuid;
             }
 
@@ -1440,7 +1440,7 @@ public class Comprobante {
              *     {@link String }
              *     
              */
-            public void setUUID(String value) {
+            public void setUUID(String value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setUUID
                 this.uuid = value;
             }
 
@@ -1499,7 +1499,7 @@ public class Comprobante {
          * 
          * 
          */
-        public List<Object> getAny() {
+        public List<Object> getAny() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getAny
             if (any == null) {
                 any = new ArrayList<Object>();
             }
@@ -1813,7 +1813,7 @@ public class Comprobante {
          * 
          * 
          */
-        public List<Comprobante.Conceptos.Concepto> getConcepto() {
+        public List<Comprobante.Conceptos.Concepto> getConcepto() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getConcepto
             if (concepto == null) {
                 concepto = new ArrayList<Comprobante.Conceptos.Concepto>();
             }
@@ -2131,7 +2131,7 @@ public class Comprobante {
              *     {@link Comprobante.Conceptos.Concepto.Impuestos }
              *     
              */
-            public Comprobante.Conceptos.Concepto.Impuestos getImpuestos() {
+            public Comprobante.Conceptos.Concepto.Impuestos getImpuestos() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getImpuestos
                 return impuestos;
             }
 
@@ -2143,7 +2143,7 @@ public class Comprobante {
              *     {@link Comprobante.Conceptos.Concepto.Impuestos }
              *     
              */
-            public void setImpuestos(Comprobante.Conceptos.Concepto.Impuestos value) {
+            public void setImpuestos(Comprobante.Conceptos.Concepto.Impuestos value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setImpuestos
                 this.impuestos = value;
             }
 
@@ -2169,7 +2169,7 @@ public class Comprobante {
              * 
              * 
              */
-            public List<Comprobante.Conceptos.Concepto.InformacionAduanera> getInformacionAduanera() {
+            public List<Comprobante.Conceptos.Concepto.InformacionAduanera> getInformacionAduanera() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getInformacionAduanera
                 if (informacionAduanera == null) {
                     informacionAduanera = new ArrayList<Comprobante.Conceptos.Concepto.InformacionAduanera>();
                 }
@@ -2184,7 +2184,7 @@ public class Comprobante {
              *     {@link Comprobante.Conceptos.Concepto.CuentaPredial }
              *     
              */
-            public Comprobante.Conceptos.Concepto.CuentaPredial getCuentaPredial() {
+            public Comprobante.Conceptos.Concepto.CuentaPredial getCuentaPredial() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getCuentaPredial
                 return cuentaPredial;
             }
 
@@ -2196,7 +2196,7 @@ public class Comprobante {
              *     {@link Comprobante.Conceptos.Concepto.CuentaPredial }
              *     
              */
-            public void setCuentaPredial(Comprobante.Conceptos.Concepto.CuentaPredial value) {
+            public void setCuentaPredial(Comprobante.Conceptos.Concepto.CuentaPredial value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setCuentaPredial
                 this.cuentaPredial = value;
             }
 
@@ -2208,7 +2208,7 @@ public class Comprobante {
              *     {@link Comprobante.Conceptos.Concepto.ComplementoConcepto }
              *     
              */
-            public Comprobante.Conceptos.Concepto.ComplementoConcepto getComplementoConcepto() {
+            public Comprobante.Conceptos.Concepto.ComplementoConcepto getComplementoConcepto() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getComplementoConcepto
                 return complementoConcepto;
             }
 
@@ -2220,7 +2220,7 @@ public class Comprobante {
              *     {@link Comprobante.Conceptos.Concepto.ComplementoConcepto }
              *     
              */
-            public void setComplementoConcepto(Comprobante.Conceptos.Concepto.ComplementoConcepto value) {
+            public void setComplementoConcepto(Comprobante.Conceptos.Concepto.ComplementoConcepto value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setComplementoConcepto
                 this.complementoConcepto = value;
             }
 
@@ -2246,7 +2246,7 @@ public class Comprobante {
              * 
              * 
              */
-            public List<Comprobante.Conceptos.Concepto.Parte> getParte() {
+            public List<Comprobante.Conceptos.Concepto.Parte> getParte() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getParte
                 if (parte == null) {
                     parte = new ArrayList<Comprobante.Conceptos.Concepto.Parte>();
                 }
@@ -2261,7 +2261,7 @@ public class Comprobante {
              *     {@link String }
              *     
              */
-            public String getClaveProdServ() {
+            public String getClaveProdServ() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getClaveProdServ
                 return claveProdServ;
             }
 
@@ -2273,7 +2273,7 @@ public class Comprobante {
              *     {@link String }
              *     
              */
-            public void setClaveProdServ(String value) {
+            public void setClaveProdServ(String value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setClaveProdServ
                 this.claveProdServ = value;
             }
 
@@ -2285,7 +2285,7 @@ public class Comprobante {
              *     {@link String }
              *     
              */
-            public String getNoIdentificacion() {
+            public String getNoIdentificacion() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getNoIdentificacion
                 return noIdentificacion;
             }
 
@@ -2297,7 +2297,7 @@ public class Comprobante {
              *     {@link String }
              *     
              */
-            public void setNoIdentificacion(String value) {
+            public void setNoIdentificacion(String value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setNoIdentificacion
                 this.noIdentificacion = value;
             }
 
@@ -2309,7 +2309,7 @@ public class Comprobante {
              *     {@link BigDecimal }
              *     
              */
-            public BigDecimal getCantidad() {
+            public BigDecimal getCantidad() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getCantidad
                 return cantidad;
             }
 
@@ -2321,7 +2321,7 @@ public class Comprobante {
              *     {@link BigDecimal }
              *     
              */
-            public void setCantidad(BigDecimal value) {
+            public void setCantidad(BigDecimal value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setCantidad
                 this.cantidad = value;
             }
 
@@ -2333,7 +2333,7 @@ public class Comprobante {
              *     {@link String }
              *     
              */
-            public String getClaveUnidad() {
+            public String getClaveUnidad() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getClaveUnidad
                 return claveUnidad;
             }
 
@@ -2345,7 +2345,7 @@ public class Comprobante {
              *     {@link String }
              *     
              */
-            public void setClaveUnidad(String value) {
+            public void setClaveUnidad(String value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setClaveUnidad
                 this.claveUnidad = value;
             }
 
@@ -2357,7 +2357,7 @@ public class Comprobante {
              *     {@link String }
              *     
              */
-            public String getUnidad() {
+            public String getUnidad() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getUnidad
                 return unidad;
             }
 
@@ -2369,7 +2369,7 @@ public class Comprobante {
              *     {@link String }
              *     
              */
-            public void setUnidad(String value) {
+            public void setUnidad(String value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setUnidad
                 this.unidad = value;
             }
 
@@ -2381,7 +2381,7 @@ public class Comprobante {
              *     {@link String }
              *     
              */
-            public String getDescripcion() {
+            public String getDescripcion() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getDescripcion
                 return descripcion;
             }
 
@@ -2393,7 +2393,7 @@ public class Comprobante {
              *     {@link String }
              *     
              */
-            public void setDescripcion(String value) {
+            public void setDescripcion(String value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setDescripcion
                 this.descripcion = value;
             }
 
@@ -2405,7 +2405,7 @@ public class Comprobante {
              *     {@link BigDecimal }
              *     
              */
-            public BigDecimal getValorUnitario() {
+            public BigDecimal getValorUnitario() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getValorUnitario
                 return valorUnitario;
             }
 
@@ -2417,7 +2417,7 @@ public class Comprobante {
              *     {@link BigDecimal }
              *     
              */
-            public void setValorUnitario(BigDecimal value) {
+            public void setValorUnitario(BigDecimal value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setValorUnitario
                 this.valorUnitario = value;
             }
 
@@ -2429,7 +2429,7 @@ public class Comprobante {
              *     {@link BigDecimal }
              *     
              */
-            public BigDecimal getImporte() {
+            public BigDecimal getImporte() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getImporte
                 return importe;
             }
 
@@ -2441,7 +2441,7 @@ public class Comprobante {
              *     {@link BigDecimal }
              *     
              */
-            public void setImporte(BigDecimal value) {
+            public void setImporte(BigDecimal value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setImporte
                 this.importe = value;
             }
 
@@ -2453,7 +2453,7 @@ public class Comprobante {
              *     {@link BigDecimal }
              *     
              */
-            public BigDecimal getDescuento() {
+            public BigDecimal getDescuento() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getDescuento
                 return descuento;
             }
 
@@ -2465,7 +2465,7 @@ public class Comprobante {
              *     {@link BigDecimal }
              *     
              */
-            public void setDescuento(BigDecimal value) {
+            public void setDescuento(BigDecimal value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setDescuento
                 this.descuento = value;
             }
 
@@ -2520,7 +2520,7 @@ public class Comprobante {
                  * 
                  * 
                  */
-                public List<Object> getAny() {
+                public List<Object> getAny() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getAny
                     if (any == null) {
                         any = new ArrayList<Object>();
                     }
@@ -2571,7 +2571,7 @@ public class Comprobante {
                  *     {@link String }
                  *     
                  */
-                public String getNumero() {
+                public String getNumero() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getNumero
                     return numero;
                 }
 
@@ -2583,7 +2583,7 @@ public class Comprobante {
                  *     {@link String }
                  *     
                  */
-                public void setNumero(String value) {
+                public void setNumero(String value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setNumero
                     this.numero = value;
                 }
 
@@ -2706,7 +2706,7 @@ public class Comprobante {
                  *     {@link Comprobante.Conceptos.Concepto.Impuestos.Traslados }
                  *     
                  */
-                public Comprobante.Conceptos.Concepto.Impuestos.Traslados getTraslados() {
+                public Comprobante.Conceptos.Concepto.Impuestos.Traslados getTraslados() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getTraslados
                     return traslados;
                 }
 
@@ -2718,7 +2718,7 @@ public class Comprobante {
                  *     {@link Comprobante.Conceptos.Concepto.Impuestos.Traslados }
                  *     
                  */
-                public void setTraslados(Comprobante.Conceptos.Concepto.Impuestos.Traslados value) {
+                public void setTraslados(Comprobante.Conceptos.Concepto.Impuestos.Traslados value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setTraslados
                     this.traslados = value;
                 }
 
@@ -2730,7 +2730,7 @@ public class Comprobante {
                  *     {@link Comprobante.Conceptos.Concepto.Impuestos.Retenciones }
                  *     
                  */
-                public Comprobante.Conceptos.Concepto.Impuestos.Retenciones getRetenciones() {
+                public Comprobante.Conceptos.Concepto.Impuestos.Retenciones getRetenciones() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getRetenciones
                     return retenciones;
                 }
 
@@ -2742,7 +2742,7 @@ public class Comprobante {
                  *     {@link Comprobante.Conceptos.Concepto.Impuestos.Retenciones }
                  *     
                  */
-                public void setRetenciones(Comprobante.Conceptos.Concepto.Impuestos.Retenciones value) {
+                public void setRetenciones(Comprobante.Conceptos.Concepto.Impuestos.Retenciones value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setRetenciones
                     this.retenciones = value;
                 }
 
@@ -2825,7 +2825,7 @@ public class Comprobante {
                      * 
                      * 
                      */
-                    public List<Comprobante.Conceptos.Concepto.Impuestos.Retenciones.Retencion> getRetencion() {
+                    public List<Comprobante.Conceptos.Concepto.Impuestos.Retenciones.Retencion> getRetencion() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getRetencion
                         if (retencion == null) {
                             retencion = new ArrayList<Comprobante.Conceptos.Concepto.Impuestos.Retenciones.Retencion>();
                         }
@@ -2893,7 +2893,7 @@ public class Comprobante {
                          *     {@link BigDecimal }
                          *     
                          */
-                        public BigDecimal getBase() {
+                        public BigDecimal getBase() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getBase
                             return base;
                         }
 
@@ -2905,7 +2905,7 @@ public class Comprobante {
                          *     {@link BigDecimal }
                          *     
                          */
-                        public void setBase(BigDecimal value) {
+                        public void setBase(BigDecimal value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setBase
                             this.base = value;
                         }
 
@@ -2917,7 +2917,7 @@ public class Comprobante {
                          *     {@link String }
                          *     
                          */
-                        public String getImpuesto() {
+                        public String getImpuesto() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getImpuesto
                             return impuesto;
                         }
 
@@ -2929,7 +2929,7 @@ public class Comprobante {
                          *     {@link String }
                          *     
                          */
-                        public void setImpuesto(String value) {
+                        public void setImpuesto(String value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setImpuesto
                             this.impuesto = value;
                         }
 
@@ -2941,7 +2941,7 @@ public class Comprobante {
                          *     {@link CTipoFactor }
                          *     
                          */
-                        public CTipoFactor getTipoFactor() {
+                        public CTipoFactor getTipoFactor() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getTipoFactor
                             return tipoFactor;
                         }
 
@@ -2953,7 +2953,7 @@ public class Comprobante {
                          *     {@link CTipoFactor }
                          *     
                          */
-                        public void setTipoFactor(CTipoFactor value) {
+                        public void setTipoFactor(CTipoFactor value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setTipoFactor
                             this.tipoFactor = value;
                         }
 
@@ -2965,7 +2965,7 @@ public class Comprobante {
                          *     {@link BigDecimal }
                          *     
                          */
-                        public BigDecimal getTasaOCuota() {
+                        public BigDecimal getTasaOCuota() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getTasaOCuota
                             return tasaOCuota;
                         }
 
@@ -2977,7 +2977,7 @@ public class Comprobante {
                          *     {@link BigDecimal }
                          *     
                          */
-                        public void setTasaOCuota(BigDecimal value) {
+                        public void setTasaOCuota(BigDecimal value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setTasaOCuota
                             this.tasaOCuota = value;
                         }
 
@@ -2989,7 +2989,7 @@ public class Comprobante {
                          *     {@link BigDecimal }
                          *     
                          */
-                        public BigDecimal getImporte() {
+                        public BigDecimal getImporte() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getImporte
                             return importe;
                         }
 
@@ -3001,7 +3001,7 @@ public class Comprobante {
                          *     {@link BigDecimal }
                          *     
                          */
-                        public void setImporte(BigDecimal value) {
+                        public void setImporte(BigDecimal value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setImporte
                             this.importe = value;
                         }
 
@@ -3088,7 +3088,7 @@ public class Comprobante {
                      * 
                      * 
                      */
-                    public List<Comprobante.Conceptos.Concepto.Impuestos.Traslados.Traslado> getTraslado() {
+                    public List<Comprobante.Conceptos.Concepto.Impuestos.Traslados.Traslado> getTraslado() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getTraslado
                         if (traslado == null) {
                             traslado = new ArrayList<Comprobante.Conceptos.Concepto.Impuestos.Traslados.Traslado>();
                         }
@@ -3156,7 +3156,7 @@ public class Comprobante {
                          *     {@link BigDecimal }
                          *     
                          */
-                        public BigDecimal getBase() {
+                        public BigDecimal getBase() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getBase
                             return base;
                         }
 
@@ -3168,7 +3168,7 @@ public class Comprobante {
                          *     {@link BigDecimal }
                          *     
                          */
-                        public void setBase(BigDecimal value) {
+                        public void setBase(BigDecimal value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setBase
                             this.base = value;
                         }
 
@@ -3180,7 +3180,7 @@ public class Comprobante {
                          *     {@link String }
                          *     
                          */
-                        public String getImpuesto() {
+                        public String getImpuesto() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getImpuesto
                             return impuesto;
                         }
 
@@ -3192,7 +3192,7 @@ public class Comprobante {
                          *     {@link String }
                          *     
                          */
-                        public void setImpuesto(String value) {
+                        public void setImpuesto(String value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setImpuesto
                             this.impuesto = value;
                         }
 
@@ -3204,7 +3204,7 @@ public class Comprobante {
                          *     {@link CTipoFactor }
                          *     
                          */
-                        public CTipoFactor getTipoFactor() {
+                        public CTipoFactor getTipoFactor() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getTipoFactor
                             return tipoFactor;
                         }
 
@@ -3216,7 +3216,7 @@ public class Comprobante {
                          *     {@link CTipoFactor }
                          *     
                          */
-                        public void setTipoFactor(CTipoFactor value) {
+                        public void setTipoFactor(CTipoFactor value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setTipoFactor
                             this.tipoFactor = value;
                         }
 
@@ -3228,7 +3228,7 @@ public class Comprobante {
                          *     {@link BigDecimal }
                          *     
                          */
-                        public BigDecimal getTasaOCuota() {
+                        public BigDecimal getTasaOCuota() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getTasaOCuota
                             return tasaOCuota;
                         }
 
@@ -3240,7 +3240,7 @@ public class Comprobante {
                          *     {@link BigDecimal }
                          *     
                          */
-                        public void setTasaOCuota(BigDecimal value) {
+                        public void setTasaOCuota(BigDecimal value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setTasaOCuota
                             this.tasaOCuota = value;
                         }
 
@@ -3252,7 +3252,7 @@ public class Comprobante {
                          *     {@link BigDecimal }
                          *     
                          */
-                        public BigDecimal getImporte() {
+                        public BigDecimal getImporte() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getImporte
                             return importe;
                         }
 
@@ -3264,7 +3264,7 @@ public class Comprobante {
                          *     {@link BigDecimal }
                          *     
                          */
-                        public void setImporte(BigDecimal value) {
+                        public void setImporte(BigDecimal value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setImporte
                             this.importe = value;
                         }
 
@@ -3314,7 +3314,7 @@ public class Comprobante {
                  *     {@link String }
                  *     
                  */
-                public String getNumeroPedimento() {
+                public String getNumeroPedimento() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getNumeroPedimento
                     return numeroPedimento;
                 }
 
@@ -3326,7 +3326,7 @@ public class Comprobante {
                  *     {@link String }
                  *     
                  */
-                public void setNumeroPedimento(String value) {
+                public void setNumeroPedimento(String value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setNumeroPedimento
                     this.numeroPedimento = value;
                 }
 
@@ -3454,7 +3454,7 @@ public class Comprobante {
                  * 
                  * 
                  */
-                public List<Comprobante.Conceptos.Concepto.Parte.InformacionAduanera> getInformacionAduanera() {
+                public List<Comprobante.Conceptos.Concepto.Parte.InformacionAduanera> getInformacionAduanera() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getInformacionAduanera
                     if (informacionAduanera == null) {
                         informacionAduanera = new ArrayList<Comprobante.Conceptos.Concepto.Parte.InformacionAduanera>();
                     }
@@ -3469,7 +3469,7 @@ public class Comprobante {
                  *     {@link String }
                  *     
                  */
-                public String getClaveProdServ() {
+                public String getClaveProdServ() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getClaveProdServ
                     return claveProdServ;
                 }
 
@@ -3481,7 +3481,7 @@ public class Comprobante {
                  *     {@link String }
                  *     
                  */
-                public void setClaveProdServ(String value) {
+                public void setClaveProdServ(String value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setClaveProdServ
                     this.claveProdServ = value;
                 }
 
@@ -3493,7 +3493,7 @@ public class Comprobante {
                  *     {@link String }
                  *     
                  */
-                public String getNoIdentificacion() {
+                public String getNoIdentificacion() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getNoIdentificacion
                     return noIdentificacion;
                 }
 
@@ -3505,7 +3505,7 @@ public class Comprobante {
                  *     {@link String }
                  *     
                  */
-                public void setNoIdentificacion(String value) {
+                public void setNoIdentificacion(String value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setNoIdentificacion
                     this.noIdentificacion = value;
                 }
 
@@ -3517,7 +3517,7 @@ public class Comprobante {
                  *     {@link BigDecimal }
                  *     
                  */
-                public BigDecimal getCantidad() {
+                public BigDecimal getCantidad() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getCantidad
                     return cantidad;
                 }
 
@@ -3529,7 +3529,7 @@ public class Comprobante {
                  *     {@link BigDecimal }
                  *     
                  */
-                public void setCantidad(BigDecimal value) {
+                public void setCantidad(BigDecimal value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setCantidad
                     this.cantidad = value;
                 }
 
@@ -3541,7 +3541,7 @@ public class Comprobante {
                  *     {@link String }
                  *     
                  */
-                public String getUnidad() {
+                public String getUnidad() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getUnidad
                     return unidad;
                 }
 
@@ -3553,7 +3553,7 @@ public class Comprobante {
                  *     {@link String }
                  *     
                  */
-                public void setUnidad(String value) {
+                public void setUnidad(String value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setUnidad
                     this.unidad = value;
                 }
 
@@ -3565,7 +3565,7 @@ public class Comprobante {
                  *     {@link String }
                  *     
                  */
-                public String getDescripcion() {
+                public String getDescripcion() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getDescripcion
                     return descripcion;
                 }
 
@@ -3577,7 +3577,7 @@ public class Comprobante {
                  *     {@link String }
                  *     
                  */
-                public void setDescripcion(String value) {
+                public void setDescripcion(String value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setDescripcion
                     this.descripcion = value;
                 }
 
@@ -3589,7 +3589,7 @@ public class Comprobante {
                  *     {@link BigDecimal }
                  *     
                  */
-                public BigDecimal getValorUnitario() {
+                public BigDecimal getValorUnitario() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getValorUnitario
                     return valorUnitario;
                 }
 
@@ -3601,7 +3601,7 @@ public class Comprobante {
                  *     {@link BigDecimal }
                  *     
                  */
-                public void setValorUnitario(BigDecimal value) {
+                public void setValorUnitario(BigDecimal value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setValorUnitario
                     this.valorUnitario = value;
                 }
 
@@ -3613,7 +3613,7 @@ public class Comprobante {
                  *     {@link BigDecimal }
                  *     
                  */
-                public BigDecimal getImporte() {
+                public BigDecimal getImporte() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getImporte
                     return importe;
                 }
 
@@ -3625,7 +3625,7 @@ public class Comprobante {
                  *     {@link BigDecimal }
                  *     
                  */
-                public void setImporte(BigDecimal value) {
+                public void setImporte(BigDecimal value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setImporte
                     this.importe = value;
                 }
 
@@ -3669,7 +3669,7 @@ public class Comprobante {
                      *     {@link String }
                      *     
                      */
-                    public String getNumeroPedimento() {
+                    public String getNumeroPedimento() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getNumeroPedimento
                         return numeroPedimento;
                     }
 
@@ -3681,7 +3681,7 @@ public class Comprobante {
                      *     {@link String }
                      *     
                      */
-                    public void setNumeroPedimento(String value) {
+                    public void setNumeroPedimento(String value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setNumeroPedimento
                         this.numeroPedimento = value;
                     }
 
@@ -3741,7 +3741,7 @@ public class Comprobante {
          *     {@link String }
          *     
          */
-        public String getRfc() {
+        public String getRfc() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getRfc
             return rfc;
         }
 
@@ -3753,7 +3753,7 @@ public class Comprobante {
          *     {@link String }
          *     
          */
-        public void setRfc(String value) {
+        public void setRfc(String value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setRfc
             this.rfc = value;
         }
 
@@ -3765,7 +3765,7 @@ public class Comprobante {
          *     {@link String }
          *     
          */
-        public String getNombre() {
+        public String getNombre() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getNombre
             return nombre;
         }
 
@@ -3777,7 +3777,7 @@ public class Comprobante {
          *     {@link String }
          *     
          */
-        public void setNombre(String value) {
+        public void setNombre(String value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setNombre
             this.nombre = value;
         }
 
@@ -3789,7 +3789,7 @@ public class Comprobante {
          *     {@link String }
          *     
          */
-        public String getRegimenFiscal() {
+        public String getRegimenFiscal() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getRegimenFiscal
             return regimenFiscal;
         }
 
@@ -3801,7 +3801,7 @@ public class Comprobante {
          *     {@link String }
          *     
          */
-        public void setRegimenFiscal(String value) {
+        public void setRegimenFiscal(String value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setRegimenFiscal
             this.regimenFiscal = value;
         }
 
@@ -3902,7 +3902,7 @@ public class Comprobante {
          *     {@link Comprobante.Impuestos.Retenciones }
          *     
          */
-        public Comprobante.Impuestos.Retenciones getRetenciones() {
+        public Comprobante.Impuestos.Retenciones getRetenciones() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getRetenciones
             return retenciones;
         }
 
@@ -3914,7 +3914,7 @@ public class Comprobante {
          *     {@link Comprobante.Impuestos.Retenciones }
          *     
          */
-        public void setRetenciones(Comprobante.Impuestos.Retenciones value) {
+        public void setRetenciones(Comprobante.Impuestos.Retenciones value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setRetenciones
             this.retenciones = value;
         }
 
@@ -3926,7 +3926,7 @@ public class Comprobante {
          *     {@link Comprobante.Impuestos.Traslados }
          *     
          */
-        public Comprobante.Impuestos.Traslados getTraslados() {
+        public Comprobante.Impuestos.Traslados getTraslados() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getTraslados
             return traslados;
         }
 
@@ -3938,7 +3938,7 @@ public class Comprobante {
          *     {@link Comprobante.Impuestos.Traslados }
          *     
          */
-        public void setTraslados(Comprobante.Impuestos.Traslados value) {
+        public void setTraslados(Comprobante.Impuestos.Traslados value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setTraslados
             this.traslados = value;
         }
 
@@ -3950,7 +3950,7 @@ public class Comprobante {
          *     {@link BigDecimal }
          *     
          */
-        public BigDecimal getTotalImpuestosRetenidos() {
+        public BigDecimal getTotalImpuestosRetenidos() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getTotalImpuestosRetenidos
             return totalImpuestosRetenidos;
         }
 
@@ -3962,7 +3962,7 @@ public class Comprobante {
          *     {@link BigDecimal }
          *     
          */
-        public void setTotalImpuestosRetenidos(BigDecimal value) {
+        public void setTotalImpuestosRetenidos(BigDecimal value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setTotalImpuestosRetenidos
             this.totalImpuestosRetenidos = value;
         }
 
@@ -3974,7 +3974,7 @@ public class Comprobante {
          *     {@link BigDecimal }
          *     
          */
-        public BigDecimal getTotalImpuestosTrasladados() {
+        public BigDecimal getTotalImpuestosTrasladados() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getTotalImpuestosTrasladados
             return totalImpuestosTrasladados;
         }
 
@@ -3986,7 +3986,7 @@ public class Comprobante {
          *     {@link BigDecimal }
          *     
          */
-        public void setTotalImpuestosTrasladados(BigDecimal value) {
+        public void setTotalImpuestosTrasladados(BigDecimal value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setTotalImpuestosTrasladados
             this.totalImpuestosTrasladados = value;
         }
 
@@ -4050,7 +4050,7 @@ public class Comprobante {
              * 
              * 
              */
-            public List<Comprobante.Impuestos.Retenciones.Retencion> getRetencion() {
+            public List<Comprobante.Impuestos.Retenciones.Retencion> getRetencion() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getRetencion
                 if (retencion == null) {
                     retencion = new ArrayList<Comprobante.Impuestos.Retenciones.Retencion>();
                 }
@@ -4093,7 +4093,7 @@ public class Comprobante {
                  *     {@link String }
                  *     
                  */
-                public String getImpuesto() {
+                public String getImpuesto() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getImpuesto
                     return impuesto;
                 }
 
@@ -4105,7 +4105,7 @@ public class Comprobante {
                  *     {@link String }
                  *     
                  */
-                public void setImpuesto(String value) {
+                public void setImpuesto(String value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setImpuesto
                     this.impuesto = value;
                 }
 
@@ -4117,7 +4117,7 @@ public class Comprobante {
                  *     {@link BigDecimal }
                  *     
                  */
-                public BigDecimal getImporte() {
+                public BigDecimal getImporte() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getImporte
                     return importe;
                 }
 
@@ -4129,7 +4129,7 @@ public class Comprobante {
                  *     {@link BigDecimal }
                  *     
                  */
-                public void setImporte(BigDecimal value) {
+                public void setImporte(BigDecimal value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setImporte
                     this.importe = value;
                 }
 
@@ -4207,7 +4207,7 @@ public class Comprobante {
              * 
              * 
              */
-            public List<Comprobante.Impuestos.Traslados.Traslado> getTraslado() {
+            public List<Comprobante.Impuestos.Traslados.Traslado> getTraslado() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getTraslado
                 if (traslado == null) {
                     traslado = new ArrayList<Comprobante.Impuestos.Traslados.Traslado>();
                 }
@@ -4264,7 +4264,7 @@ public class Comprobante {
                  *     {@link String }
                  *     
                  */
-                public String getImpuesto() {
+                public String getImpuesto() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getImpuesto
                     return impuesto;
                 }
 
@@ -4276,7 +4276,7 @@ public class Comprobante {
                  *     {@link String }
                  *     
                  */
-                public void setImpuesto(String value) {
+                public void setImpuesto(String value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setImpuesto
                     this.impuesto = value;
                 }
 
@@ -4288,7 +4288,7 @@ public class Comprobante {
                  *     {@link CTipoFactor }
                  *     
                  */
-                public CTipoFactor getTipoFactor() {
+                public CTipoFactor getTipoFactor() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getTipoFactor
                     return tipoFactor;
                 }
 
@@ -4300,7 +4300,7 @@ public class Comprobante {
                  *     {@link CTipoFactor }
                  *     
                  */
-                public void setTipoFactor(CTipoFactor value) {
+                public void setTipoFactor(CTipoFactor value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setTipoFactor
                     this.tipoFactor = value;
                 }
 
@@ -4312,7 +4312,7 @@ public class Comprobante {
                  *     {@link BigDecimal }
                  *     
                  */
-                public BigDecimal getTasaOCuota() {
+                public BigDecimal getTasaOCuota() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getTasaOCuota
                     return tasaOCuota;
                 }
 
@@ -4324,7 +4324,7 @@ public class Comprobante {
                  *     {@link BigDecimal }
                  *     
                  */
-                public void setTasaOCuota(BigDecimal value) {
+                public void setTasaOCuota(BigDecimal value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setTasaOCuota
                     this.tasaOCuota = value;
                 }
 
@@ -4336,7 +4336,7 @@ public class Comprobante {
                  *     {@link BigDecimal }
                  *     
                  */
-                public BigDecimal getImporte() {
+                public BigDecimal getImporte() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getImporte
                     return importe;
                 }
 
@@ -4348,7 +4348,7 @@ public class Comprobante {
                  *     {@link BigDecimal }
                  *     
                  */
-                public void setImporte(BigDecimal value) {
+                public void setImporte(BigDecimal value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setImporte
                     this.importe = value;
                 }
 
@@ -4420,7 +4420,7 @@ public class Comprobante {
          *     {@link String }
          *     
          */
-        public String getRfc() {
+        public String getRfc() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getRfc
             return rfc;
         }
 
@@ -4432,7 +4432,7 @@ public class Comprobante {
          *     {@link String }
          *     
          */
-        public void setRfc(String value) {
+        public void setRfc(String value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setRfc
             this.rfc = value;
         }
 
@@ -4444,7 +4444,7 @@ public class Comprobante {
          *     {@link String }
          *     
          */
-        public String getNombre() {
+        public String getNombre() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getNombre
             return nombre;
         }
 
@@ -4456,7 +4456,7 @@ public class Comprobante {
          *     {@link String }
          *     
          */
-        public void setNombre(String value) {
+        public void setNombre(String value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setNombre
             this.nombre = value;
         }
 
@@ -4468,7 +4468,7 @@ public class Comprobante {
          *     {@link CPais }
          *     
          */
-        public CPais getResidenciaFiscal() {
+        public CPais getResidenciaFiscal() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getResidenciaFiscal
             return residenciaFiscal;
         }
 
@@ -4480,7 +4480,7 @@ public class Comprobante {
          *     {@link CPais }
          *     
          */
-        public void setResidenciaFiscal(CPais value) {
+        public void setResidenciaFiscal(CPais value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setResidenciaFiscal
             this.residenciaFiscal = value;
         }
 
@@ -4492,7 +4492,7 @@ public class Comprobante {
          *     {@link String }
          *     
          */
-        public String getNumRegIdTrib() {
+        public String getNumRegIdTrib() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getNumRegIdTrib
             return numRegIdTrib;
         }
 
@@ -4504,7 +4504,7 @@ public class Comprobante {
          *     {@link String }
          *     
          */
-        public void setNumRegIdTrib(String value) {
+        public void setNumRegIdTrib(String value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setNumRegIdTrib
             this.numRegIdTrib = value;
         }
 
@@ -4516,7 +4516,7 @@ public class Comprobante {
          *     {@link CUsoCFDI }
          *     
          */
-        public CUsoCFDI getUsoCFDI() {
+        public CUsoCFDI getUsoCFDI() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getUsoCFDI
             return usoCFDI;
         }
 
@@ -4528,7 +4528,7 @@ public class Comprobante {
          *     {@link CUsoCFDI }
          *     
          */
-        public void setUsoCFDI(CUsoCFDI value) {
+        public void setUsoCFDI(CUsoCFDI value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setUsoCFDI
             this.usoCFDI = value;
         }
 

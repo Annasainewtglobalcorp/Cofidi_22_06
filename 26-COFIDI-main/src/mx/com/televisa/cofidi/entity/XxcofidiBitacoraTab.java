@@ -1,3 +1,4 @@
+ /* This application remediation was done for embedded Oracle SQL to make it compatible with PostgreSQL with Newt DMAP Version: v2026.05.0.2_v8.6.0.9 on Date: 22-Jun-2026 */
 /*
  * Project: COFIDI
  * 
@@ -47,6 +48,26 @@ import mx.com.televisa.cofidi.utilities.Constantes;
  */
 @Entity
 @Table(name = "XXCOFIDI_BITACORA_TAB", schema = Constantes.lsSCHEMA)
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier14
+DMAP ConvertedQuery - select bit from XxcofidiBitacoraTab bit where bit.fecEvento < :fecha
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier13
+DMAP ConvertedQuery - select bit from XxcofidiBitacoraTab bit where bit.fecEvento < :fecha
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier12
+DMAP ConvertedQuery - delete XxcofidiBitacoraTab where fecEvento < :fecha
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier11
+DMAP ConvertedQuery - delete XxcofidiBitacoraTab where fecEvento < :fecha
+**/
+
 @NamedQueries({
         @NamedQuery(name = "selectBitacoraBeforeDate",
                 query = "select bit from XxcofidiBitacoraTab bit where bit.fecEvento < :fecha"),
@@ -57,9 +78,13 @@ import mx.com.televisa.cofidi.utilities.Constantes;
 public class XxcofidiBitacoraTab implements java.io.Serializable {
 
     // Variable autogenerada por la herramienta
-    private static final long  serialVersionUID = 2668918553513826572L;
+    private static final long  serialVersionUID = 2668918553513826572L; // DMAP Comment : Dead Code Detected - The Following Field has no reference serialVersionUID
 
     // Variable autogenerada por la herramienta
+/**
+DMAP TAG:  Annotation Converted 
+DMAP ConvertedQuery : @Column(precision = 22, scale = 3)
+**/
     private BigDecimal         idBitacoraPk;
     // Variable autogenerada por la herramienta
     private XxcofidiUsuarioTab xxcofidiUsuarioTab;
@@ -78,48 +103,48 @@ public class XxcofidiBitacoraTab implements java.io.Serializable {
     @GeneratedValue(generator = "bitacora_sequence")
     @SequenceGenerator(name = "bitacora_sequence",
             sequenceName = "XXCOFIDI_BITACORA_SQ", allocationSize = 1)
-    public BigDecimal getIdBitacoraPk() {
+    public BigDecimal getIdBitacoraPk() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getIdBitacoraPk
         return this.idBitacoraPk;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setIdBitacoraPk(BigDecimal idBitacoraPk) {
+    public void setIdBitacoraPk(BigDecimal idBitacoraPk) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setIdBitacoraPk
         this.idBitacoraPk = idBitacoraPk;
     }
 
     // Metodo autogenerado por la herramienta
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "ID_USUARIO_FK")
-    public XxcofidiUsuarioTab getXxcofidiUsuarioTab() {
+    public XxcofidiUsuarioTab getXxcofidiUsuarioTab() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getXxcofidiUsuarioTab
         return this.xxcofidiUsuarioTab;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setXxcofidiUsuarioTab(XxcofidiUsuarioTab xxcofidiUsuarioTab) {
+    public void setXxcofidiUsuarioTab(XxcofidiUsuarioTab xxcofidiUsuarioTab) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setXxcofidiUsuarioTab
         this.xxcofidiUsuarioTab = xxcofidiUsuarioTab;
     }
 
     // Metodo autogenerado por la herramienta
     @Temporal(TemporalType.TIMESTAMP)
     @Column(name = "FEC_EVENTO")
-    public Date getFecEvento() {
+    public Date getFecEvento() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getFecEvento
         return this.fecEvento;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setFecEvento(Date fecEvento) {
+    public void setFecEvento(Date fecEvento) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setFecEvento
         this.fecEvento = fecEvento;
     }
 
     // Metodo autogenerado por la herramienta
     @Column(name = "EVENTO", length = 20)
     @Size(max = 20)
-    public String getEvento() {
+    public String getEvento() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getEvento
         return this.evento;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setEvento(String evento) {
+    public void setEvento(String evento) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setEvento
         this.evento = evento;
     }
 

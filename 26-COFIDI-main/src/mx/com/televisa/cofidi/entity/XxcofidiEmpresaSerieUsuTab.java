@@ -45,9 +45,13 @@ import mx.com.televisa.cofidi.utilities.Constantes;
 public class XxcofidiEmpresaSerieUsuTab implements java.io.Serializable {
 
     // Variable autogenerada por la herramienta
-    private static final long    serialVersionUID = -6358621403039812395L;
+    private static final long    serialVersionUID = -6358621403039812395L; // DMAP Comment : Dead Code Detected - The Following Field has no reference serialVersionUID
 
     // Variable autogenerada por la herramienta
+/**
+DMAP TAG:  Annotation Converted 
+DMAP ConvertedQuery : @Column(precision = 22, scale = 3)
+**/
     private BigDecimal           idEmpresaSerieUsuPk;
     // Variable autogenerada por la herramienta
     private XxcofidiEmpresaCtTab xxcofidiEmpresaCtTab;
@@ -65,12 +69,12 @@ public class XxcofidiEmpresaSerieUsuTab implements java.io.Serializable {
     @Column(name = "ID_EMPRESA_SERIE_USU_PK", unique = true, precision = 22, scale = 0)
     @GeneratedValue(generator = "empresa_serie_usu_sequence")
     @SequenceGenerator(name = "empresa_serie_usu_sequence", sequenceName = "XXCOFIDI_EMP_SER_USU_SQ", allocationSize = 1)
-    public BigDecimal getIdEmpresaSerieUsuPk() {
+    public BigDecimal getIdEmpresaSerieUsuPk() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getIdEmpresaSerieUsuPk
         return this.idEmpresaSerieUsuPk;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setIdEmpresaSerieUsuPk(BigDecimal idEmpresaSerieUsuPk) {
+    public void setIdEmpresaSerieUsuPk(BigDecimal idEmpresaSerieUsuPk) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setIdEmpresaSerieUsuPk
         this.idEmpresaSerieUsuPk = idEmpresaSerieUsuPk;
     }
 
@@ -78,12 +82,12 @@ public class XxcofidiEmpresaSerieUsuTab implements java.io.Serializable {
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "ID_EMPRESA_FK", nullable = false)
     @NotNull
-    public XxcofidiEmpresaCtTab getXxcofidiEmpresaCtTab() {
+    public XxcofidiEmpresaCtTab getXxcofidiEmpresaCtTab() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getXxcofidiEmpresaCtTab
         return this.xxcofidiEmpresaCtTab;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setXxcofidiEmpresaCtTab(
+    public void setXxcofidiEmpresaCtTab( // DMAP Comment : Dead Code Detected - The Following Method has no reference setXxcofidiEmpresaCtTab
             XxcofidiEmpresaCtTab xxcofidiEmpresaCtTab) {
         this.xxcofidiEmpresaCtTab = xxcofidiEmpresaCtTab;
     }
@@ -92,12 +96,12 @@ public class XxcofidiEmpresaSerieUsuTab implements java.io.Serializable {
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "ID_SERIE_FK", nullable = false)
     @NotNull
-    public XxcofidiSerieCtTab getXxcofidiSerieCtTab() {
+    public XxcofidiSerieCtTab getXxcofidiSerieCtTab() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getXxcofidiSerieCtTab
         return this.xxcofidiSerieCtTab;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setXxcofidiSerieCtTab(XxcofidiSerieCtTab xxcofidiSerieCtTab) {
+    public void setXxcofidiSerieCtTab(XxcofidiSerieCtTab xxcofidiSerieCtTab) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setXxcofidiSerieCtTab
         this.xxcofidiSerieCtTab = xxcofidiSerieCtTab;
     }
 
@@ -105,12 +109,12 @@ public class XxcofidiEmpresaSerieUsuTab implements java.io.Serializable {
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "ID_USUARIO_FK", nullable = false)
     @NotNull
-    public XxcofidiUsuarioTab getXxcofidiUsuarioTab() {
+    public XxcofidiUsuarioTab getXxcofidiUsuarioTab() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getXxcofidiUsuarioTab
         return this.xxcofidiUsuarioTab;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setXxcofidiUsuarioTab(XxcofidiUsuarioTab xxcofidiUsuarioTab) {
+    public void setXxcofidiUsuarioTab(XxcofidiUsuarioTab xxcofidiUsuarioTab) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setXxcofidiUsuarioTab
         this.xxcofidiUsuarioTab = xxcofidiUsuarioTab;
     }
 

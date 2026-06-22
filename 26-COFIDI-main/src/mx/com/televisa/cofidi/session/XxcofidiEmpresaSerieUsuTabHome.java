@@ -41,7 +41,7 @@ public class XxcofidiEmpresaSerieUsuTabHome extends
         EntityHome<XxcofidiEmpresaSerieUsuTab> {
 
     // Variable autogenerada por la herramienta
-    private static final long serialVersionUID = 2463705716756817513L;
+    private static final long serialVersionUID = 2463705716756817513L; // DMAP Comment : Dead Code Detected - The Following Field has no reference serialVersionUID
 
     // Variable autogenerada por la herramienta
     @In(create = true)
@@ -54,25 +54,25 @@ public class XxcofidiEmpresaSerieUsuTabHome extends
     XxcofidiUsuarioTabHome    xxcofidiUsuarioTabHome;
 
     // Metodo autogenerado por la herramienta
-    public void setXxcofidiEmpresaSerieUsuTabIdEmpresaSerieUsuPk(BigDecimal id) {
+    public void setXxcofidiEmpresaSerieUsuTabIdEmpresaSerieUsuPk(BigDecimal id) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setXxcofidiEmpresaSerieUsuTabIdEmpresaSerieUsuPk
         setId(id);
     }
 
     // Metodo autogenerado por la herramienta
-    public BigDecimal getXxcofidiEmpresaSerieUsuTabIdEmpresaSerieUsuPk() {
+    public BigDecimal getXxcofidiEmpresaSerieUsuTabIdEmpresaSerieUsuPk() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getXxcofidiEmpresaSerieUsuTabIdEmpresaSerieUsuPk
         return (BigDecimal) getId();
     }
 
     // Metodo autogenerado por la herramienta
     @Override
-    protected XxcofidiEmpresaSerieUsuTab createInstance() {
+    protected XxcofidiEmpresaSerieUsuTab createInstance() { // DMAP Comment : Dead Code Detected - The Following Method has no reference createInstance
         XxcofidiEmpresaSerieUsuTab xxcofidiEmpresaSerieUsuTab =
             new XxcofidiEmpresaSerieUsuTab();
         return xxcofidiEmpresaSerieUsuTab;
     }
 
     // Metodo autogenerado por la herramienta
-    public void load() {
+    public void load() { // DMAP Comment : Dead Code Detected - The Following Method has no reference load
         if (isIdDefined()) {
             wire();
         }
@@ -99,7 +99,7 @@ public class XxcofidiEmpresaSerieUsuTabHome extends
     }
 
     // Metodo autogenerado por la herramienta
-    public boolean isWired() {
+    public boolean isWired() { // DMAP Comment : Dead Code Detected - The Following Method has no reference isWired
         if (getInstance().getXxcofidiEmpresaCtTab() == null)
             return false;
         if (getInstance().getXxcofidiSerieCtTab() == null)
@@ -116,7 +116,7 @@ public class XxcofidiEmpresaSerieUsuTabHome extends
 
     // Metodo autogenerado por la herramienta
     @Override
-    protected void initDefaultMessages() {
+    protected void initDefaultMessages() { // DMAP Comment : Dead Code Detected - The Following Method has no reference initDefaultMessages
         Expressions loExpressions = new Expressions();
         if (this.getCreatedMessage() == null) {
             this.setCreatedMessage(loExpressions

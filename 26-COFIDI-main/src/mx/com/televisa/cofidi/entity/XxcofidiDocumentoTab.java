@@ -1,3 +1,4 @@
+ /* This application remediation was done for embedded Oracle SQL to make it compatible with PostgreSQL with Newt DMAP Version: v2026.05.0.2_v8.6.0.9 on Date: 22-Jun-2026 */
 /*
  * Project: COFIDI
  * 
@@ -47,6 +48,36 @@ import mx.com.televisa.cofidi.utilities.Constantes;
  */
 @Entity
 @Table(name = "XXCOFIDI_DOCUMENTO_TAB", schema = Constantes.lsSCHEMA)
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier44
+DMAP ConvertedQuery - select d from XxcofidiDocumentoTab d where d.idDocumentoPk in (:ids)
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier43
+DMAP ConvertedQuery - select d from XxcofidiDocumentoTab d where d.idDocumentoPk in (:ids)
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier42
+DMAP ConvertedQuery - select f.xxcofidiDocumentoTabByIdDocumentoXmlFk from XxcofidiFacturaTab f where f.xxcofidiDocumentoTabByIdDocumentoXmlFk.idDocumentoPk in (:ids) order by f.folio
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier41
+DMAP ConvertedQuery - select f.xxcofidiDocumentoTabByIdDocumentoXmlFk from XxcofidiFacturaTab f where f.xxcofidiDocumentoTabByIdDocumentoXmlFk.idDocumentoPk in (:ids) order by f.folio
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier40
+DMAP ConvertedQuery - select f.xxcofidiDocumentoTabByIdDocumentoPdfFk from XxcofidiFacturaTab f where f.xxcofidiDocumentoTabByIdDocumentoPdfFk.idDocumentoPk in (:ids) order by f.folio
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier39
+DMAP ConvertedQuery - select f.xxcofidiDocumentoTabByIdDocumentoPdfFk from XxcofidiFacturaTab f where f.xxcofidiDocumentoTabByIdDocumentoPdfFk.idDocumentoPk in (:ids) order by f.folio
+**/
+
 @NamedQueries({
         @NamedQuery(name = "selDocById",
                 query = "select d from XxcofidiDocumentoTab d where d.idDocumentoPk in (:ids)"),
@@ -58,9 +89,13 @@ import mx.com.televisa.cofidi.utilities.Constantes;
 public class XxcofidiDocumentoTab implements java.io.Serializable {
 
     // Variable autogenerada por la herramienta
-    private static final long       serialVersionUID                       = 7521066283203748097L;
+    private static final long       serialVersionUID                       = 7521066283203748097L; // DMAP Comment : Dead Code Detected - The Following Field has no reference serialVersionUID
 
     // Variable autogenerada por la herramienta
+/**
+DMAP TAG:  Annotation Converted 
+DMAP ConvertedQuery : @Column(precision = 22, scale = 3)
+**/
     private BigDecimal              idDocumentoPk;
     // Variable autogenerada por la herramienta
     private String                  tipoArchivo;
@@ -85,12 +120,12 @@ public class XxcofidiDocumentoTab implements java.io.Serializable {
     @GeneratedValue(generator = "documento_sequence")
     @SequenceGenerator(name = "documento_sequence",
             sequenceName = "XXCOFIDI_DOCUMENTO_SQ", allocationSize = 1)
-    public BigDecimal getIdDocumentoPk() {
+    public BigDecimal getIdDocumentoPk() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getIdDocumentoPk
         return this.idDocumentoPk;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setIdDocumentoPk(BigDecimal idDocumentoPk) {
+    public void setIdDocumentoPk(BigDecimal idDocumentoPk) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setIdDocumentoPk
         this.idDocumentoPk = idDocumentoPk;
     }
 
@@ -98,59 +133,59 @@ public class XxcofidiDocumentoTab implements java.io.Serializable {
     @Column(name = "TIPO_ARCHIVO", nullable = false, length = 3)
     @NotNull
     @Size(max = 3)
-    public String getTipoArchivo() {
+    public String getTipoArchivo() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getTipoArchivo
         return this.tipoArchivo;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setTipoArchivo(String tipoArchivo) {
+    public void setTipoArchivo(String tipoArchivo) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setTipoArchivo
         this.tipoArchivo = tipoArchivo;
     }
 
     // Metodo autogenerado por la herramienta
     @Column(name = "NOM_ARCHIVO", length = 150)
     @Size(max = 150)
-    public String getNomArchivo() {
+    public String getNomArchivo() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getNomArchivo
         return this.nomArchivo;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setNomArchivo(String nomArchivo) {
+    public void setNomArchivo(String nomArchivo) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setNomArchivo
         this.nomArchivo = nomArchivo;
     }
 
     // Metodo autogenerado por la herramienta
     @Column(name = "ARCHIVO", nullable = false)
     @NotNull
-    public Blob getArchivo() {
+    public Blob getArchivo() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getArchivo
         return this.archivo;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setArchivo(Blob archivo) {
+    public void setArchivo(Blob archivo) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setArchivo
         this.archivo = archivo;
     }
 
     // Metodo autogenerado por la herramienta
     @OneToMany(fetch = FetchType.LAZY, mappedBy = "xxcofidiDocumentoTabByIdDocumentoPdfFk")
-    public Set<XxcofidiFacturaTab> getXxcofidiFacturaTabsForIdDocumentoPdfFk() {
+    public Set<XxcofidiFacturaTab> getXxcofidiFacturaTabsForIdDocumentoPdfFk() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getXxcofidiFacturaTabsForIdDocumentoPdfFk
         return this.xxcofidiFacturaTabsForIdDocumentoPdfFk;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setXxcofidiFacturaTabsForIdDocumentoPdfFk(
+    public void setXxcofidiFacturaTabsForIdDocumentoPdfFk( // DMAP Comment : Dead Code Detected - The Following Method has no reference setXxcofidiFacturaTabsForIdDocumentoPdfFk
             Set<XxcofidiFacturaTab> xxcofidiFacturaTabsForIdDocumentoPdfFk) {
         this.xxcofidiFacturaTabsForIdDocumentoPdfFk = xxcofidiFacturaTabsForIdDocumentoPdfFk;
     }
 
     // Metodo autogenerado por la herramienta
     @OneToMany(fetch = FetchType.LAZY, mappedBy = "xxcofidiDocumentoTabByIdDocumentoXmlFk")
-    public Set<XxcofidiFacturaTab> getXxcofidiFacturaTabsForIdDocumentoXmlFk() {
+    public Set<XxcofidiFacturaTab> getXxcofidiFacturaTabsForIdDocumentoXmlFk() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getXxcofidiFacturaTabsForIdDocumentoXmlFk
         return this.xxcofidiFacturaTabsForIdDocumentoXmlFk;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setXxcofidiFacturaTabsForIdDocumentoXmlFk(
+    public void setXxcofidiFacturaTabsForIdDocumentoXmlFk( // DMAP Comment : Dead Code Detected - The Following Method has no reference setXxcofidiFacturaTabsForIdDocumentoXmlFk
             Set<XxcofidiFacturaTab> xxcofidiFacturaTabsForIdDocumentoXmlFk) {
         this.xxcofidiFacturaTabsForIdDocumentoXmlFk = xxcofidiFacturaTabsForIdDocumentoXmlFk;
     }

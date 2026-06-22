@@ -208,190 +208,190 @@ import javax.xml.bind.annotation.XmlType;
 @XmlEnum
 public enum CMoneda {
 
-    AED,
-    AFN,
-    ALL,
-    AMD,
-    ANG,
-    AOA,
-    ARS,
-    AUD,
-    AWG,
-    AZN,
-    BAM,
-    BBD,
-    BDT,
-    BGN,
-    BHD,
-    BIF,
-    BMD,
-    BND,
-    BOB,
-    BOV,
-    BRL,
-    BSD,
-    BTN,
-    BWP,
-    BYR,
-    BZD,
-    CAD,
-    CDF,
-    CHE,
-    CHF,
-    CHW,
-    CLF,
-    CLP,
-    CNY,
-    COP,
-    COU,
-    CRC,
-    CUC,
-    CUP,
-    CVE,
-    CZK,
-    DJF,
-    DKK,
-    DOP,
-    DZD,
-    EGP,
-    ERN,
-    ETB,
-    EUR,
-    FJD,
-    FKP,
-    GBP,
-    GEL,
-    GHS,
-    GIP,
-    GMD,
-    GNF,
-    GTQ,
-    GYD,
-    HKD,
-    HNL,
-    HRK,
-    HTG,
-    HUF,
-    IDR,
-    ILS,
-    INR,
-    IQD,
-    IRR,
-    ISK,
-    JMD,
-    JOD,
-    JPY,
-    KES,
-    KGS,
-    KHR,
-    KMF,
-    KPW,
-    KRW,
-    KWD,
-    KYD,
-    KZT,
-    LAK,
-    LBP,
-    LKR,
-    LRD,
-    LSL,
-    LYD,
-    MAD,
-    MDL,
-    MGA,
-    MKD,
-    MMK,
-    MNT,
-    MOP,
-    MRO,
-    MUR,
-    MVR,
-    MWK,
-    MXN,
-    MXV,
-    MYR,
-    MZN,
-    NAD,
-    NGN,
-    NIO,
-    NOK,
-    NPR,
-    NZD,
-    OMR,
-    PAB,
-    PEN,
-    PGK,
-    PHP,
-    PKR,
-    PLN,
-    PYG,
-    QAR,
-    RON,
-    RSD,
-    RUB,
-    RWF,
-    SAR,
-    SBD,
-    SCR,
-    SDG,
-    SEK,
-    SGD,
-    SHP,
-    SLL,
-    SOS,
-    SRD,
-    SSP,
-    STD,
-    SVC,
-    SYP,
-    SZL,
-    THB,
-    TJS,
-    TMT,
-    TND,
-    TOP,
-    TRY,
-    TTD,
-    TWD,
-    TZS,
-    UAH,
-    UGX,
-    USD,
-    USN,
-    UYI,
-    UYU,
-    UZS,
-    VEF,
-    VND,
-    VUV,
-    WST,
-    XAF,
-    XAG,
-    XAU,
-    XBA,
-    XBB,
-    XBC,
-    XBD,
-    XCD,
-    XDR,
-    XOF,
-    XPD,
-    XPF,
-    XPT,
-    XSU,
-    XTS,
-    XUA,
-    XXX,
-    YER,
-    ZAR,
-    ZMW,
-    ZWL;
+    AED, // DMAP Comment : Dead Code Detected - The Following Field has no reference AED
+    AFN, // DMAP Comment : Dead Code Detected - The Following Field has no reference AFN
+    ALL, // DMAP Comment : Dead Code Detected - The Following Field has no reference ALL
+    AMD, // DMAP Comment : Dead Code Detected - The Following Field has no reference AMD
+    ANG, // DMAP Comment : Dead Code Detected - The Following Field has no reference ANG
+    AOA, // DMAP Comment : Dead Code Detected - The Following Field has no reference AOA
+    ARS, // DMAP Comment : Dead Code Detected - The Following Field has no reference ARS
+    AUD, // DMAP Comment : Dead Code Detected - The Following Field has no reference AUD
+    AWG, // DMAP Comment : Dead Code Detected - The Following Field has no reference AWG
+    AZN, // DMAP Comment : Dead Code Detected - The Following Field has no reference AZN
+    BAM, // DMAP Comment : Dead Code Detected - The Following Field has no reference BAM
+    BBD, // DMAP Comment : Dead Code Detected - The Following Field has no reference BBD
+    BDT, // DMAP Comment : Dead Code Detected - The Following Field has no reference BDT
+    BGN, // DMAP Comment : Dead Code Detected - The Following Field has no reference BGN
+    BHD, // DMAP Comment : Dead Code Detected - The Following Field has no reference BHD
+    BIF, // DMAP Comment : Dead Code Detected - The Following Field has no reference BIF
+    BMD, // DMAP Comment : Dead Code Detected - The Following Field has no reference BMD
+    BND, // DMAP Comment : Dead Code Detected - The Following Field has no reference BND
+    BOB, // DMAP Comment : Dead Code Detected - The Following Field has no reference BOB
+    BOV, // DMAP Comment : Dead Code Detected - The Following Field has no reference BOV
+    BRL, // DMAP Comment : Dead Code Detected - The Following Field has no reference BRL
+    BSD, // DMAP Comment : Dead Code Detected - The Following Field has no reference BSD
+    BTN, // DMAP Comment : Dead Code Detected - The Following Field has no reference BTN
+    BWP, // DMAP Comment : Dead Code Detected - The Following Field has no reference BWP
+    BYR, // DMAP Comment : Dead Code Detected - The Following Field has no reference BYR
+    BZD, // DMAP Comment : Dead Code Detected - The Following Field has no reference BZD
+    CAD, // DMAP Comment : Dead Code Detected - The Following Field has no reference CAD
+    CDF, // DMAP Comment : Dead Code Detected - The Following Field has no reference CDF
+    CHE, // DMAP Comment : Dead Code Detected - The Following Field has no reference CHE
+    CHF, // DMAP Comment : Dead Code Detected - The Following Field has no reference CHF
+    CHW, // DMAP Comment : Dead Code Detected - The Following Field has no reference CHW
+    CLF, // DMAP Comment : Dead Code Detected - The Following Field has no reference CLF
+    CLP, // DMAP Comment : Dead Code Detected - The Following Field has no reference CLP
+    CNY, // DMAP Comment : Dead Code Detected - The Following Field has no reference CNY
+    COP, // DMAP Comment : Dead Code Detected - The Following Field has no reference COP
+    COU, // DMAP Comment : Dead Code Detected - The Following Field has no reference COU
+    CRC, // DMAP Comment : Dead Code Detected - The Following Field has no reference CRC
+    CUC, // DMAP Comment : Dead Code Detected - The Following Field has no reference CUC
+    CUP, // DMAP Comment : Dead Code Detected - The Following Field has no reference CUP
+    CVE, // DMAP Comment : Dead Code Detected - The Following Field has no reference CVE
+    CZK, // DMAP Comment : Dead Code Detected - The Following Field has no reference CZK
+    DJF, // DMAP Comment : Dead Code Detected - The Following Field has no reference DJF
+    DKK, // DMAP Comment : Dead Code Detected - The Following Field has no reference DKK
+    DOP, // DMAP Comment : Dead Code Detected - The Following Field has no reference DOP
+    DZD, // DMAP Comment : Dead Code Detected - The Following Field has no reference DZD
+    EGP, // DMAP Comment : Dead Code Detected - The Following Field has no reference EGP
+    ERN, // DMAP Comment : Dead Code Detected - The Following Field has no reference ERN
+    ETB, // DMAP Comment : Dead Code Detected - The Following Field has no reference ETB
+    EUR, // DMAP Comment : Dead Code Detected - The Following Field has no reference EUR
+    FJD, // DMAP Comment : Dead Code Detected - The Following Field has no reference FJD
+    FKP, // DMAP Comment : Dead Code Detected - The Following Field has no reference FKP
+    GBP, // DMAP Comment : Dead Code Detected - The Following Field has no reference GBP
+    GEL, // DMAP Comment : Dead Code Detected - The Following Field has no reference GEL
+    GHS, // DMAP Comment : Dead Code Detected - The Following Field has no reference GHS
+    GIP, // DMAP Comment : Dead Code Detected - The Following Field has no reference GIP
+    GMD, // DMAP Comment : Dead Code Detected - The Following Field has no reference GMD
+    GNF, // DMAP Comment : Dead Code Detected - The Following Field has no reference GNF
+    GTQ, // DMAP Comment : Dead Code Detected - The Following Field has no reference GTQ
+    GYD, // DMAP Comment : Dead Code Detected - The Following Field has no reference GYD
+    HKD, // DMAP Comment : Dead Code Detected - The Following Field has no reference HKD
+    HNL, // DMAP Comment : Dead Code Detected - The Following Field has no reference HNL
+    HRK, // DMAP Comment : Dead Code Detected - The Following Field has no reference HRK
+    HTG, // DMAP Comment : Dead Code Detected - The Following Field has no reference HTG
+    HUF, // DMAP Comment : Dead Code Detected - The Following Field has no reference HUF
+    IDR, // DMAP Comment : Dead Code Detected - The Following Field has no reference IDR
+    ILS, // DMAP Comment : Dead Code Detected - The Following Field has no reference ILS
+    INR, // DMAP Comment : Dead Code Detected - The Following Field has no reference INR
+    IQD, // DMAP Comment : Dead Code Detected - The Following Field has no reference IQD
+    IRR, // DMAP Comment : Dead Code Detected - The Following Field has no reference IRR
+    ISK, // DMAP Comment : Dead Code Detected - The Following Field has no reference ISK
+    JMD, // DMAP Comment : Dead Code Detected - The Following Field has no reference JMD
+    JOD, // DMAP Comment : Dead Code Detected - The Following Field has no reference JOD
+    JPY, // DMAP Comment : Dead Code Detected - The Following Field has no reference JPY
+    KES, // DMAP Comment : Dead Code Detected - The Following Field has no reference KES
+    KGS, // DMAP Comment : Dead Code Detected - The Following Field has no reference KGS
+    KHR, // DMAP Comment : Dead Code Detected - The Following Field has no reference KHR
+    KMF, // DMAP Comment : Dead Code Detected - The Following Field has no reference KMF
+    KPW, // DMAP Comment : Dead Code Detected - The Following Field has no reference KPW
+    KRW, // DMAP Comment : Dead Code Detected - The Following Field has no reference KRW
+    KWD, // DMAP Comment : Dead Code Detected - The Following Field has no reference KWD
+    KYD, // DMAP Comment : Dead Code Detected - The Following Field has no reference KYD
+    KZT, // DMAP Comment : Dead Code Detected - The Following Field has no reference KZT
+    LAK, // DMAP Comment : Dead Code Detected - The Following Field has no reference LAK
+    LBP, // DMAP Comment : Dead Code Detected - The Following Field has no reference LBP
+    LKR, // DMAP Comment : Dead Code Detected - The Following Field has no reference LKR
+    LRD, // DMAP Comment : Dead Code Detected - The Following Field has no reference LRD
+    LSL, // DMAP Comment : Dead Code Detected - The Following Field has no reference LSL
+    LYD, // DMAP Comment : Dead Code Detected - The Following Field has no reference LYD
+    MAD, // DMAP Comment : Dead Code Detected - The Following Field has no reference MAD
+    MDL, // DMAP Comment : Dead Code Detected - The Following Field has no reference MDL
+    MGA, // DMAP Comment : Dead Code Detected - The Following Field has no reference MGA
+    MKD, // DMAP Comment : Dead Code Detected - The Following Field has no reference MKD
+    MMK, // DMAP Comment : Dead Code Detected - The Following Field has no reference MMK
+    MNT, // DMAP Comment : Dead Code Detected - The Following Field has no reference MNT
+    MOP, // DMAP Comment : Dead Code Detected - The Following Field has no reference MOP
+    MRO, // DMAP Comment : Dead Code Detected - The Following Field has no reference MRO
+    MUR, // DMAP Comment : Dead Code Detected - The Following Field has no reference MUR
+    MVR, // DMAP Comment : Dead Code Detected - The Following Field has no reference MVR
+    MWK, // DMAP Comment : Dead Code Detected - The Following Field has no reference MWK
+    MXN, // DMAP Comment : Dead Code Detected - The Following Field has no reference MXN
+    MXV, // DMAP Comment : Dead Code Detected - The Following Field has no reference MXV
+    MYR, // DMAP Comment : Dead Code Detected - The Following Field has no reference MYR
+    MZN, // DMAP Comment : Dead Code Detected - The Following Field has no reference MZN
+    NAD, // DMAP Comment : Dead Code Detected - The Following Field has no reference NAD
+    NGN, // DMAP Comment : Dead Code Detected - The Following Field has no reference NGN
+    NIO, // DMAP Comment : Dead Code Detected - The Following Field has no reference NIO
+    NOK, // DMAP Comment : Dead Code Detected - The Following Field has no reference NOK
+    NPR, // DMAP Comment : Dead Code Detected - The Following Field has no reference NPR
+    NZD, // DMAP Comment : Dead Code Detected - The Following Field has no reference NZD
+    OMR, // DMAP Comment : Dead Code Detected - The Following Field has no reference OMR
+    PAB, // DMAP Comment : Dead Code Detected - The Following Field has no reference PAB
+    PEN, // DMAP Comment : Dead Code Detected - The Following Field has no reference PEN
+    PGK, // DMAP Comment : Dead Code Detected - The Following Field has no reference PGK
+    PHP, // DMAP Comment : Dead Code Detected - The Following Field has no reference PHP
+    PKR, // DMAP Comment : Dead Code Detected - The Following Field has no reference PKR
+    PLN, // DMAP Comment : Dead Code Detected - The Following Field has no reference PLN
+    PYG, // DMAP Comment : Dead Code Detected - The Following Field has no reference PYG
+    QAR, // DMAP Comment : Dead Code Detected - The Following Field has no reference QAR
+    RON, // DMAP Comment : Dead Code Detected - The Following Field has no reference RON
+    RSD, // DMAP Comment : Dead Code Detected - The Following Field has no reference RSD
+    RUB, // DMAP Comment : Dead Code Detected - The Following Field has no reference RUB
+    RWF, // DMAP Comment : Dead Code Detected - The Following Field has no reference RWF
+    SAR, // DMAP Comment : Dead Code Detected - The Following Field has no reference SAR
+    SBD, // DMAP Comment : Dead Code Detected - The Following Field has no reference SBD
+    SCR, // DMAP Comment : Dead Code Detected - The Following Field has no reference SCR
+    SDG, // DMAP Comment : Dead Code Detected - The Following Field has no reference SDG
+    SEK, // DMAP Comment : Dead Code Detected - The Following Field has no reference SEK
+    SGD, // DMAP Comment : Dead Code Detected - The Following Field has no reference SGD
+    SHP, // DMAP Comment : Dead Code Detected - The Following Field has no reference SHP
+    SLL, // DMAP Comment : Dead Code Detected - The Following Field has no reference SLL
+    SOS, // DMAP Comment : Dead Code Detected - The Following Field has no reference SOS
+    SRD, // DMAP Comment : Dead Code Detected - The Following Field has no reference SRD
+    SSP, // DMAP Comment : Dead Code Detected - The Following Field has no reference SSP
+    STD, // DMAP Comment : Dead Code Detected - The Following Field has no reference STD
+    SVC, // DMAP Comment : Dead Code Detected - The Following Field has no reference SVC
+    SYP, // DMAP Comment : Dead Code Detected - The Following Field has no reference SYP
+    SZL, // DMAP Comment : Dead Code Detected - The Following Field has no reference SZL
+    THB, // DMAP Comment : Dead Code Detected - The Following Field has no reference THB
+    TJS, // DMAP Comment : Dead Code Detected - The Following Field has no reference TJS
+    TMT, // DMAP Comment : Dead Code Detected - The Following Field has no reference TMT
+    TND, // DMAP Comment : Dead Code Detected - The Following Field has no reference TND
+    TOP, // DMAP Comment : Dead Code Detected - The Following Field has no reference TOP
+    TRY, // DMAP Comment : Dead Code Detected - The Following Field has no reference TRY
+    TTD, // DMAP Comment : Dead Code Detected - The Following Field has no reference TTD
+    TWD, // DMAP Comment : Dead Code Detected - The Following Field has no reference TWD
+    TZS, // DMAP Comment : Dead Code Detected - The Following Field has no reference TZS
+    UAH, // DMAP Comment : Dead Code Detected - The Following Field has no reference UAH
+    UGX, // DMAP Comment : Dead Code Detected - The Following Field has no reference UGX
+    USD, // DMAP Comment : Dead Code Detected - The Following Field has no reference USD
+    USN, // DMAP Comment : Dead Code Detected - The Following Field has no reference USN
+    UYI, // DMAP Comment : Dead Code Detected - The Following Field has no reference UYI
+    UYU, // DMAP Comment : Dead Code Detected - The Following Field has no reference UYU
+    UZS, // DMAP Comment : Dead Code Detected - The Following Field has no reference UZS
+    VEF, // DMAP Comment : Dead Code Detected - The Following Field has no reference VEF
+    VND, // DMAP Comment : Dead Code Detected - The Following Field has no reference VND
+    VUV, // DMAP Comment : Dead Code Detected - The Following Field has no reference VUV
+    WST, // DMAP Comment : Dead Code Detected - The Following Field has no reference WST
+    XAF, // DMAP Comment : Dead Code Detected - The Following Field has no reference XAF
+    XAG, // DMAP Comment : Dead Code Detected - The Following Field has no reference XAG
+    XAU, // DMAP Comment : Dead Code Detected - The Following Field has no reference XAU
+    XBA, // DMAP Comment : Dead Code Detected - The Following Field has no reference XBA
+    XBB, // DMAP Comment : Dead Code Detected - The Following Field has no reference XBB
+    XBC, // DMAP Comment : Dead Code Detected - The Following Field has no reference XBC
+    XBD, // DMAP Comment : Dead Code Detected - The Following Field has no reference XBD
+    XCD, // DMAP Comment : Dead Code Detected - The Following Field has no reference XCD
+    XDR, // DMAP Comment : Dead Code Detected - The Following Field has no reference XDR
+    XOF, // DMAP Comment : Dead Code Detected - The Following Field has no reference XOF
+    XPD, // DMAP Comment : Dead Code Detected - The Following Field has no reference XPD
+    XPF, // DMAP Comment : Dead Code Detected - The Following Field has no reference XPF
+    XPT, // DMAP Comment : Dead Code Detected - The Following Field has no reference XPT
+    XSU, // DMAP Comment : Dead Code Detected - The Following Field has no reference XSU
+    XTS, // DMAP Comment : Dead Code Detected - The Following Field has no reference XTS
+    XUA, // DMAP Comment : Dead Code Detected - The Following Field has no reference XUA
+    XXX, // DMAP Comment : Dead Code Detected - The Following Field has no reference XXX
+    YER, // DMAP Comment : Dead Code Detected - The Following Field has no reference YER
+    ZAR, // DMAP Comment : Dead Code Detected - The Following Field has no reference ZAR
+    ZMW, // DMAP Comment : Dead Code Detected - The Following Field has no reference ZMW
+    ZWL; // DMAP Comment : Dead Code Detected - The Following Field has no reference ZWL
 
-    public String value() {
+    public String value() { // DMAP Comment : Dead Code Detected - The Following Method has no reference value
         return name();
     }
 
-    public static CMoneda fromValue(String v) {
+    public static CMoneda fromValue(String v) { // DMAP Comment : Dead Code Detected - The Following Method has no reference fromValue
         return valueOf(v);
     }
 

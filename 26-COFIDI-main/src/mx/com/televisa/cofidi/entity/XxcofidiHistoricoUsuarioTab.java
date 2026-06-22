@@ -27,8 +27,12 @@ import mx.com.televisa.cofidi.utilities.Constantes;
 public class XxcofidiHistoricoUsuarioTab implements java.io.Serializable {
 
     // Variable autogenerada por la herramienta
-    private static final long  serialVersionUID = 1301285135472651054L;
+    private static final long  serialVersionUID = 1301285135472651054L; // DMAP Comment : Dead Code Detected - The Following Field has no reference serialVersionUID
 
+/**
+DMAP TAG:  Annotation Converted 
+DMAP ConvertedQuery : @Column(precision = 22, scale = 3)
+**/
     private BigDecimal         idHistoricoUsuarioPk;
     private XxcofidiUsuarioTab xxcofidiUsuarioTabByIdUsuarioMovimientoFk;
     private XxcofidiUsuarioTab xxcofidiUsuarioTabByIdUsuarioAfectadoFk;
@@ -49,21 +53,21 @@ public class XxcofidiHistoricoUsuarioTab implements java.io.Serializable {
     @GeneratedValue(generator = "hist_usu_sequence")
     @SequenceGenerator(name = "hist_usu_sequence",
             sequenceName = "XXCOFIDI_HIST_USU_SQ", allocationSize = 1)
-    public BigDecimal getIdHistoricoUsuarioPk() {
+    public BigDecimal getIdHistoricoUsuarioPk() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getIdHistoricoUsuarioPk
         return this.idHistoricoUsuarioPk;
     }
 
-    public void setIdHistoricoUsuarioPk(BigDecimal idHistoricoUsuarioPk) {
+    public void setIdHistoricoUsuarioPk(BigDecimal idHistoricoUsuarioPk) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setIdHistoricoUsuarioPk
         this.idHistoricoUsuarioPk = idHistoricoUsuarioPk;
     }
 
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "ID_USUARIO_MOVIMIENTO_FK")
-    public XxcofidiUsuarioTab getXxcofidiUsuarioTabByIdUsuarioMovimientoFk() {
+    public XxcofidiUsuarioTab getXxcofidiUsuarioTabByIdUsuarioMovimientoFk() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getXxcofidiUsuarioTabByIdUsuarioMovimientoFk
         return this.xxcofidiUsuarioTabByIdUsuarioMovimientoFk;
     }
 
-    public void setXxcofidiUsuarioTabByIdUsuarioMovimientoFk(
+    public void setXxcofidiUsuarioTabByIdUsuarioMovimientoFk( // DMAP Comment : Dead Code Detected - The Following Method has no reference setXxcofidiUsuarioTabByIdUsuarioMovimientoFk
             XxcofidiUsuarioTab xxcofidiUsuarioTabByIdUsuarioMovimientoFk) {
         this.xxcofidiUsuarioTabByIdUsuarioMovimientoFk = xxcofidiUsuarioTabByIdUsuarioMovimientoFk;
     }
@@ -71,11 +75,11 @@ public class XxcofidiHistoricoUsuarioTab implements java.io.Serializable {
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "ID_USUARIO_AFECTADO_FK", nullable = false)
     @NotNull
-    public XxcofidiUsuarioTab getXxcofidiUsuarioTabByIdUsuarioAfectadoFk() {
+    public XxcofidiUsuarioTab getXxcofidiUsuarioTabByIdUsuarioAfectadoFk() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getXxcofidiUsuarioTabByIdUsuarioAfectadoFk
         return this.xxcofidiUsuarioTabByIdUsuarioAfectadoFk;
     }
 
-    public void setXxcofidiUsuarioTabByIdUsuarioAfectadoFk(
+    public void setXxcofidiUsuarioTabByIdUsuarioAfectadoFk( // DMAP Comment : Dead Code Detected - The Following Method has no reference setXxcofidiUsuarioTabByIdUsuarioAfectadoFk
             XxcofidiUsuarioTab xxcofidiUsuarioTabByIdUsuarioAfectadoFk) {
         this.xxcofidiUsuarioTabByIdUsuarioAfectadoFk = xxcofidiUsuarioTabByIdUsuarioAfectadoFk;
     }
@@ -83,71 +87,71 @@ public class XxcofidiHistoricoUsuarioTab implements java.io.Serializable {
     @Column(name = "USER_NAME_MOVIMIENTO", nullable = false, length = 50)
     @NotNull
     @Size(max = 50)
-    public String getUserNameMovimiento() {
+    public String getUserNameMovimiento() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getUserNameMovimiento
         return this.userNameMovimiento;
     }
 
-    public void setUserNameMovimiento(String userNameMovimiento) {
+    public void setUserNameMovimiento(String userNameMovimiento) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setUserNameMovimiento
         this.userNameMovimiento = userNameMovimiento;
     }
 
     @Column(name = "USER_NAME_AFECTADO", nullable = false, length = 50)
     @NotNull
     @Size(max = 50)
-    public String getUserNameAfectado() {
+    public String getUserNameAfectado() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getUserNameAfectado
         return this.userNameAfectado;
     }
 
-    public void setUserNameAfectado(String userNameAfectado) {
+    public void setUserNameAfectado(String userNameAfectado) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setUserNameAfectado
         this.userNameAfectado = userNameAfectado;
     }
 
     @Column(name = "FEC_MOVIMIENTO", nullable = false)
     @NotNull
-    public Date getFecMovimiento() {
+    public Date getFecMovimiento() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getFecMovimiento
         return this.fecMovimiento;
     }
 
-    public void setFecMovimiento(Date fecMovimiento) {
+    public void setFecMovimiento(Date fecMovimiento) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setFecMovimiento
         this.fecMovimiento = fecMovimiento;
     }
 
     @Column(name = "DES_MOVIMIENTO", nullable = false)
     @NotNull
-    public String getDesMovimiento() {
+    public String getDesMovimiento() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getDesMovimiento
         return this.desMovimiento;
     }
 
-    public void setDesMovimiento(String desMovimiento) {
+    public void setDesMovimiento(String desMovimiento) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setDesMovimiento
         this.desMovimiento = desMovimiento;
     }
 
     @Column(name = "TIPO_ABC", length = 6)
     @Size(max = 6)
-    public String getTipoAbc() {
+    public String getTipoAbc() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getTipoAbc
         return this.tipoAbc;
     }
 
-    public void setTipoAbc(String tipoAbc) {
+    public void setTipoAbc(String tipoAbc) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setTipoAbc
         this.tipoAbc = tipoAbc;
     }
 
     @Column(name = "NOM_AFECTADO")
-    public String getNomAfectado() {
+    public String getNomAfectado() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getNomAfectado
         return this.nomAfectado;
     }
 
-    public void setNomAfectado(String nomAfectado) {
+    public void setNomAfectado(String nomAfectado) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setNomAfectado
         this.nomAfectado = nomAfectado;
     }
 
     @Column(name = "IP_ORIGEN", length = 15)
     @Size(max = 15)
-    public String getIpOrigen() {
+    public String getIpOrigen() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getIpOrigen
         return this.ipOrigen;
     }
 
-    public void setIpOrigen(String ipOrigen) {
+    public void setIpOrigen(String ipOrigen) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setIpOrigen
         this.ipOrigen = ipOrigen;
     }
 

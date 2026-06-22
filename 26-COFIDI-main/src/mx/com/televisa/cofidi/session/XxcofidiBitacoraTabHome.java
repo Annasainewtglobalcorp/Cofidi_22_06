@@ -1,3 +1,4 @@
+ /* This application remediation was done for embedded Oracle SQL to make it compatible with PostgreSQL with Newt DMAP Version: v2026.05.0.2_v8.6.0.9 on Date: 22-Jun-2026 */
 /*
  * Project: COFIDI
  * 
@@ -46,7 +47,7 @@ import org.jboss.seam.framework.EntityHome;
 public class XxcofidiBitacoraTabHome extends EntityHome<XxcofidiBitacoraTab> {
 
     // Variable autogenerada por la herramienta
-    private static final long         serialVersionUID = 2977618281179548099L;
+    private static final long         serialVersionUID = 2977618281179548099L; // DMAP Comment : Dead Code Detected - The Following Field has no reference serialVersionUID
 
     // Variable autogenerada por la herramienta
     @In(create = true)
@@ -55,31 +56,31 @@ public class XxcofidiBitacoraTabHome extends EntityHome<XxcofidiBitacoraTab> {
     @In(value = "#{entityManager}")
     private EntityManager             poEntityManager;
     @In(value = "#{commonbd}")
-    private Commonbd                  poCommonbd;
+    private Commonbd                  poCommonbd; // DMAP Comment : Dead Code Detected - The Following Field has no reference poCommonbd
 
     private ConsultaDTO               poDto            = new ConsultaDTO();
     private List<XxcofidiBitacoraTab> paListaBitacora  = new ArrayList<XxcofidiBitacoraTab>(
                                                                0);
 
     // Metodo autogenerado por la herramienta
-    public void setXxcofidiBitacoraTabIdBitacoraPk(BigDecimal id) {
+    public void setXxcofidiBitacoraTabIdBitacoraPk(BigDecimal id) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setXxcofidiBitacoraTabIdBitacoraPk
         setId(id);
     }
 
     // Metodo autogenerado por la herramienta
-    public BigDecimal getXxcofidiBitacoraTabIdBitacoraPk() {
+    public BigDecimal getXxcofidiBitacoraTabIdBitacoraPk() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getXxcofidiBitacoraTabIdBitacoraPk
         return (BigDecimal) getId();
     }
 
     // Metodo autogenerado por la herramienta
     @Override
-    protected XxcofidiBitacoraTab createInstance() {
+    protected XxcofidiBitacoraTab createInstance() { // DMAP Comment : Dead Code Detected - The Following Method has no reference createInstance
         XxcofidiBitacoraTab xxcofidiBitacoraTab = new XxcofidiBitacoraTab();
         return xxcofidiBitacoraTab;
     }
 
     // Metodo autogenerado por la herramienta
-    public void load() {
+    public void load() { // DMAP Comment : Dead Code Detected - The Following Method has no reference load
         if (isIdDefined()) {
             wire();
         }
@@ -96,7 +97,7 @@ public class XxcofidiBitacoraTabHome extends EntityHome<XxcofidiBitacoraTab> {
     }
 
     // Metodo autogenerado por la herramienta
-    public boolean isWired() {
+    public boolean isWired() { // DMAP Comment : Dead Code Detected - The Following Method has no reference isWired
         return true;
     }
 
@@ -107,7 +108,7 @@ public class XxcofidiBitacoraTabHome extends EntityHome<XxcofidiBitacoraTab> {
 
     // Metodo autogenerado por la herramienta
     @Override
-    protected void initDefaultMessages() {
+    protected void initDefaultMessages() { // DMAP Comment : Dead Code Detected - The Following Method has no reference initDefaultMessages
         Expressions loExpressions = new Expressions();
         if (this.getCreatedMessage() == null) {
             this.setCreatedMessage(loExpressions
@@ -137,7 +138,7 @@ public class XxcofidiBitacoraTabHome extends EntityHome<XxcofidiBitacoraTab> {
      * @return
      *         ConsultaDTO
      */
-    public ConsultaDTO getDto() {
+    public ConsultaDTO getDto() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getDto
         return poDto;
     }
 
@@ -147,7 +148,7 @@ public class XxcofidiBitacoraTabHome extends EntityHome<XxcofidiBitacoraTab> {
      * @return
      *         List<XxcofidiBitacoraTab>
      */
-    public List<XxcofidiBitacoraTab> getListaBitacora() {
+    public List<XxcofidiBitacoraTab> getListaBitacora() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getListaBitacora
         return paListaBitacora;
     }
 
@@ -156,7 +157,7 @@ public class XxcofidiBitacoraTabHome extends EntityHome<XxcofidiBitacoraTab> {
      * 
      * @return
      */
-    public String buscarBitacora() {
+    public String buscarBitacora() { // DMAP Comment : Dead Code Detected - The Following Method has no reference buscarBitacora
         info("buscarBitacora: " + poDto.getEvento());
 
         StringBuilder loSbQry = new StringBuilder(
@@ -218,6 +219,16 @@ public class XxcofidiBitacoraTabHome extends EntityHome<XxcofidiBitacoraTab> {
     private List<XxcofidiBitacoraTab> generarListaBitacora(String tsSqlQuery,
             boolean tbFiltrarFechas) {
         try {
+/**
+DMAP TAG: Query converted but found same: Identifier102
+DMAP ConvertedQuery - select count(distinct b)  /*tsSqlQuery*/DMAP_VAR
+**/
+
+/**
+DMAP TAG: Query converted but found same: Identifier101
+DMAP ConvertedQuery - select count(distinct b)  /*tsSqlQuery*/DMAP_VAR
+**/
+
             Query loQryCount = poEntityManager.createQuery(
                     "select count(distinct b) " + tsSqlQuery);
             if (tbFiltrarFechas) {
@@ -252,6 +263,16 @@ public class XxcofidiBitacoraTabHome extends EntityHome<XxcofidiBitacoraTab> {
             if (poDto.getPaginaActual() > liNumPaginas) {
                 poDto.setPaginaActual(liNumPaginas);
             }
+
+/**
+DMAP TAG: Query converted but found same: Identifier100
+DMAP ConvertedQuery - select distinct (b)  /*tsSqlQuery*/DMAP_VAR
+**/
+
+/**
+DMAP TAG: Query converted but found same: Identifier99
+DMAP ConvertedQuery - select distinct (b)  /*tsSqlQuery*/DMAP_VAR
+**/
 
             Query loQry = poEntityManager.createQuery("select distinct (b) "
                     + tsSqlQuery);
@@ -292,7 +313,7 @@ public class XxcofidiBitacoraTabHome extends EntityHome<XxcofidiBitacoraTab> {
      * 
      * @return
      */
-    public String lanzarReporteBitacoraABC() {
+    public String lanzarReporteBitacoraABC() { // DMAP Comment : Dead Code Detected - The Following Method has no reference lanzarReporteBitacoraABC
 
         info("lanzarReporteBitacoraABC: " + poDto.getIdUsuario());
 

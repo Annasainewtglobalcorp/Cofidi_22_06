@@ -25,8 +25,12 @@ import mx.com.televisa.cofidi.utilities.Constantes;
 @Table(name = "XXCOFIDI_CFDI_EMISOR_RECEP_TAB", schema = Constantes.lsSCHEMA)
 public class XxcofidiCfdiEmisorRecepTab implements java.io.Serializable {
 
-    private static final long serialVersionUID = 5293976042018657097L;
+    private static final long serialVersionUID = 5293976042018657097L; // DMAP Comment : Dead Code Detected - The Following Field has no reference serialVersionUID
 
+/**
+DMAP TAG:  Annotation Converted 
+DMAP ConvertedQuery : @Column(precision = 22, scale = 3)
+**/
     private BigDecimal idCfdiEmisorRecepPk;
     private XxcofidiFacturaTab xxcofidiFacturaTab;
     private boolean emisor;
@@ -45,90 +49,90 @@ public class XxcofidiCfdiEmisorRecepTab implements java.io.Serializable {
     @Column(name = "ID_CFDI_EMISOR_RECEP_PK", unique = true, precision = 22, scale = 0)
     @GeneratedValue(generator = "cfdi_emisor_recep_sequence")
     @SequenceGenerator(name = "cfdi_emisor_recep_sequence", sequenceName = "XXCOFIDI_CFDI_EMISOR_RECEP_SQ", allocationSize = 1)
-    public BigDecimal getIdCfdiEmisorRecepPk() {
+    public BigDecimal getIdCfdiEmisorRecepPk() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getIdCfdiEmisorRecepPk
         return this.idCfdiEmisorRecepPk;
     }
 
-    public void setIdCfdiEmisorRecepPk(BigDecimal idCfdiEmisorRecepPk) {
+    public void setIdCfdiEmisorRecepPk(BigDecimal idCfdiEmisorRecepPk) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setIdCfdiEmisorRecepPk
         this.idCfdiEmisorRecepPk = idCfdiEmisorRecepPk;
     }
 
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "ID_FACTURA_FK", nullable = false)
     @NotNull
-    public XxcofidiFacturaTab getXxcofidiFacturaTab() {
+    public XxcofidiFacturaTab getXxcofidiFacturaTab() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getXxcofidiFacturaTab
         return this.xxcofidiFacturaTab;
     }
 
-    public void setXxcofidiFacturaTab(XxcofidiFacturaTab xxcofidiFacturaTab) {
+    public void setXxcofidiFacturaTab(XxcofidiFacturaTab xxcofidiFacturaTab) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setXxcofidiFacturaTab
         this.xxcofidiFacturaTab = xxcofidiFacturaTab;
     }
 
     @Column(name = "EMISOR", nullable = false, precision = 1, scale = 0)
-    public boolean isEmisor() {
+    public boolean isEmisor() { // DMAP Comment : Dead Code Detected - The Following Method has no reference isEmisor
         return this.emisor;
     }
 
-    public void setEmisor(boolean emisor) {
+    public void setEmisor(boolean emisor) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setEmisor
         this.emisor = emisor;
     }
 
     @Column(name = "RFC", length = 20)
     @Size(max = 20)
-    public String getRfc() {
+    public String getRfc() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getRfc
         return this.rfc;
     }
 
-    public void setRfc(String rfc) {
+    public void setRfc(String rfc) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setRfc
         this.rfc = rfc;
     }
 
     @Column(name = "NOMBRE")
-    public String getNombre() {
+    public String getNombre() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getNombre
         return this.nombre;
     }
 
-    public void setNombre(String nombre) {
+    public void setNombre(String nombre) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setNombre
         this.nombre = nombre;
     }
 
     @Column(name = "REGIMEN_FISCAL", length = 20)
     @Size(max = 20)
-    public String getRegimenFiscal() {
+    public String getRegimenFiscal() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getRegimenFiscal
         return this.regimenFiscal;
     }
 
-    public void setRegimenFiscal(String regimenFiscal) {
+    public void setRegimenFiscal(String regimenFiscal) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setRegimenFiscal
         this.regimenFiscal = regimenFiscal;
     }
 
     @Column(name = "NUM_REG_ID_TRIB", length = 20)
     @Size(max = 20)
-    public String getNumRegIdTrib() {
+    public String getNumRegIdTrib() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getNumRegIdTrib
         return this.numRegIdTrib;
     }
 
-    public void setNumRegIdTrib(String numRegIdTrib) {
+    public void setNumRegIdTrib(String numRegIdTrib) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setNumRegIdTrib
         this.numRegIdTrib = numRegIdTrib;
     }
 
     @Column(name = "USO_CFDI", length = 20)
     @Size(max = 20)
-    public String getUsoCfdi() {
+    public String getUsoCfdi() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getUsoCfdi
         return this.usoCfdi;
     }
 
-    public void setUsoCfdi(String usoCfdi) {
+    public void setUsoCfdi(String usoCfdi) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setUsoCfdi
         this.usoCfdi = usoCfdi;
     }
 
     @Column(name = "RESIDENCIA_FISCAL", length = 20)
     @Size(max = 20)
-    public String getResidenciaFiscal() {
+    public String getResidenciaFiscal() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getResidenciaFiscal
         return this.residenciaFiscal;
     }
 
-    public void setResidenciaFiscal(String residenciaFiscal) {
+    public void setResidenciaFiscal(String residenciaFiscal) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setResidenciaFiscal
         this.residenciaFiscal = residenciaFiscal;
     }
 

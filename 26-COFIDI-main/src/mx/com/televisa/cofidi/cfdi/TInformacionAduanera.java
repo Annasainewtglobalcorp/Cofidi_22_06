@@ -97,7 +97,7 @@ public class TInformacionAduanera {
      *         possible object is {@link String }
      * 
      */
-    public String getNumero() {
+    public String getNumero() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getNumero
         return numero;
     }
 
@@ -108,7 +108,7 @@ public class TInformacionAduanera {
      *            allowed object is {@link String }
      * 
      */
-    public void setNumero(String value) {
+    public void setNumero(String value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setNumero
         this.numero = value;
     }
 
@@ -119,7 +119,7 @@ public class TInformacionAduanera {
      *         possible object is {@link XMLGregorianCalendar }
      * 
      */
-    public XMLGregorianCalendar getFecha() {
+    public XMLGregorianCalendar getFecha() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getFecha
         return fecha;
     }
 
@@ -130,7 +130,7 @@ public class TInformacionAduanera {
      *            allowed object is {@link XMLGregorianCalendar }
      * 
      */
-    public void setFecha(XMLGregorianCalendar value) {
+    public void setFecha(XMLGregorianCalendar value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setFecha
         this.fecha = value;
     }
 
@@ -141,7 +141,7 @@ public class TInformacionAduanera {
      *         possible object is {@link String }
      * 
      */
-    public String getAduana() {
+    public String getAduana() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getAduana
         return aduana;
     }
 
@@ -152,7 +152,7 @@ public class TInformacionAduanera {
      *            allowed object is {@link String }
      * 
      */
-    public void setAduana(String value) {
+    public void setAduana(String value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setAduana
         this.aduana = value;
     }
 

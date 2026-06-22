@@ -1,3 +1,4 @@
+ /* This application remediation was done for embedded Oracle SQL to make it compatible with PostgreSQL with Newt DMAP Version: v2026.05.0.2_v8.6.0.9 on Date: 22-Jun-2026 */
 package mx.com.televisa.cofidi.entity;
 
 // Generated Jul 26, 2017 11:27:14 AM by Hibernate Tools 3.4.0.CR1
@@ -25,6 +26,16 @@ import mx.com.televisa.cofidi.utilities.Constantes;
  */
 @Entity
 @Table(name = "XXCOFIDI_CFDI_RELACIONADO_TAB", schema = Constantes.lsSCHEMA)
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier2
+DMAP ConvertedQuery - SELECT c FROM   XxcofidiCfdiRelacionadoTab c WHERE  c.xxcofidiFacturaTab       =?
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier1
+DMAP ConvertedQuery - SELECT c FROM   XxcofidiCfdiRelacionadoTab c WHERE  c.xxcofidiFacturaTab       =?
+**/
+
 @NamedQueries({
     @NamedQuery(
             name = "selectCFDIRelByFactura",
@@ -35,8 +46,12 @@ import mx.com.televisa.cofidi.utilities.Constantes;
 public class XxcofidiCfdiRelacionadoTab implements java.io.Serializable {
 
     // Variable autogenerada por la herramienta
-    private static final long serialVersionUID = -5084191003851028236L;
+    private static final long serialVersionUID = -5084191003851028236L; // DMAP Comment : Dead Code Detected - The Following Field has no reference serialVersionUID
 
+/**
+DMAP TAG:  Annotation Converted 
+DMAP ConvertedQuery : @Column(precision = 22, scale = 3)
+**/
     private BigDecimal idCfdiRelacionadoPk;
     private XxcofidiFacturaTab xxcofidiFacturaTab;
     private String tipoComprobante;
@@ -51,55 +66,55 @@ public class XxcofidiCfdiRelacionadoTab implements java.io.Serializable {
     @Column(name = "ID_CFDI_RELACIONADO_PK", unique = true, precision = 22, scale = 0)
     @GeneratedValue(generator = "cfdi_rel_sequence")
     @SequenceGenerator(name = "cfdi_rel_sequence", sequenceName = "XXCOFIDI_CFDI_RELACIONADO_SQ", allocationSize = 1)
-    public BigDecimal getIdCfdiRelacionadoPk() {
+    public BigDecimal getIdCfdiRelacionadoPk() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getIdCfdiRelacionadoPk
         return this.idCfdiRelacionadoPk;
     }
 
-    public void setIdCfdiRelacionadoPk(BigDecimal idCfdiRelacionadoPk) {
+    public void setIdCfdiRelacionadoPk(BigDecimal idCfdiRelacionadoPk) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setIdCfdiRelacionadoPk
         this.idCfdiRelacionadoPk = idCfdiRelacionadoPk;
     }
 
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "ID_FACTURA_FK", nullable = false)
     @NotNull
-    public XxcofidiFacturaTab getXxcofidiFacturaTab() {
+    public XxcofidiFacturaTab getXxcofidiFacturaTab() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getXxcofidiFacturaTab
         return this.xxcofidiFacturaTab;
     }
 
-    public void setXxcofidiFacturaTab(XxcofidiFacturaTab xxcofidiFacturaTab) {
+    public void setXxcofidiFacturaTab(XxcofidiFacturaTab xxcofidiFacturaTab) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setXxcofidiFacturaTab
         this.xxcofidiFacturaTab = xxcofidiFacturaTab;
     }
 
     @Column(name = "TIPO_COMPROBANTE", nullable = false, length = 1)
     @NotNull
     @Size(max = 1)
-    public String getTipoComprobante() {
+    public String getTipoComprobante() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getTipoComprobante
         return this.tipoComprobante;
     }
 
-    public void setTipoComprobante(String tipoComprobante) {
+    public void setTipoComprobante(String tipoComprobante) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setTipoComprobante
         this.tipoComprobante = tipoComprobante;
     }
 
     @Column(name = "TIPO_RELACION", nullable = false, length = 2)
     @NotNull
     @Size(max = 2)
-    public String getTipoRelacion() {
+    public String getTipoRelacion() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getTipoRelacion
         return this.tipoRelacion;
     }
 
-    public void setTipoRelacion(String tipoRelacion) {
+    public void setTipoRelacion(String tipoRelacion) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setTipoRelacion
         this.tipoRelacion = tipoRelacion;
     }
 
     @Column(name = "UUID", nullable = false, length = 50)
     @NotNull
     @Size(max = 50)
-    public String getUuid() {
+    public String getUuid() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getUuid
         return this.uuid;
     }
 
-    public void setUuid(String uuid) {
+    public void setUuid(String uuid) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setUuid
         this.uuid = uuid;
     }
 

@@ -24,27 +24,27 @@ public class DocRelFacDTO {
     private String psDocumentoNombre;
     private String psDocumentoPk;
 
-    public String getPsIdFactura() {
+    public String getPsIdFactura() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getPsIdFactura
         return psIdFactura;
     }
 
-    public void setPsIdFactura(String psIdFactura) {
+    public void setPsIdFactura(String psIdFactura) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setPsIdFactura
         this.psIdFactura = psIdFactura;
     }
 
-    public String getPsDocumentoNombre() {
+    public String getPsDocumentoNombre() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getPsDocumentoNombre
         return psDocumentoNombre;
     }
 
-    public void setPsDocumentoNombre(String psDocumentoNombre) {
+    public void setPsDocumentoNombre(String psDocumentoNombre) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setPsDocumentoNombre
         this.psDocumentoNombre = psDocumentoNombre;
     }
 
-    public String getPsDocumentoPk() {
+    public String getPsDocumentoPk() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getPsDocumentoPk
         return psDocumentoPk;
     }
 
-    public void setPsDocumentoPk(String psDocumentoPk) {
+    public void setPsDocumentoPk(String psDocumentoPk) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setPsDocumentoPk
         this.psDocumentoPk = psDocumentoPk;
     }
 

@@ -44,27 +44,27 @@ import org.jboss.seam.framework.EntityHome;
 public class XxcofidiEstadoCtTabHome extends EntityHome<XxcofidiEstadoCtTab> {
 
     // Variable autogenerada por la herramienta
-    private static final long serialVersionUID = -1980675493678775702L;
+    private static final long serialVersionUID = -1980675493678775702L; // DMAP Comment : Dead Code Detected - The Following Field has no reference serialVersionUID
 
     // Metodo autogenerado por la herramienta
-    public void setXxcofidiEstadoCtTabIdEstadoPk(BigDecimal id) {
+    public void setXxcofidiEstadoCtTabIdEstadoPk(BigDecimal id) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setXxcofidiEstadoCtTabIdEstadoPk
         setId(id);
     }
 
     // Metodo autogenerado por la herramienta
-    public BigDecimal getXxcofidiEstadoCtTabIdEstadoPk() {
+    public BigDecimal getXxcofidiEstadoCtTabIdEstadoPk() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getXxcofidiEstadoCtTabIdEstadoPk
         return (BigDecimal) getId();
     }
 
     // Metodo autogenerado por la herramienta
     @Override
-    protected XxcofidiEstadoCtTab createInstance() {
+    protected XxcofidiEstadoCtTab createInstance() { // DMAP Comment : Dead Code Detected - The Following Method has no reference createInstance
         XxcofidiEstadoCtTab xxcofidiEstadoCtTab = new XxcofidiEstadoCtTab();
         return xxcofidiEstadoCtTab;
     }
 
     // Metodo autogenerado por la herramienta
-    public void load() {
+    public void load() { // DMAP Comment : Dead Code Detected - The Following Method has no reference load
         if (isIdDefined()) {
             wire();
         }
@@ -76,12 +76,12 @@ public class XxcofidiEstadoCtTabHome extends EntityHome<XxcofidiEstadoCtTab> {
     }
 
     // Metodo autogenerado por la herramienta
-    public boolean isWired() {
+    public boolean isWired() { // DMAP Comment : Dead Code Detected - The Following Method has no reference isWired
         return true;
     }
 
     // Metodo autogenerado por la herramienta
-    public XxcofidiEstadoCtTab getDefinedInstance() {
+    public XxcofidiEstadoCtTab getDefinedInstance() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getDefinedInstance
         return isIdDefined() ? getInstance() : null;
     }
 
@@ -129,7 +129,7 @@ public class XxcofidiEstadoCtTabHome extends EntityHome<XxcofidiEstadoCtTab> {
 
     // Metodo autogenerado por la herramienta
     @Override
-    protected void initDefaultMessages() {
+    protected void initDefaultMessages() { // DMAP Comment : Dead Code Detected - The Following Method has no reference initDefaultMessages
         Expressions loExpressions = new Expressions();
         if (this.getCreatedMessage() == null) {
             this.setCreatedMessage(loExpressions

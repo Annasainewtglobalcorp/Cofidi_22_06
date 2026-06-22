@@ -39,7 +39,7 @@ import org.jboss.seam.annotations.Name;
 public class RecuperarContrasenia implements Serializable {
 
     // Variable autogenerada por la herramienta
-    private static final long serialVersionUID = -5847802653277424962L;
+    private static final long serialVersionUID = -5847802653277424962L; // DMAP Comment : Dead Code Detected - The Following Field has no reference serialVersionUID
 
     @In(value = "#{commonbd}")
     private Commonbd          poCommonbd;
@@ -53,20 +53,20 @@ public class RecuperarContrasenia implements Serializable {
     @Length(max = 150)
     @Pattern(regexp = Constantes.lsPATERN_CORREO,
             message = Constantes.lsMSG_ERROR_MAIL)
-    public String getPsCorreo() {
+    public String getPsCorreo() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getPsCorreo
         return psCorreo;
     }
 
-    public void setPsCorreo(String psCorreo) {
+    public void setPsCorreo(String psCorreo) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setPsCorreo
         this.psCorreo = psCorreo;
     }
 
     @NotNull
-    public String getPsUserName() {
+    public String getPsUserName() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getPsUserName
         return psUserName;
     }
 
-    public void setPsUserName(String psUserName) {
+    public void setPsUserName(String psUserName) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setPsUserName
         this.psUserName = psUserName;
     }
 
@@ -75,7 +75,7 @@ public class RecuperarContrasenia implements Serializable {
      * 
      * @return
      */
-    public String enviarContrasenia() {
+    public String enviarContrasenia() { // DMAP Comment : Dead Code Detected - The Following Method has no reference enviarContrasenia
         String lsResultado = Constantes.lsERROR;
         XxcofidiUsuarioTab loUsuario = poCommonbd
                 .seleccionarUsuById(psUserName);

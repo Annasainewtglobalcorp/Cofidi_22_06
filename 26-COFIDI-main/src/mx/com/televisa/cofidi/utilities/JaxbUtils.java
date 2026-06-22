@@ -44,7 +44,7 @@ public class JaxbUtils {
      * @throws JAXBException
      *             Si el archivo no cumple con el scheme
      */
-    public static Comprobante convertXmltoComprobanteCfd(String tsFilePath)
+    public static Comprobante convertXmltoComprobanteCfd(String tsFilePath) // DMAP Comment : Dead Code Detected - The Following Method has no reference convertXmltoComprobanteCfd
             throws JAXBException {
 
         JAXBContext loJaxbContext = JAXBContext
@@ -69,7 +69,7 @@ public class JaxbUtils {
      *             Si el archivo no cumple con el scheme
      */
     public static mx.com.televisa.cofidi.cfdi.Comprobante
-            convertXmltoComprobanteCfdi(String tsFilePath)
+            convertXmltoComprobanteCfdi(String tsFilePath) // DMAP Comment : Dead Code Detected - The Following Method has no reference convertXmltoComprobanteCfdi
                     throws JAXBException {
 
         JAXBContext loJaxbContext = JAXBContext
@@ -95,7 +95,7 @@ public class JaxbUtils {
      * @throws JAXBException
      *             Si el archivo no cumple con el scheme
      */
-    public static Retenciones convertXmltoComprobanteRetenciones(
+    public static Retenciones convertXmltoComprobanteRetenciones( // DMAP Comment : Dead Code Detected - The Following Method has no reference convertXmltoComprobanteRetenciones
             String tsFilePath)
             throws JAXBException {
 
@@ -120,7 +120,7 @@ public class JaxbUtils {
      *             Si el archivo no cumple con el scheme
      */
     public static mx.com.televisa.cofidi.cfdi33.Comprobante 
-            convertXmltoComprobanteCfdi33(
+            convertXmltoComprobanteCfdi33( // DMAP Comment : Dead Code Detected - The Following Method has no reference convertXmltoComprobanteCfdi33
             String tsFilePath) throws JAXBException {
 
         JAXBContext loJaxbContext33 = JAXBContext

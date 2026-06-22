@@ -51,7 +51,7 @@ import org.jboss.seam.framework.EntityHome;
 public class XxcofidiOrigenCtTabHome extends EntityHome<XxcofidiOrigenCtTab> {
 
     // Variable autogenerada por la herramienta
-    private static final long    serialVersionUID       = 6409446907158757260L;
+    private static final long    serialVersionUID       = 6409446907158757260L; // DMAP Comment : Dead Code Detected - The Following Field has no reference serialVersionUID
     private ModeloConsultaOrigen poModeloConsultaOrigen = null;
     private String               psOrigen;
 
@@ -63,12 +63,12 @@ public class XxcofidiOrigenCtTabHome extends EntityHome<XxcofidiOrigenCtTab> {
     private EntityManager        poEntityManager;
 
     // Metodo autogenerado por la herramienta
-    public void setXxcofidiOrigenCtTabIdOrigenPk(BigDecimal id) {
+    public void setXxcofidiOrigenCtTabIdOrigenPk(BigDecimal id) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setXxcofidiOrigenCtTabIdOrigenPk
         setId(id);
     }
 
     // Metodo autogenerado por la herramienta
-    public BigDecimal getXxcofidiOrigenCtTabIdOrigenPk() {
+    public BigDecimal getXxcofidiOrigenCtTabIdOrigenPk() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getXxcofidiOrigenCtTabIdOrigenPk
         return (BigDecimal) getId();
     }
 
@@ -80,7 +80,7 @@ public class XxcofidiOrigenCtTabHome extends EntityHome<XxcofidiOrigenCtTab> {
     }
 
     // Metodo autogenerado por la herramienta
-    public void load() {
+    public void load() { // DMAP Comment : Dead Code Detected - The Following Method has no reference load
         if (isIdDefined()) {
             wire();
         }
@@ -97,7 +97,7 @@ public class XxcofidiOrigenCtTabHome extends EntityHome<XxcofidiOrigenCtTab> {
     }
 
     // Metodo autogenerado por la herramienta
-    public boolean isWired() {
+    public boolean isWired() { // DMAP Comment : Dead Code Detected - The Following Method has no reference isWired
         return true;
     }
 
@@ -122,7 +122,7 @@ public class XxcofidiOrigenCtTabHome extends EntityHome<XxcofidiOrigenCtTab> {
 
     // Metodo autogenerado por la herramienta
     @Override
-    protected void initDefaultMessages() {
+    protected void initDefaultMessages() { // DMAP Comment : Dead Code Detected - The Following Method has no reference initDefaultMessages
         Expressions loExpressions = new Expressions();
         if (this.getCreatedMessage() == null) {
             this.setCreatedMessage(loExpressions
@@ -149,7 +149,7 @@ public class XxcofidiOrigenCtTabHome extends EntityHome<XxcofidiOrigenCtTab> {
     /**
      * getters y setters de las variables privadas
      */
-    public ModeloConsultaOrigen getModeloConsOrigen() {
+    public ModeloConsultaOrigen getModeloConsOrigen() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getModeloConsOrigen
         return poModeloConsultaOrigen;
     }
 
@@ -157,7 +157,7 @@ public class XxcofidiOrigenCtTabHome extends EntityHome<XxcofidiOrigenCtTab> {
         return psOrigen;
     }
 
-    public void setOrigen(String tsOrigen) {
+    public void setOrigen(String tsOrigen) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setOrigen
         this.psOrigen = tsOrigen;
     }
 
@@ -210,7 +210,7 @@ public class XxcofidiOrigenCtTabHome extends EntityHome<XxcofidiOrigenCtTab> {
      * 
      * @return Cadena con el nombre de la página para recargarla
      */
-    public String altaOrigen() {
+    public String altaOrigen() { // DMAP Comment : Dead Code Detected - The Following Method has no reference altaOrigen
         info("altaOrigen: " + getInstance().getOrigen());
         getInstance().setXxcofidiEstadoCtTab(Constantes.loSTS_ACTIVO_OBJ);
 
@@ -238,7 +238,7 @@ public class XxcofidiOrigenCtTabHome extends EntityHome<XxcofidiOrigenCtTab> {
      * 
      * @return Cadena vacía
      */
-    public String eliminarOrigen(XxcofidiOrigenCtTab toOrigen) {
+    public String eliminarOrigen(XxcofidiOrigenCtTab toOrigen) { // DMAP Comment : Dead Code Detected - The Following Method has no reference eliminarOrigen
         info("eliminarOrigen: " + toOrigen.getIdOrigenPk());
         toOrigen.setXxcofidiEstadoCtTab(Constantes.loSTS_BAJA_OBJ);
 
@@ -268,7 +268,7 @@ public class XxcofidiOrigenCtTabHome extends EntityHome<XxcofidiOrigenCtTab> {
      * @param toInstanciaNueva
      *            Nuevo valor de la instancia
      */
-    public void colocaInstancia(XxcofidiOrigenCtTab toInstanciaNueva) {
+    public void colocaInstancia(XxcofidiOrigenCtTab toInstanciaNueva) { // DMAP Comment : Dead Code Detected - The Following Method has no reference colocaInstancia
         this.clearDirty();
         this.clearInstance();
         setInstance(toInstanciaNueva);

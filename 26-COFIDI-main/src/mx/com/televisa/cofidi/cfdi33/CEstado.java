@@ -125,107 +125,107 @@ import javax.xml.bind.annotation.XmlType;
 @XmlEnum
 public enum CEstado {
 
-    AGU,
-    BCN,
-    BCS,
-    CAM,
-    CHP,
-    CHH,
-    COA,
-    COL,
-    DIF,
-    DUR,
-    GUA,
-    GRO,
-    HID,
-    JAL,
-    MEX,
-    MIC,
-    MOR,
-    NAY,
-    NLE,
-    OAX,
-    PUE,
-    QUE,
-    ROO,
-    SLP,
-    SIN,
-    SON,
-    TAB,
-    TAM,
-    TLA,
-    VER,
-    YUC,
-    ZAC,
-    AL,
-    AK,
-    AZ,
-    AR,
-    CA,
-    NC,
-    SC,
-    CO,
-    CT,
-    ND,
-    SD,
-    DE,
-    FL,
-    GA,
-    HI,
-    ID,
-    IL,
-    IN,
-    IA,
-    KS,
-    KY,
-    LA,
-    ME,
-    MD,
-    MA,
-    MI,
-    MN,
-    MS,
-    MO,
-    MT,
-    NE,
-    NV,
-    NJ,
-    NY,
-    NH,
-    NM,
-    OH,
-    OK,
-    OR,
-    PA,
-    RI,
-    TN,
-    TX,
-    UT,
-    VT,
-    VA,
-    WV,
-    WA,
-    WI,
-    WY,
-    ON,
-    QC,
-    NS,
-    NB,
-    MB,
-    BC,
-    PE,
-    SK,
-    AB,
-    NL,
-    NT,
-    YT,
-    UN;
+    AGU, // DMAP Comment : Dead Code Detected - The Following Field has no reference AGU
+    BCN, // DMAP Comment : Dead Code Detected - The Following Field has no reference BCN
+    BCS, // DMAP Comment : Dead Code Detected - The Following Field has no reference BCS
+    CAM, // DMAP Comment : Dead Code Detected - The Following Field has no reference CAM
+    CHP, // DMAP Comment : Dead Code Detected - The Following Field has no reference CHP
+    CHH, // DMAP Comment : Dead Code Detected - The Following Field has no reference CHH
+    COA, // DMAP Comment : Dead Code Detected - The Following Field has no reference COA
+    COL, // DMAP Comment : Dead Code Detected - The Following Field has no reference COL
+    DIF, // DMAP Comment : Dead Code Detected - The Following Field has no reference DIF
+    DUR, // DMAP Comment : Dead Code Detected - The Following Field has no reference DUR
+    GUA, // DMAP Comment : Dead Code Detected - The Following Field has no reference GUA
+    GRO, // DMAP Comment : Dead Code Detected - The Following Field has no reference GRO
+    HID, // DMAP Comment : Dead Code Detected - The Following Field has no reference HID
+    JAL, // DMAP Comment : Dead Code Detected - The Following Field has no reference JAL
+    MEX, // DMAP Comment : Dead Code Detected - The Following Field has no reference MEX
+    MIC, // DMAP Comment : Dead Code Detected - The Following Field has no reference MIC
+    MOR, // DMAP Comment : Dead Code Detected - The Following Field has no reference MOR
+    NAY, // DMAP Comment : Dead Code Detected - The Following Field has no reference NAY
+    NLE, // DMAP Comment : Dead Code Detected - The Following Field has no reference NLE
+    OAX, // DMAP Comment : Dead Code Detected - The Following Field has no reference OAX
+    PUE, // DMAP Comment : Dead Code Detected - The Following Field has no reference PUE
+    QUE, // DMAP Comment : Dead Code Detected - The Following Field has no reference QUE
+    ROO, // DMAP Comment : Dead Code Detected - The Following Field has no reference ROO
+    SLP, // DMAP Comment : Dead Code Detected - The Following Field has no reference SLP
+    SIN, // DMAP Comment : Dead Code Detected - The Following Field has no reference SIN
+    SON, // DMAP Comment : Dead Code Detected - The Following Field has no reference SON
+    TAB, // DMAP Comment : Dead Code Detected - The Following Field has no reference TAB
+    TAM, // DMAP Comment : Dead Code Detected - The Following Field has no reference TAM
+    TLA, // DMAP Comment : Dead Code Detected - The Following Field has no reference TLA
+    VER, // DMAP Comment : Dead Code Detected - The Following Field has no reference VER
+    YUC, // DMAP Comment : Dead Code Detected - The Following Field has no reference YUC
+    ZAC, // DMAP Comment : Dead Code Detected - The Following Field has no reference ZAC
+    AL, // DMAP Comment : Dead Code Detected - The Following Field has no reference AL
+    AK, // DMAP Comment : Dead Code Detected - The Following Field has no reference AK
+    AZ, // DMAP Comment : Dead Code Detected - The Following Field has no reference AZ
+    AR, // DMAP Comment : Dead Code Detected - The Following Field has no reference AR
+    CA, // DMAP Comment : Dead Code Detected - The Following Field has no reference CA
+    NC, // DMAP Comment : Dead Code Detected - The Following Field has no reference NC
+    SC, // DMAP Comment : Dead Code Detected - The Following Field has no reference SC
+    CO, // DMAP Comment : Dead Code Detected - The Following Field has no reference CO
+    CT, // DMAP Comment : Dead Code Detected - The Following Field has no reference CT
+    ND, // DMAP Comment : Dead Code Detected - The Following Field has no reference ND
+    SD, // DMAP Comment : Dead Code Detected - The Following Field has no reference SD
+    DE, // DMAP Comment : Dead Code Detected - The Following Field has no reference DE
+    FL, // DMAP Comment : Dead Code Detected - The Following Field has no reference FL
+    GA, // DMAP Comment : Dead Code Detected - The Following Field has no reference GA
+    HI, // DMAP Comment : Dead Code Detected - The Following Field has no reference HI
+    ID, // DMAP Comment : Dead Code Detected - The Following Field has no reference ID
+    IL, // DMAP Comment : Dead Code Detected - The Following Field has no reference IL
+    IN, // DMAP Comment : Dead Code Detected - The Following Field has no reference IN
+    IA, // DMAP Comment : Dead Code Detected - The Following Field has no reference IA
+    KS, // DMAP Comment : Dead Code Detected - The Following Field has no reference KS
+    KY, // DMAP Comment : Dead Code Detected - The Following Field has no reference KY
+    LA, // DMAP Comment : Dead Code Detected - The Following Field has no reference LA
+    ME, // DMAP Comment : Dead Code Detected - The Following Field has no reference ME
+    MD, // DMAP Comment : Dead Code Detected - The Following Field has no reference MD
+    MA, // DMAP Comment : Dead Code Detected - The Following Field has no reference MA
+    MI, // DMAP Comment : Dead Code Detected - The Following Field has no reference MI
+    MN, // DMAP Comment : Dead Code Detected - The Following Field has no reference MN
+    MS, // DMAP Comment : Dead Code Detected - The Following Field has no reference MS
+    MO, // DMAP Comment : Dead Code Detected - The Following Field has no reference MO
+    MT, // DMAP Comment : Dead Code Detected - The Following Field has no reference MT
+    NE, // DMAP Comment : Dead Code Detected - The Following Field has no reference NE
+    NV, // DMAP Comment : Dead Code Detected - The Following Field has no reference NV
+    NJ, // DMAP Comment : Dead Code Detected - The Following Field has no reference NJ
+    NY, // DMAP Comment : Dead Code Detected - The Following Field has no reference NY
+    NH, // DMAP Comment : Dead Code Detected - The Following Field has no reference NH
+    NM, // DMAP Comment : Dead Code Detected - The Following Field has no reference NM
+    OH, // DMAP Comment : Dead Code Detected - The Following Field has no reference OH
+    OK, // DMAP Comment : Dead Code Detected - The Following Field has no reference OK
+    OR, // DMAP Comment : Dead Code Detected - The Following Field has no reference OR
+    PA, // DMAP Comment : Dead Code Detected - The Following Field has no reference PA
+    RI, // DMAP Comment : Dead Code Detected - The Following Field has no reference RI
+    TN, // DMAP Comment : Dead Code Detected - The Following Field has no reference TN
+    TX, // DMAP Comment : Dead Code Detected - The Following Field has no reference TX
+    UT, // DMAP Comment : Dead Code Detected - The Following Field has no reference UT
+    VT, // DMAP Comment : Dead Code Detected - The Following Field has no reference VT
+    VA, // DMAP Comment : Dead Code Detected - The Following Field has no reference VA
+    WV, // DMAP Comment : Dead Code Detected - The Following Field has no reference WV
+    WA, // DMAP Comment : Dead Code Detected - The Following Field has no reference WA
+    WI, // DMAP Comment : Dead Code Detected - The Following Field has no reference WI
+    WY, // DMAP Comment : Dead Code Detected - The Following Field has no reference WY
+    ON, // DMAP Comment : Dead Code Detected - The Following Field has no reference ON
+    QC, // DMAP Comment : Dead Code Detected - The Following Field has no reference QC
+    NS, // DMAP Comment : Dead Code Detected - The Following Field has no reference NS
+    NB, // DMAP Comment : Dead Code Detected - The Following Field has no reference NB
+    MB, // DMAP Comment : Dead Code Detected - The Following Field has no reference MB
+    BC, // DMAP Comment : Dead Code Detected - The Following Field has no reference BC
+    PE, // DMAP Comment : Dead Code Detected - The Following Field has no reference PE
+    SK, // DMAP Comment : Dead Code Detected - The Following Field has no reference SK
+    AB, // DMAP Comment : Dead Code Detected - The Following Field has no reference AB
+    NL, // DMAP Comment : Dead Code Detected - The Following Field has no reference NL
+    NT, // DMAP Comment : Dead Code Detected - The Following Field has no reference NT
+    YT, // DMAP Comment : Dead Code Detected - The Following Field has no reference YT
+    UN; // DMAP Comment : Dead Code Detected - The Following Field has no reference UN
 
-    public String value() {
+    public String value() { // DMAP Comment : Dead Code Detected - The Following Method has no reference value
         return name();
     }
 
-    public static CEstado fromValue(String v) {
+    public static CEstado fromValue(String v) { // DMAP Comment : Dead Code Detected - The Following Method has no reference fromValue
         return valueOf(v);
     }
 

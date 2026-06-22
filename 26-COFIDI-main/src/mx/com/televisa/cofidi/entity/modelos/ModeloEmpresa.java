@@ -37,7 +37,7 @@ public class ModeloEmpresa extends ListDataModel<XxcofidiEmpresaCtTab>
         SelectableDataModel<XxcofidiEmpresaCtTab> {
 
     // Variable autogenerada por la herramienta
-    private static final long   serialVersionUID = 6059659856699700291L;
+    private static final long   serialVersionUID = 6059659856699700291L; // DMAP Comment : Dead Code Detected - The Following Field has no reference serialVersionUID
     private static final Logger poLOGGER         = Logger.getLogger(
                                                          ModeloEmpresa.class);
 
@@ -61,7 +61,7 @@ public class ModeloEmpresa extends ListDataModel<XxcofidiEmpresaCtTab>
      */
     @SuppressWarnings("unchecked")
     @Override
-    public XxcofidiEmpresaCtTab getRowData(String tsIdEmpresa) {
+    public XxcofidiEmpresaCtTab getRowData(String tsIdEmpresa) { // DMAP Comment : Dead Code Detected - The Following Method has no reference getRowData
         poLOGGER.info("idInstancia: " + tsIdEmpresa);
         Integer liIdEmpresa = Integer.parseInt(tsIdEmpresa);
         List<XxcofidiEmpresaCtTab> laListaEmpresas =
@@ -87,7 +87,7 @@ public class ModeloEmpresa extends ListDataModel<XxcofidiEmpresaCtTab>
      * @return Identificador
      */
     @Override
-    public Object getRowKey(XxcofidiEmpresaCtTab toEmpresa) {
+    public Object getRowKey(XxcofidiEmpresaCtTab toEmpresa) { // DMAP Comment : Dead Code Detected - The Following Method has no reference getRowKey
         return toEmpresa.getIdEmpresaPk();
     }
 

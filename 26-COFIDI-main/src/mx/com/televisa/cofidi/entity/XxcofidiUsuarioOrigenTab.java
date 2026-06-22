@@ -1,3 +1,4 @@
+ /* This application remediation was done for embedded Oracle SQL to make it compatible with PostgreSQL with Newt DMAP Version: v2026.05.0.2_v8.6.0.9 on Date: 22-Jun-2026 */
 /*
  * Project: COFIDI
  * 
@@ -44,6 +45,56 @@ import mx.com.televisa.cofidi.utilities.Constantes;
  */
 @Entity
 @Table(name = "XXCOFIDI_USUARIO_ORIGEN_TAB", schema = Constantes.lsSCHEMA)
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier70
+DMAP ConvertedQuery - DELETE FROM XxcofidiUsuarioOrigenTab  uo WHERE       uo.xxcofidiUsuarioTab     =?1 AND         uo.xxcofidiOrigenCtTab IN (?2)
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier69
+DMAP ConvertedQuery - DELETE FROM XxcofidiUsuarioOrigenTab  uo WHERE       uo.xxcofidiUsuarioTab     =?1 AND         uo.xxcofidiOrigenCtTab IN (?2)
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier68
+DMAP ConvertedQuery - SELECT   uo.xxcofidiOrigenCtTab FROM     XxcofidiUsuarioOrigenTab      uo WHERE    uo.xxcofidiUsuarioTab         =?1 AND      uo.xxcofidiOrigenCtTab     IN (?2)
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier67
+DMAP ConvertedQuery - SELECT   uo.xxcofidiOrigenCtTab FROM     XxcofidiUsuarioOrigenTab      uo WHERE    uo.xxcofidiUsuarioTab         =?1 AND      uo.xxcofidiOrigenCtTab     IN (?2)
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier66
+DMAP ConvertedQuery - SELECT   uo.xxcofidiOrigenCtTab.origen FROM     XxcofidiUsuarioOrigenTab      uo WHERE    uo.xxcofidiOrigenCtTab         .xxcofidiEstadoCtTab          =1 AND      uo.xxcofidiUsuarioTab         =? ORDER BY uo.xxcofidiOrigenCtTab.idOrigenPk
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier65
+DMAP ConvertedQuery - SELECT   uo.xxcofidiOrigenCtTab.origen FROM     XxcofidiUsuarioOrigenTab      uo WHERE    uo.xxcofidiOrigenCtTab         .xxcofidiEstadoCtTab          =1 AND      uo.xxcofidiUsuarioTab         =? ORDER BY uo.xxcofidiOrigenCtTab.idOrigenPk
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier64
+DMAP ConvertedQuery - SELECT   uo.xxcofidiOrigenCtTab FROM     XxcofidiUsuarioOrigenTab      uo WHERE    uo.xxcofidiUsuarioTab         =?1 AND      uo.xxcofidiOrigenCtTab NOT IN (?2)
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier63
+DMAP ConvertedQuery - SELECT   uo.xxcofidiOrigenCtTab FROM     XxcofidiUsuarioOrigenTab      uo WHERE    uo.xxcofidiUsuarioTab         =?1 AND      uo.xxcofidiOrigenCtTab NOT IN (?2)
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier62
+DMAP ConvertedQuery - SELECT   uo.xxcofidiOrigenCtTab FROM     XxcofidiUsuarioOrigenTab      uo WHERE    uo.xxcofidiUsuarioTab         =? ORDER BY uo.xxcofidiOrigenCtTab.idOrigenPk
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier61
+DMAP ConvertedQuery - SELECT   uo.xxcofidiOrigenCtTab FROM     XxcofidiUsuarioOrigenTab      uo WHERE    uo.xxcofidiUsuarioTab         =? ORDER BY uo.xxcofidiOrigenCtTab.idOrigenPk
+**/
+
 @NamedQueries({
         @NamedQuery(
                 name = "selOrigenesDescByUsuario",
@@ -80,9 +131,13 @@ import mx.com.televisa.cofidi.utilities.Constantes;
 public class XxcofidiUsuarioOrigenTab implements java.io.Serializable {
 
     // Variable autogenerada por la herramienta
-    private static final long               serialVersionUID = -7717073644194019569L;
+    private static final long               serialVersionUID = -7717073644194019569L; // DMAP Comment : Dead Code Detected - The Following Field has no reference serialVersionUID
 
     // Variable autogenerada por la herramienta
+/**
+DMAP TAG:  Annotation Converted 
+DMAP ConvertedQuery : @Column(precision = 22, scale = 3)
+**/
     private BigDecimal                      idUsuarioOrigenPk;
     // Variable autogenerada por la herramienta
     private XxcofidiOrigenCtTab             xxcofidiOrigenCtTab;
@@ -116,12 +171,12 @@ public class XxcofidiUsuarioOrigenTab implements java.io.Serializable {
     @GeneratedValue(generator = "usuario_origen_sequence")
     @SequenceGenerator(name = "usuario_origen_sequence",
             sequenceName = "XXCOFIDI_USUARIO_ORIGEN_SQ", allocationSize = 1)
-	public BigDecimal getIdUsuarioOrigenPk() {
+	public BigDecimal getIdUsuarioOrigenPk() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getIdUsuarioOrigenPk
 		return idUsuarioOrigenPk;
 	}
 
     // Metodo autogenerado por la herramienta
-	public void setIdUsuarioOrigenPk(BigDecimal idUsuarioOrigenPk) {
+	public void setIdUsuarioOrigenPk(BigDecimal idUsuarioOrigenPk) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setIdUsuarioOrigenPk
 		this.idUsuarioOrigenPk = idUsuarioOrigenPk;
 	}
 
@@ -129,12 +184,12 @@ public class XxcofidiUsuarioOrigenTab implements java.io.Serializable {
 	@ManyToOne(fetch = FetchType.LAZY)
 	@JoinColumn(name = "ID_ORIGEN_FK", nullable = false)
 	@NotNull
-	public XxcofidiOrigenCtTab getXxcofidiOrigenCtTab() {
+	public XxcofidiOrigenCtTab getXxcofidiOrigenCtTab() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getXxcofidiOrigenCtTab
 		return this.xxcofidiOrigenCtTab;
 	}
 
     // Metodo autogenerado por la herramienta
-	public void setXxcofidiOrigenCtTab(XxcofidiOrigenCtTab xxcofidiOrigenCtTab) {
+	public void setXxcofidiOrigenCtTab(XxcofidiOrigenCtTab xxcofidiOrigenCtTab) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setXxcofidiOrigenCtTab
 		this.xxcofidiOrigenCtTab = xxcofidiOrigenCtTab;
 	}
 
@@ -142,12 +197,12 @@ public class XxcofidiUsuarioOrigenTab implements java.io.Serializable {
 	@ManyToOne(fetch = FetchType.LAZY)
 	@JoinColumn(name = "ID_USUARIO_FK", nullable = false)
 	@NotNull
-	public XxcofidiUsuarioTab getXxcofidiUsuarioTab() {
+	public XxcofidiUsuarioTab getXxcofidiUsuarioTab() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getXxcofidiUsuarioTab
 		return this.xxcofidiUsuarioTab;
 	}
 	
 	// Metodo autogenerado por la herramienta
-	public void setXxcofidiUsuarioTab(XxcofidiUsuarioTab xxcofidiUsuarioTab) {
+	public void setXxcofidiUsuarioTab(XxcofidiUsuarioTab xxcofidiUsuarioTab) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setXxcofidiUsuarioTab
 		this.xxcofidiUsuarioTab = xxcofidiUsuarioTab;
 	}
 

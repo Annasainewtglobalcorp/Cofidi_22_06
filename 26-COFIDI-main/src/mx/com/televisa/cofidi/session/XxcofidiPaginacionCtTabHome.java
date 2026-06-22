@@ -45,19 +45,19 @@ public class XxcofidiPaginacionCtTabHome extends
         EntityHome<XxcofidiPaginacionCtTab> {
 
     // Variable autogenerada por la herramienta
-    private static final long        serialVersionUID           = 158803930421810275L;
+    private static final long        serialVersionUID           = 158803930421810275L; // DMAP Comment : Dead Code Detected - The Following Field has no reference serialVersionUID
     private ModeloConsultaPaginacion poModeloConsultaPaginacion = null;
 
     @In(value = "#{entityManager}")
     private EntityManager            poEntityManager;
 
     // Metodo autogenerado por la herramienta
-    public void setXxcofidiPaginacionCtTabIdPaginacionPk(BigDecimal id) {
+    public void setXxcofidiPaginacionCtTabIdPaginacionPk(BigDecimal id) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setXxcofidiPaginacionCtTabIdPaginacionPk
         setId(id);
     }
 
     // Metodo autogenerado por la herramienta
-    public BigDecimal getXxcofidiPaginacionCtTabIdPaginacionPk() {
+    public BigDecimal getXxcofidiPaginacionCtTabIdPaginacionPk() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getXxcofidiPaginacionCtTabIdPaginacionPk
         return (BigDecimal) getId();
     }
 
@@ -70,7 +70,7 @@ public class XxcofidiPaginacionCtTabHome extends
     }
 
     // Metodo autogenerado por la herramienta
-    public void load() {
+    public void load() { // DMAP Comment : Dead Code Detected - The Following Method has no reference load
         if (isIdDefined()) {
             wire();
         }
@@ -82,18 +82,18 @@ public class XxcofidiPaginacionCtTabHome extends
     }
 
     // Metodo autogenerado por la herramienta
-    public boolean isWired() {
+    public boolean isWired() { // DMAP Comment : Dead Code Detected - The Following Method has no reference isWired
         return true;
     }
 
     // Metodo autogenerado por la herramienta
-    public XxcofidiPaginacionCtTab getDefinedInstance() {
+    public XxcofidiPaginacionCtTab getDefinedInstance() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getDefinedInstance
         return isIdDefined() ? getInstance() : null;
     }
 
     // Metodo autogenerado por la herramienta
     @Override
-    protected void initDefaultMessages() {
+    protected void initDefaultMessages() { // DMAP Comment : Dead Code Detected - The Following Method has no reference initDefaultMessages
         Expressions loExpressions = new Expressions();
         if (this.getCreatedMessage() == null) {
             this.setCreatedMessage(loExpressions
@@ -120,7 +120,7 @@ public class XxcofidiPaginacionCtTabHome extends
     /**
      * getters y setters de las variables privadas
      */
-    public ModeloConsultaPaginacion getModeloConsPaginacion() {
+    public ModeloConsultaPaginacion getModeloConsPaginacion() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getModeloConsPaginacion
         // Se llena el modelo si es nulo
         if (poModeloConsultaPaginacion == null)
             buscarPaginacion();
@@ -163,7 +163,7 @@ public class XxcofidiPaginacionCtTabHome extends
      * 
      * @return Cadena con el nombre de la página para recargarla
      */
-    public String editarPagina() {
+    public String editarPagina() { // DMAP Comment : Dead Code Detected - The Following Method has no reference editarPagina
         info("editarPagina: " + getInstance().getIdPaginacionPk());
 
         try {

@@ -45,19 +45,19 @@ public class XxcofidiParametroCtTabHome extends
         EntityHome<XxcofidiParametroCtTab> {
 
     // Variable autogenerada por la herramienta
-    private static final long       serialVersionUID          = 6447766941859662544L;
+    private static final long       serialVersionUID          = 6447766941859662544L; // DMAP Comment : Dead Code Detected - The Following Field has no reference serialVersionUID
     private ModeloConsultaParametro poModeloConsultaParametro = null;
 
     @In(value = "#{entityManager}")
     private EntityManager           poEntityManager;
 
     // Metodo autogenerado por la herramienta
-    public void setXxcofidiParametroCtTabIdParametroPk(BigDecimal id) {
+    public void setXxcofidiParametroCtTabIdParametroPk(BigDecimal id) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setXxcofidiParametroCtTabIdParametroPk
         setId(id);
     }
 
     // Metodo autogenerado por la herramienta
-    public BigDecimal getXxcofidiParametroCtTabIdParametroPk() {
+    public BigDecimal getXxcofidiParametroCtTabIdParametroPk() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getXxcofidiParametroCtTabIdParametroPk
         return (BigDecimal) getId();
     }
 
@@ -70,7 +70,7 @@ public class XxcofidiParametroCtTabHome extends
     }
 
     // Metodo autogenerado por la herramienta
-    public void load() {
+    public void load() { // DMAP Comment : Dead Code Detected - The Following Method has no reference load
         if (isIdDefined()) {
             wire();
         }
@@ -82,18 +82,18 @@ public class XxcofidiParametroCtTabHome extends
     }
 
     // Metodo autogenerado por la herramienta
-    public boolean isWired() {
+    public boolean isWired() { // DMAP Comment : Dead Code Detected - The Following Method has no reference isWired
         return true;
     }
 
     // Metodo autogenerado por la herramienta
-    public XxcofidiParametroCtTab getDefinedInstance() {
+    public XxcofidiParametroCtTab getDefinedInstance() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getDefinedInstance
         return isIdDefined() ? getInstance() : null;
     }
 
     // Metodo autogenerado por la herramienta
     @Override
-    protected void initDefaultMessages() {
+    protected void initDefaultMessages() { // DMAP Comment : Dead Code Detected - The Following Method has no reference initDefaultMessages
         Expressions loExpressions = new Expressions();
         if (this.getCreatedMessage() == null) {
             this.setCreatedMessage(loExpressions
@@ -120,7 +120,7 @@ public class XxcofidiParametroCtTabHome extends
     /**
      * getters y setters de las variables privadas
      */
-    public ModeloConsultaParametro getModeloConsParametro() {
+    public ModeloConsultaParametro getModeloConsParametro() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getModeloConsParametro
         // Se llena el modelo si es nulo
         if (poModeloConsultaParametro == null)
             buscarParametro();
@@ -163,7 +163,7 @@ public class XxcofidiParametroCtTabHome extends
      * 
      * @return Cadena con el nombre de la página para recargarla
      */
-    public String editarParametro() {
+    public String editarParametro() { // DMAP Comment : Dead Code Detected - The Following Method has no reference editarParametro
         info("editarParametro: " + getInstance().getIdParametroPk());
 
         try {

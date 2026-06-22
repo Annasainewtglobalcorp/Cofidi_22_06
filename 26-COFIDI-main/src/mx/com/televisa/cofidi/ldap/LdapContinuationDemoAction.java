@@ -93,7 +93,7 @@ public class LdapContinuationDemoAction implements
     }
 
     @Override
-    public Object run() throws Exception {
+    public Object run() throws Exception { // DMAP Comment : Dead Code Detected - The Following Method has no reference run
         System.out.println("********************************");
         System.out.println("      LDAP Login");
         System.out.println("********************************");
@@ -176,7 +176,7 @@ public class LdapContinuationDemoAction implements
         final CallbackHandler handler = new CallbackHandler() {
 
             @Override
-            public void handle(final Callback[] callback) {
+            public void handle(final Callback[] callback) { // DMAP Comment : Dead Code Detected - The Following Method has no reference handle
                 for(int i = 0; i < callback.length; i ++) {
                     if (callback[i] instanceof NameCallback) {
                         final NameCallback nameCallback = (NameCallback) callback[i];
@@ -199,7 +199,7 @@ public class LdapContinuationDemoAction implements
         return new Configuration() {
 
             @Override
-            public AppConfigurationEntry[] getAppConfigurationEntry(String name) {
+            public AppConfigurationEntry[] getAppConfigurationEntry(String name) { // DMAP Comment : Dead Code Detected - The Following Method has no reference getAppConfigurationEntry
                 Map<String, String> options = new HashMap<String, String>();
                 options.put("client", "true");
                 options.put("refreshKrb5Config", "true");

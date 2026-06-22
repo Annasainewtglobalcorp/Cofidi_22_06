@@ -27,7 +27,7 @@ import mx.com.televisa.cofidi.entity.XxcofidiOrigenCtTab;
  */
 public class ConsultaDTO implements Serializable {
 
-    private static final long serialVersionUID = 5473494784714506976L;
+    private static final long serialVersionUID = 5473494784714506976L; // DMAP Comment : Dead Code Detected - The Following Field has no reference serialVersionUID
 
     public ConsultaDTO() {
     }
@@ -58,171 +58,171 @@ public class ConsultaDTO implements Serializable {
     private String              psFolio;
 
     // Los getter y setter son autogenerados por la herramienta
-    public String getNombreEmisor() {
+    public String getNombreEmisor() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getNombreEmisor
         return psNomEmisor;
     }
 
-    public void setNombreEmisor(String nombreEmisor) {
+    public void setNombreEmisor(String nombreEmisor) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setNombreEmisor
         this.psNomEmisor = nombreEmisor;
     }
 
-    public String getNombreReceptor() {
+    public String getNombreReceptor() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getNombreReceptor
         return psNomReceptor;
     }
 
-    public void setNombreReceptor(String nombreReceptor) {
+    public void setNombreReceptor(String nombreReceptor) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setNombreReceptor
         this.psNomReceptor = nombreReceptor;
     }
 
-    public String getRfcEmisor() {
+    public String getRfcEmisor() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getRfcEmisor
         return psRfcEmisor;
     }
 
-    public void setRfcEmisor(String rfcEmisor) {
+    public void setRfcEmisor(String rfcEmisor) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setRfcEmisor
         this.psRfcEmisor = rfcEmisor;
     }
 
-    public String getRfcReceptor() {
+    public String getRfcReceptor() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getRfcReceptor
         return psRfcReceptor;
     }
 
-    public void setRfcReceptor(String rfcReceptor) {
+    public void setRfcReceptor(String rfcReceptor) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setRfcReceptor
         this.psRfcReceptor = rfcReceptor;
     }
 
-    public String getClienteTrans() {
+    public String getClienteTrans() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getClienteTrans
         return psClienteTrans;
     }
 
-    public void setClienteTrans(String clienteTrans) {
+    public void setClienteTrans(String clienteTrans) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setClienteTrans
         this.psClienteTrans = clienteTrans;
     }
 
-    public String getUuid() {
+    public String getUuid() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getUuid
         return psUuid;
     }
 
-    public void setUuid(String uuid) {
+    public void setUuid(String uuid) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setUuid
         this.psUuid = uuid;
     }
 
-    public String getSerie() {
+    public String getSerie() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getSerie
         return psSerie;
     }
 
-    public void setSerie(String serie) {
+    public void setSerie(String serie) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setSerie
         this.psSerie = serie;
     }
 
-    public String getFolioInicial() {
+    public String getFolioInicial() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getFolioInicial
         return psFolioInicial;
     }
 
-    public void setFolioInicial(String folioInicial) {
+    public void setFolioInicial(String folioInicial) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setFolioInicial
         this.psFolioInicial = folioInicial;
     }
 
-    public String getFolioFinal() {
+    public String getFolioFinal() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getFolioFinal
         return psFolioFinal;
     }
 
-    public void setFolioFinal(String folioFinal) {
+    public void setFolioFinal(String folioFinal) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setFolioFinal
         this.psFolioFinal = folioFinal;
     }
 
-    public Date getFechaInicial() {
+    public Date getFechaInicial() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getFechaInicial
         return ptFechaInicial;
     }
 
-    public void setFechaInicial(Date fechaInicial) {
+    public void setFechaInicial(Date fechaInicial) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setFechaInicial
         this.ptFechaInicial = fechaInicial;
     }
 
-    public Date getFechaFinal() {
+    public Date getFechaFinal() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getFechaFinal
         return ptFechaFinal;
     }
 
-    public void setFechaFinal(Date fechaFinal) {
+    public void setFechaFinal(Date fechaFinal) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setFechaFinal
         this.ptFechaFinal = fechaFinal;
     }
 
-    public String getIdUsuario() {
+    public String getIdUsuario() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getIdUsuario
         return psIdUsuario;
     }
 
-    public void setIdUsuario(String idUsuario) {
+    public void setIdUsuario(String idUsuario) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setIdUsuario
         this.psIdUsuario = idUsuario;
     }
 
-    public String getEvento() {
+    public String getEvento() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getEvento
         return psEvento;
     }
 
-    public void setEvento(String evento) {
+    public void setEvento(String evento) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setEvento
         this.psEvento = evento;
     }
 
-    public Long getTotalRegistros() {
+    public Long getTotalRegistros() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getTotalRegistros
         return piTotalRegistros;
     }
 
-    public void setTotalRegistros(Long totalRegistros) {
+    public void setTotalRegistros(Long totalRegistros) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setTotalRegistros
         this.piTotalRegistros = totalRegistros;
     }
 
-    public Integer getRegistrosPorPagina() {
+    public Integer getRegistrosPorPagina() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getRegistrosPorPagina
         return piRegistrosPorPagina;
     }
 
-    public void setRegistrosPorPagina(Integer registrosPorPagina) {
+    public void setRegistrosPorPagina(Integer registrosPorPagina) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setRegistrosPorPagina
         this.piRegistrosPorPagina = registrosPorPagina;
     }
 
-    public Integer getPaginaActual() {
+    public Integer getPaginaActual() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getPaginaActual
         return piPaginaActual;
     }
 
-    public void setPaginaActual(Integer paginaActual) {
+    public void setPaginaActual(Integer paginaActual) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setPaginaActual
         this.piPaginaActual = paginaActual;
     }
 
-    public List<Integer> getPaginasGeneradas() {
+    public List<Integer> getPaginasGeneradas() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getPaginasGeneradas
         return paPaginasGeneradas;
     }
 
-    public void setPaginasGeneradas(List<Integer> paginasGeneradas) {
+    public void setPaginasGeneradas(List<Integer> paginasGeneradas) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setPaginasGeneradas
         this.paPaginasGeneradas = paginasGeneradas;
     }
 
-    public int getFormatoExportacion() {
+    public int getFormatoExportacion() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getFormatoExportacion
         return piFormatoExportacion;
     }
 
-    public void setFormatoExportacion(int formatoExportacion) {
+    public void setFormatoExportacion(int formatoExportacion) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setFormatoExportacion
         this.piFormatoExportacion = formatoExportacion;
     }
 
-    public String getOrigen() {
+    public String getOrigen() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getOrigen
         return psOrigen;
     }
 
-    public void setOrigen(String psOrigen) {
+    public void setOrigen(String psOrigen) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setOrigen
         this.psOrigen = psOrigen;
     }
 
-    public XxcofidiOrigenCtTab getOrigenSeleccion() {
+    public XxcofidiOrigenCtTab getOrigenSeleccion() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getOrigenSeleccion
         return poOrigenSeleccion;
     }
 
-    public void setOrigenSeleccion(XxcofidiOrigenCtTab poOrigen) {
+    public void setOrigenSeleccion(XxcofidiOrigenCtTab poOrigen) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setOrigenSeleccion
         this.poOrigenSeleccion = poOrigen;
     }
 
-    public String getFolio() {
+    public String getFolio() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getFolio
         return psFolio;
     }
 
-    public void setFolio(String psFolio) {
+    public void setFolio(String psFolio) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setFolio
         this.psFolio = psFolio;
     }
 

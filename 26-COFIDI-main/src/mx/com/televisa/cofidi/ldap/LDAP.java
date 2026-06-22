@@ -79,7 +79,7 @@ public class LDAP implements PrivilegedExceptionAction<String> {
      * Realiza la Busqueda en el directorio activo de la configuracion actual
      */
     @Override
-    public String run() throws Exception {
+    public String run() throws Exception { // DMAP Comment : Dead Code Detected - The Following Method has no reference run
         Hashtable<String, Object> laParams = new Hashtable<String, Object>();
         laParams.put(Context.INITIAL_CONTEXT_FACTORY,
                 "com.sun.jndi.ldap.LdapCtxFactory");
@@ -176,13 +176,13 @@ public class LDAP implements PrivilegedExceptionAction<String> {
      *            Password a validar
      * @return
      */
-    private CallbackHandler getUsernamePasswordHandler(final String tsUsername,
+    private CallbackHandler getUsernamePasswordHandler(final String tsUsername, // DMAP Comment : Dead Code Detected - The Following Method has no reference getUsernamePasswordHandler
             final String tsPassword) {
 
         final CallbackHandler loCallbackHandler = new CallbackHandler() {
 
             @Override
-            public void handle(final Callback[] taCallback) {
+            public void handle(final Callback[] taCallback) { // DMAP Comment : Dead Code Detected - The Following Method has no reference handle
                 for(int i = 0; i < taCallback.length; i ++) {
                     if (taCallback[i] instanceof NameCallback) {
                         final NameCallback loNameCallback = (NameCallback)
@@ -209,12 +209,12 @@ public class LDAP implements PrivilegedExceptionAction<String> {
      * 
      * @return
      */
-    private Configuration getKrb5Configuration() {
+    private Configuration getKrb5Configuration() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getKrb5Configuration
 
         return new Configuration() {
 
             @Override
-            public AppConfigurationEntry[] getAppConfigurationEntry(
+            public AppConfigurationEntry[] getAppConfigurationEntry( // DMAP Comment : Dead Code Detected - The Following Method has no reference getAppConfigurationEntry
                     String tsName) {
                 return new AppConfigurationEntry[] { new AppConfigurationEntry(
                         "com.sun.security.auth.module.Krb5LoginModule",
@@ -233,7 +233,7 @@ public class LDAP implements PrivilegedExceptionAction<String> {
      *         usuario y el Nombre completo del usuario en caso de encontrar el
      *         usuario especificado
      */
-    public String buscarUsuarioLdap(String tsUsuarioLdap) {
+    public String buscarUsuarioLdap(String tsUsuarioLdap) { // DMAP Comment : Dead Code Detected - The Following Method has no reference buscarUsuarioLdap
         psUsuarioLdap = tsUsuarioLdap;
 
 		/*
@@ -327,7 +327,7 @@ public class LDAP implements PrivilegedExceptionAction<String> {
 	JASB
 	Nuevo metodo
 	*/
-    public boolean validarUsuario() {
+    public boolean validarUsuario() { // DMAP Comment : Dead Code Detected - The Following Method has no reference validarUsuario
         try {        	
         	
         	Hashtable<String, Object> env = new Hashtable<String, Object>();

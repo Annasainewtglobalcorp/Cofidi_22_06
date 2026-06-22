@@ -1,3 +1,4 @@
+ /* This application remediation was done for embedded Oracle SQL to make it compatible with PostgreSQL with Newt DMAP Version: v2026.05.0.2_v8.6.0.9 on Date: 22-Jun-2026 */
 /*
  * Project: COFIDI
  * 
@@ -51,6 +52,16 @@ import mx.com.televisa.cofidi.utilities.Constantes;
  */
 @Entity
 @Table(name = "XXCOFIDI_FACTURA_TAB", schema = Constantes.lsSCHEMA)
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier26
+DMAP ConvertedQuery - SELECT f FROM   XxcofidiFacturaTab f WHERE  f.uuid             =?
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier25
+DMAP ConvertedQuery - SELECT f FROM   XxcofidiFacturaTab f WHERE  f.uuid             =?
+**/
+
 @NamedQueries({
     @NamedQuery(
             name = "selFacturaByUUID",
@@ -61,9 +72,13 @@ import mx.com.televisa.cofidi.utilities.Constantes;
 public class XxcofidiFacturaTab implements java.io.Serializable {
 
     // Variable autogenerada por la herramienta
-    private static final long    serialVersionUID = -2341405799612858962L;
+    private static final long    serialVersionUID = -2341405799612858962L; // DMAP Comment : Dead Code Detected - The Following Field has no reference serialVersionUID
 
     // Variable autogenerada por la herramienta
+/**
+DMAP TAG:  Annotation Converted 
+DMAP ConvertedQuery : @Column(precision = 22, scale = 3)
+**/
     private BigDecimal           idFacturaPk;
     // Variable autogenerada por la herramienta
     private XxcofidiDocumentoTab xxcofidiDocumentoTabByIdDocumentoXmlFk;
@@ -76,6 +91,10 @@ public class XxcofidiFacturaTab implements java.io.Serializable {
     // Variable autogenerada por la herramienta
     private Date                 fecTimbrado;
     // Variable autogenerada por la herramienta
+/**
+DMAP TAG:  Annotation Converted 
+DMAP ConvertedQuery : @Column(precision = 22, scale = 3)
+**/
     private BigDecimal           folio;
     // Variable autogenerada por la herramienta
     private String               nomEmisor;
@@ -130,24 +149,24 @@ public class XxcofidiFacturaTab implements java.io.Serializable {
     @Column(name = "ID_FACTURA_PK", unique = true, precision = 22, scale = 0)
     @GeneratedValue(generator = "factura_sequence")
     @SequenceGenerator(name = "factura_sequence", sequenceName = "XXCOFIDI_FACTURA_SQ", allocationSize = 1)
-    public BigDecimal getIdFacturaPk() {
+    public BigDecimal getIdFacturaPk() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getIdFacturaPk
         return this.idFacturaPk;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setIdFacturaPk(BigDecimal idFacturaPk) {
+    public void setIdFacturaPk(BigDecimal idFacturaPk) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setIdFacturaPk
         this.idFacturaPk = idFacturaPk;
     }
 
     // Metodo autogenerado por la herramienta
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "ID_DOCUMENTO_XML_FK")
-    public XxcofidiDocumentoTab getXxcofidiDocumentoTabByIdDocumentoXmlFk() {
+    public XxcofidiDocumentoTab getXxcofidiDocumentoTabByIdDocumentoXmlFk() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getXxcofidiDocumentoTabByIdDocumentoXmlFk
         return this.xxcofidiDocumentoTabByIdDocumentoXmlFk;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setXxcofidiDocumentoTabByIdDocumentoXmlFk(
+    public void setXxcofidiDocumentoTabByIdDocumentoXmlFk( // DMAP Comment : Dead Code Detected - The Following Method has no reference setXxcofidiDocumentoTabByIdDocumentoXmlFk
             XxcofidiDocumentoTab xxcofidiDocumentoTabByIdDocumentoXmlFk) {
         this.xxcofidiDocumentoTabByIdDocumentoXmlFk = xxcofidiDocumentoTabByIdDocumentoXmlFk;
     }
@@ -156,24 +175,24 @@ public class XxcofidiFacturaTab implements java.io.Serializable {
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "ID_ESTADO_FK", nullable = false)
     @NotNull
-    public XxcofidiEstadoCtTab getXxcofidiEstadoCtTab() {
+    public XxcofidiEstadoCtTab getXxcofidiEstadoCtTab() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getXxcofidiEstadoCtTab
         return this.xxcofidiEstadoCtTab;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setXxcofidiEstadoCtTab(XxcofidiEstadoCtTab xxcofidiEstadoCtTab) {
+    public void setXxcofidiEstadoCtTab(XxcofidiEstadoCtTab xxcofidiEstadoCtTab) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setXxcofidiEstadoCtTab
         this.xxcofidiEstadoCtTab = xxcofidiEstadoCtTab;
     }
 
     // Metodo autogenerado por la herramienta
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "ID_DOCUMENTO_PDF_FK")
-    public XxcofidiDocumentoTab getXxcofidiDocumentoTabByIdDocumentoPdfFk() {
+    public XxcofidiDocumentoTab getXxcofidiDocumentoTabByIdDocumentoPdfFk() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getXxcofidiDocumentoTabByIdDocumentoPdfFk
         return this.xxcofidiDocumentoTabByIdDocumentoPdfFk;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setXxcofidiDocumentoTabByIdDocumentoPdfFk(
+    public void setXxcofidiDocumentoTabByIdDocumentoPdfFk( // DMAP Comment : Dead Code Detected - The Following Method has no reference setXxcofidiDocumentoTabByIdDocumentoPdfFk
             XxcofidiDocumentoTab xxcofidiDocumentoTabByIdDocumentoPdfFk) {
         this.xxcofidiDocumentoTabByIdDocumentoPdfFk = xxcofidiDocumentoTabByIdDocumentoPdfFk;
     }
@@ -181,117 +200,117 @@ public class XxcofidiFacturaTab implements java.io.Serializable {
     // Metodo autogenerado por la herramienta
     @Column(name = "CLIENTE_TRANSACCIONAL", length = 100)
     @Size(max = 100)
-    public String getClienteTransaccional() {
+    public String getClienteTransaccional() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getClienteTransaccional
         return this.clienteTransaccional;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setClienteTransaccional(String clienteTransaccional) {
+    public void setClienteTransaccional(String clienteTransaccional) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setClienteTransaccional
         this.clienteTransaccional = clienteTransaccional;
     }
 
     // Metodo autogenerado por la herramienta
     @Temporal(TemporalType.TIMESTAMP)
     @Column(name = "FEC_TIMBRADO")
-    public Date getFecTimbrado() {
+    public Date getFecTimbrado() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getFecTimbrado
         return this.fecTimbrado;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setFecTimbrado(Date fecTimbrado) {
+    public void setFecTimbrado(Date fecTimbrado) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setFecTimbrado
         this.fecTimbrado = fecTimbrado;
     }
 
     // Metodo autogenerado por la herramienta
     @Column(name = "FOLIO", precision = 38, scale = 0)
-    public BigDecimal getFolio() {
+    public BigDecimal getFolio() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getFolio
         return this.folio;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setFolio(BigDecimal folio) {
+    public void setFolio(BigDecimal folio) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setFolio
         this.folio = folio;
     }
 
     // Metodo autogenerado por la herramienta
     @Column(name = "NOM_EMISOR")
-    public String getNomEmisor() {
+    public String getNomEmisor() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getNomEmisor
         return this.nomEmisor;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setNomEmisor(String nomEmisor) {
+    public void setNomEmisor(String nomEmisor) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setNomEmisor
         this.nomEmisor = nomEmisor;
     }
 
     // Metodo autogenerado por la herramienta
     @Column(name = "NOM_RECEPTOR")
-    public String getNomReceptor() {
+    public String getNomReceptor() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getNomReceptor
         return this.nomReceptor;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setNomReceptor(String nomReceptor) {
+    public void setNomReceptor(String nomReceptor) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setNomReceptor
         this.nomReceptor = nomReceptor;
     }
 
     // Metodo autogenerado por la herramienta
     @Column(name = "RFC_EMISOR", length = 13)
     @Size(max = 13)
-    public String getRfcEmisor() {
+    public String getRfcEmisor() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getRfcEmisor
         return this.rfcEmisor;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setRfcEmisor(String rfcEmisor) {
+    public void setRfcEmisor(String rfcEmisor) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setRfcEmisor
         this.rfcEmisor = rfcEmisor;
     }
 
     // Metodo autogenerado por la herramienta
     @Column(name = "RFC_RECEPTOR", length = 13)
     @Size(max = 13)
-    public String getRfcReceptor() {
+    public String getRfcReceptor() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getRfcReceptor
         return this.rfcReceptor;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setRfcReceptor(String rfcReceptor) {
+    public void setRfcReceptor(String rfcReceptor) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setRfcReceptor
         this.rfcReceptor = rfcReceptor;
     }
 
     // Metodo autogenerado por la herramienta
     @Column(name = "SERIE", length = 50)
     @Size(max = 50)
-    public String getSerie() {
+    public String getSerie() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getSerie
         return this.serie;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setSerie(String serie) {
+    public void setSerie(String serie) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setSerie
         this.serie = serie;
     }
 
     // Metodo autogenerado por la herramienta
     @Column(name = "UUID", length = 50)
     @Size(max = 50)
-    public String getUuid() {
+    public String getUuid() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getUuid
         return this.uuid;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setUuid(String uuid) {
+    public void setUuid(String uuid) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setUuid
         this.uuid = uuid;
     }
 
     // Metodo autogenerado por la herramienta
     @Temporal(TemporalType.TIMESTAMP)
     @Column(name = "FEC_EMISION")
-    public Date getFecEmision() {
+    public Date getFecEmision() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getFecEmision
         return this.fecEmision;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setFecEmision(Date fecEmision) {
+    public void setFecEmision(Date fecEmision) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setFecEmision
         this.fecEmision = fecEmision;
     }
 
@@ -299,143 +318,143 @@ public class XxcofidiFacturaTab implements java.io.Serializable {
     @Column(name = "TIPO_COMPROBANTE", nullable = false, length = 20)
     @NotNull
     @Size(max = 20)
-    public String getTipoComprobante() {
+    public String getTipoComprobante() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getTipoComprobante
         return this.tipoComprobante;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setTipoComprobante(String tipoComprobante) {
+    public void setTipoComprobante(String tipoComprobante) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setTipoComprobante
         this.tipoComprobante = tipoComprobante;
     }
 
     // Metodo autogenerado por la herramienta
     @Column(name = "VAL_SUBTOTAL", length = 20)
     @Size(max = 20)
-    public String getValSubtotal() {
+    public String getValSubtotal() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getValSubtotal
         return this.valSubtotal;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setValSubtotal(String valSubtotal) {
+    public void setValSubtotal(String valSubtotal) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setValSubtotal
         this.valSubtotal = valSubtotal;
     }
 
     // Metodo autogenerado por la herramienta
     @Column(name = "VAL_IMPUESTO", length = 20)
     @Size(max = 20)
-    public String getValImpuesto() {
+    public String getValImpuesto() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getValImpuesto
         return this.valImpuesto;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setValImpuesto(String valImpuesto) {
+    public void setValImpuesto(String valImpuesto) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setValImpuesto
         this.valImpuesto = valImpuesto;
     }
 
     // Metodo autogenerado por la herramienta
     @Column(name = "VAL_TOTAL", length = 20)
     @Size(max = 20)
-    public String getValTotal() {
+    public String getValTotal() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getValTotal
         return this.valTotal;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setValTotal(String valTotal) {
+    public void setValTotal(String valTotal) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setValTotal
         this.valTotal = valTotal;
     }
 
     // Metodo autogenerado por la herramienta
     @Column(name = "PAC", length = 10)
     @Size(max = 10)
-    public String getPac() {
+    public String getPac() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getPac
         return this.pac;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setPac(String pac) {
+    public void setPac(String pac) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setPac
         this.pac = pac;
     }
 
     // Metodo autogenerado por la herramienta
     @Column(name = "ORIGEN", length = 50)
     @Size(max = 50)
-    public String getOrigen() {
+    public String getOrigen() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getOrigen
         return this.origen;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setOrigen(String origen) {
+    public void setOrigen(String origen) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setOrigen
         this.origen = origen;
     }
 
     // Metodo autogenerado por la herramienta
     @Column(name = "FOLIO_ALFANUMERICO", length = 50)
     @Size(max = 50)
-    public String getFolioAlfanumerico() {
+    public String getFolioAlfanumerico() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getFolioAlfanumerico
         return this.folioAlfanumerico;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setFolioAlfanumerico(String folioAlfanumerico) {
+    public void setFolioAlfanumerico(String folioAlfanumerico) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setFolioAlfanumerico
         this.folioAlfanumerico = folioAlfanumerico;
     }
 
     // Metodo autogenerado por la herramienta
     @OneToMany(fetch = FetchType.LAZY, mappedBy = "xxcofidiFacturaTab")
-    public Set<XxcofidiCfdiConceptoTab> getXxcofidiCfdiConceptoTabs() {
+    public Set<XxcofidiCfdiConceptoTab> getXxcofidiCfdiConceptoTabs() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getXxcofidiCfdiConceptoTabs
         return this.xxcofidiCfdiConceptoTabs;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setXxcofidiCfdiConceptoTabs(
+    public void setXxcofidiCfdiConceptoTabs( // DMAP Comment : Dead Code Detected - The Following Method has no reference setXxcofidiCfdiConceptoTabs
             Set<XxcofidiCfdiConceptoTab> xxcofidiCfdiConceptoTabs) {
         this.xxcofidiCfdiConceptoTabs = xxcofidiCfdiConceptoTabs;
     }
 
     // Metodo autogenerado por la herramienta
     @OneToMany(fetch = FetchType.LAZY, mappedBy = "xxcofidiFacturaTab")
-    public Set<XxcofidiCfdiPagoTab> getXxcofidiCfdiPagoTabs() {
+    public Set<XxcofidiCfdiPagoTab> getXxcofidiCfdiPagoTabs() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getXxcofidiCfdiPagoTabs
         return this.xxcofidiCfdiPagoTabs;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setXxcofidiCfdiPagoTabs(
+    public void setXxcofidiCfdiPagoTabs( // DMAP Comment : Dead Code Detected - The Following Method has no reference setXxcofidiCfdiPagoTabs
             Set<XxcofidiCfdiPagoTab> xxcofidiCfdiPagoTabs) {
         this.xxcofidiCfdiPagoTabs = xxcofidiCfdiPagoTabs;
     }
 
     // Metodo autogenerado por la herramienta
     @OneToMany(fetch = FetchType.LAZY, mappedBy = "xxcofidiFacturaTab")
-    public Set<XxcofidiCfdiEmisorRecepTab> getXxcofidiCfdiEmisorRecepTabs() {
+    public Set<XxcofidiCfdiEmisorRecepTab> getXxcofidiCfdiEmisorRecepTabs() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getXxcofidiCfdiEmisorRecepTabs
         return this.xxcofidiCfdiEmisorRecepTabs;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setXxcofidiCfdiEmisorRecepTabs(
+    public void setXxcofidiCfdiEmisorRecepTabs( // DMAP Comment : Dead Code Detected - The Following Method has no reference setXxcofidiCfdiEmisorRecepTabs
             Set<XxcofidiCfdiEmisorRecepTab> xxcofidiCfdiEmisorRecepTabs) {
         this.xxcofidiCfdiEmisorRecepTabs = xxcofidiCfdiEmisorRecepTabs;
     }
 
     // Metodo autogenerado por la herramienta
     @OneToMany(fetch = FetchType.LAZY, mappedBy = "xxcofidiFacturaTab")
-    public Set<XxcofidiCfdiImpuestoConTab> getXxcofidiCfdiImpuestoConTabs() {
+    public Set<XxcofidiCfdiImpuestoConTab> getXxcofidiCfdiImpuestoConTabs() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getXxcofidiCfdiImpuestoConTabs
         return this.xxcofidiCfdiImpuestoConTabs;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setXxcofidiCfdiImpuestoConTabs(
+    public void setXxcofidiCfdiImpuestoConTabs( // DMAP Comment : Dead Code Detected - The Following Method has no reference setXxcofidiCfdiImpuestoConTabs
             Set<XxcofidiCfdiImpuestoConTab> xxcofidiCfdiImpuestoConTabs) {
         this.xxcofidiCfdiImpuestoConTabs = xxcofidiCfdiImpuestoConTabs;
     }
 
     // Metodo autogenerado por la herramienta
     @OneToMany(fetch = FetchType.LAZY, mappedBy = "xxcofidiFacturaTab")
-    public Set<XxcofidiCfdiRelacionadoTab> getXxcofidiCfdiRelacionadoTabs() {
+    public Set<XxcofidiCfdiRelacionadoTab> getXxcofidiCfdiRelacionadoTabs() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getXxcofidiCfdiRelacionadoTabs
         return this.xxcofidiCfdiRelacionadoTabs;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setXxcofidiCfdiRelacionadoTabs(
+    public void setXxcofidiCfdiRelacionadoTabs( // DMAP Comment : Dead Code Detected - The Following Method has no reference setXxcofidiCfdiRelacionadoTabs
             Set<XxcofidiCfdiRelacionadoTab> xxcofidiCfdiRelacionadoTabs) {
         this.xxcofidiCfdiRelacionadoTabs = xxcofidiCfdiRelacionadoTabs;
     }

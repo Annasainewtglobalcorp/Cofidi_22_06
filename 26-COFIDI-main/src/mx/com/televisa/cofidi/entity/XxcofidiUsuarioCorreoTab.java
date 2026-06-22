@@ -1,3 +1,4 @@
+ /* This application remediation was done for embedded Oracle SQL to make it compatible with PostgreSQL with Newt DMAP Version: v2026.05.0.2_v8.6.0.9 on Date: 22-Jun-2026 */
 /*
  * Project: COFIDI
  * 
@@ -42,14 +43,28 @@ import mx.com.televisa.cofidi.utilities.Constantes;
  */
 @Entity
 @Table(name = "XXCOFIDI_USUARIO_CORREO_TAB", schema = Constantes.lsSCHEMA)
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier22
+DMAP ConvertedQuery - select u from XxcofidiUsuarioCorreoTab u order by u desc
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier21
+DMAP ConvertedQuery - select u from XxcofidiUsuarioCorreoTab u order by u desc
+**/
+
 @NamedQueries({
         @NamedQuery(name = "selUsuariosCorreo", query = "select u from XxcofidiUsuarioCorreoTab u order by u desc") })
 public class XxcofidiUsuarioCorreoTab implements java.io.Serializable {
 
     // Variable autogenerada por la herramienta
-    private static final long serialVersionUID = -6520001812133682587L;
+    private static final long serialVersionUID = -6520001812133682587L; // DMAP Comment : Dead Code Detected - The Following Field has no reference serialVersionUID
 
     // Variable autogenerada por la herramienta
+/**
+DMAP TAG:  Annotation Converted 
+DMAP ConvertedQuery : @Column(precision = 22, scale = 3)
+**/
     private BigDecimal        idUsuarioCorreoPk;
     // Variable autogenerada por la herramienta
     private String            nomUsuarioCorreo;
@@ -75,12 +90,12 @@ public class XxcofidiUsuarioCorreoTab implements java.io.Serializable {
     @Column(name = "ID_USUARIO_CORREO_PK", unique = true, precision = 22, scale = 0)
     @GeneratedValue(generator = "usuario_correo_sequence")
     @SequenceGenerator(name = "usuario_correo_sequence", sequenceName = "XXCOFIDI_USUARIO_CORREO_SQ", allocationSize = 1)
-    public BigDecimal getIdUsuarioCorreoPk() {
+    public BigDecimal getIdUsuarioCorreoPk() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getIdUsuarioCorreoPk
         return this.idUsuarioCorreoPk;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setIdUsuarioCorreoPk(BigDecimal idUsuarioCorreoPk) {
+    public void setIdUsuarioCorreoPk(BigDecimal idUsuarioCorreoPk) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setIdUsuarioCorreoPk
         this.idUsuarioCorreoPk = idUsuarioCorreoPk;
     }
 
@@ -88,12 +103,12 @@ public class XxcofidiUsuarioCorreoTab implements java.io.Serializable {
     @Column(name = "NOM_USUARIO_CORREO", nullable = false, length = 50)
     @NotNull
     @Size(max = 50)
-    public String getNomUsuarioCorreo() {
+    public String getNomUsuarioCorreo() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getNomUsuarioCorreo
         return this.nomUsuarioCorreo;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setNomUsuarioCorreo(String nomUsuarioCorreo) {
+    public void setNomUsuarioCorreo(String nomUsuarioCorreo) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setNomUsuarioCorreo
         this.nomUsuarioCorreo = nomUsuarioCorreo;
     }
 
@@ -101,12 +116,12 @@ public class XxcofidiUsuarioCorreoTab implements java.io.Serializable {
     @Column(name = "CVE_USUARIO_CORREO", nullable = false, length = 50)
     @NotNull
     @Size(max = 50)
-    public String getCveUsuarioCorreo() {
+    public String getCveUsuarioCorreo() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getCveUsuarioCorreo
         return this.cveUsuarioCorreo;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setCveUsuarioCorreo(String cveUsuarioCorreo) {
+    public void setCveUsuarioCorreo(String cveUsuarioCorreo) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setCveUsuarioCorreo
         this.cveUsuarioCorreo = cveUsuarioCorreo;
     }
 
@@ -114,12 +129,12 @@ public class XxcofidiUsuarioCorreoTab implements java.io.Serializable {
     @Column(name = "HOST", nullable = false, length = 100)
     @NotNull
     @Size(max = 100)
-    public String getHost() {
+    public String getHost() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getHost
         return this.host;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setHost(String host) {
+    public void setHost(String host) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setHost
         this.host = host;
     }
 
@@ -127,12 +142,12 @@ public class XxcofidiUsuarioCorreoTab implements java.io.Serializable {
     @Column(name = "PUERTO", nullable = false, length = 10)
     @NotNull
     @Size(max = 10)
-    public String getPuerto() {
+    public String getPuerto() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getPuerto
         return this.puerto;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setPuerto(String puerto) {
+    public void setPuerto(String puerto) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setPuerto
         this.puerto = puerto;
     }
 
@@ -140,12 +155,12 @@ public class XxcofidiUsuarioCorreoTab implements java.io.Serializable {
     @Column(name = "AUTENTICACION", nullable = false, length = 10)
     @NotNull
     @Size(max = 10)
-    public String getAutenticacion() {
+    public String getAutenticacion() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getAutenticacion
         return this.autenticacion;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setAutenticacion(String autenticacion) {
+    public void setAutenticacion(String autenticacion) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setAutenticacion
         this.autenticacion = autenticacion;
     }
 
@@ -153,24 +168,24 @@ public class XxcofidiUsuarioCorreoTab implements java.io.Serializable {
     @Column(name = "REMITENTE", nullable = false, length = 100)
     @NotNull
     @Size(max = 100)
-    public String getRemitente() {
+    public String getRemitente() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getRemitente
         return this.remitente;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setRemitente(String remitente) {
+    public void setRemitente(String remitente) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setRemitente
         this.remitente = remitente;
     }
 
     // Metodo autogenerado por la herramienta
     @Column(name = "REMITENTE_NO_ENVIAR", length = 100)
     @Size(max = 100)
-    public String getRemitenteNoEnviar() {
+    public String getRemitenteNoEnviar() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getRemitenteNoEnviar
         return this.remitenteNoEnviar;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setRemitenteNoEnviar(String remitenteNoEnviar) {
+    public void setRemitenteNoEnviar(String remitenteNoEnviar) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setRemitenteNoEnviar
         this.remitenteNoEnviar = remitenteNoEnviar;
     }
 

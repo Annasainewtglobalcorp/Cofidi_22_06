@@ -66,7 +66,7 @@ public class ProcesoSchedule {
      * Metodo que hace la carga de facturas. Lee los parametros de la base de
      * datos donde se especifican las rutas donde se cargaran las facturas.
      */
-    public void cargaContinua() {
+    public void cargaContinua() { // DMAP Comment : Dead Code Detected - The Following Method has no reference cargaContinua
         poLOGGER.info("ProcesoSchedule.cargaContinua, INICIO: " + new Date());
 
         if (Cargas.isPbCargaEnEjecucion()) {
@@ -187,7 +187,7 @@ public class ProcesoSchedule {
      * Metodo que revisa la actividad de los usuarios y bloquea o da de baja
      * segun el tiempo de inactividad que tengan
      */
-    public void vigenciaUsuario() {
+    public void vigenciaUsuario() { // DMAP Comment : Dead Code Detected - The Following Method has no reference vigenciaUsuario
         poLOGGER.info("vigenciaUsuario() ");
         EntityManager loEm = entityManagerFactory.createEntityManager();
         VigenciaUsuarios loVU = new VigenciaUsuarios();
@@ -201,7 +201,7 @@ public class ProcesoSchedule {
      */
     // @Schedule(minute="*/1", hour="*")//Cada minuto para pruebas
     @Schedule(hour = "6", minute = "10")
-    public void notificacionVigenciaUsuario() {
+    public void notificacionVigenciaUsuario() { // DMAP Comment : Dead Code Detected - The Following Method has no reference notificacionVigenciaUsuario
         poLOGGER.info("notificacionVigenciaUsuario()");
         EntityManager loEm = entityManagerFactory.createEntityManager();
         VigenciaUsuarios loVU = new VigenciaUsuarios();
@@ -213,7 +213,7 @@ public class ProcesoSchedule {
     /**
      * Método que revisa la contrasenia haya sido cambiada en cierto tiempo
      */
-    public void vigenciaContrasenia() {
+    public void vigenciaContrasenia() { // DMAP Comment : Dead Code Detected - The Following Method has no reference vigenciaContrasenia
         poLOGGER.info("vigenciaContrasenia()");
         EntityManager loEm = entityManagerFactory.createEntityManager();
         VigenciaUsuarios loVU = new VigenciaUsuarios();
@@ -227,7 +227,7 @@ public class ProcesoSchedule {
      * Metodo que elimina los archivos antiguos de la carpeta PROCESADOS de las
      * diferentes rutas de carga de facturas
      */
-    public void limpiarProcesadosAutomatico() {
+    public void limpiarProcesadosAutomatico() { // DMAP Comment : Dead Code Detected - The Following Method has no reference limpiarProcesadosAutomatico
         poLOGGER.info("limpiarProcesadosAutomatico()");
         /**
          * -------------1.- LEER PARAMETROS
@@ -309,7 +309,7 @@ public class ProcesoSchedule {
      * Metodo que borra los registros con cierta antiguedad 
      * de la tabla XXCOFIDI_BITACORA_TAB
      */
-    public void limpiarBitacoraAutomatico() {
+    public void limpiarBitacoraAutomatico() { // DMAP Comment : Dead Code Detected - The Following Method has no reference limpiarBitacoraAutomatico
         poLOGGER.info("limpiarBitacoraAutomatico()");
         poLOGGER.info("**********limpiarBitacoraAutomatico**********");
 
@@ -366,7 +366,7 @@ public class ProcesoSchedule {
     /***
      * Metodo para ejecutar automaticamente la validacion de  vigencia
      */
-    public void validarFechaDeVigencia() {
+    public void validarFechaDeVigencia() { // DMAP Comment : Dead Code Detected - The Following Method has no reference validarFechaDeVigencia
         poLOGGER.info("validarFechaDeVigencia()");
         EntityManager loEm = entityManagerFactory.createEntityManager();
         

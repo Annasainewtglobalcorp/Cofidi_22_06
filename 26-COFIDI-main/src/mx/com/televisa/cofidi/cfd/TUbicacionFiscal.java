@@ -167,7 +167,7 @@ public class TUbicacionFiscal {
      *         possible object is {@link String }
      * 
      */
-    public String getCalle() {
+    public String getCalle() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getCalle
         return calle;
     }
 
@@ -178,7 +178,7 @@ public class TUbicacionFiscal {
      *            allowed object is {@link String }
      * 
      */
-    public void setCalle(String value) {
+    public void setCalle(String value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setCalle
         this.calle = value;
     }
 
@@ -189,7 +189,7 @@ public class TUbicacionFiscal {
      *         possible object is {@link String }
      * 
      */
-    public String getNoExterior() {
+    public String getNoExterior() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getNoExterior
         return noExterior;
     }
 
@@ -200,7 +200,7 @@ public class TUbicacionFiscal {
      *            allowed object is {@link String }
      * 
      */
-    public void setNoExterior(String value) {
+    public void setNoExterior(String value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setNoExterior
         this.noExterior = value;
     }
 
@@ -211,7 +211,7 @@ public class TUbicacionFiscal {
      *         possible object is {@link String }
      * 
      */
-    public String getNoInterior() {
+    public String getNoInterior() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getNoInterior
         return noInterior;
     }
 
@@ -222,7 +222,7 @@ public class TUbicacionFiscal {
      *            allowed object is {@link String }
      * 
      */
-    public void setNoInterior(String value) {
+    public void setNoInterior(String value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setNoInterior
         this.noInterior = value;
     }
 
@@ -233,7 +233,7 @@ public class TUbicacionFiscal {
      *         possible object is {@link String }
      * 
      */
-    public String getColonia() {
+    public String getColonia() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getColonia
         return colonia;
     }
 
@@ -244,7 +244,7 @@ public class TUbicacionFiscal {
      *            allowed object is {@link String }
      * 
      */
-    public void setColonia(String value) {
+    public void setColonia(String value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setColonia
         this.colonia = value;
     }
 
@@ -255,7 +255,7 @@ public class TUbicacionFiscal {
      *         possible object is {@link String }
      * 
      */
-    public String getLocalidad() {
+    public String getLocalidad() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getLocalidad
         return localidad;
     }
 
@@ -266,7 +266,7 @@ public class TUbicacionFiscal {
      *            allowed object is {@link String }
      * 
      */
-    public void setLocalidad(String value) {
+    public void setLocalidad(String value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setLocalidad
         this.localidad = value;
     }
 
@@ -277,7 +277,7 @@ public class TUbicacionFiscal {
      *         possible object is {@link String }
      * 
      */
-    public String getReferencia() {
+    public String getReferencia() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getReferencia
         return referencia;
     }
 
@@ -288,7 +288,7 @@ public class TUbicacionFiscal {
      *            allowed object is {@link String }
      * 
      */
-    public void setReferencia(String value) {
+    public void setReferencia(String value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setReferencia
         this.referencia = value;
     }
 
@@ -299,7 +299,7 @@ public class TUbicacionFiscal {
      *         possible object is {@link String }
      * 
      */
-    public String getMunicipio() {
+    public String getMunicipio() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getMunicipio
         return municipio;
     }
 
@@ -310,7 +310,7 @@ public class TUbicacionFiscal {
      *            allowed object is {@link String }
      * 
      */
-    public void setMunicipio(String value) {
+    public void setMunicipio(String value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setMunicipio
         this.municipio = value;
     }
 
@@ -321,7 +321,7 @@ public class TUbicacionFiscal {
      *         possible object is {@link String }
      * 
      */
-    public String getEstado() {
+    public String getEstado() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getEstado
         return estado;
     }
 
@@ -332,7 +332,7 @@ public class TUbicacionFiscal {
      *            allowed object is {@link String }
      * 
      */
-    public void setEstado(String value) {
+    public void setEstado(String value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setEstado
         this.estado = value;
     }
 
@@ -343,7 +343,7 @@ public class TUbicacionFiscal {
      *         possible object is {@link String }
      * 
      */
-    public String getPais() {
+    public String getPais() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getPais
         return pais;
     }
 
@@ -354,7 +354,7 @@ public class TUbicacionFiscal {
      *            allowed object is {@link String }
      * 
      */
-    public void setPais(String value) {
+    public void setPais(String value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setPais
         this.pais = value;
     }
 
@@ -365,7 +365,7 @@ public class TUbicacionFiscal {
      *         possible object is {@link String }
      * 
      */
-    public String getCodigoPostal() {
+    public String getCodigoPostal() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getCodigoPostal
         return codigoPostal;
     }
 
@@ -376,7 +376,7 @@ public class TUbicacionFiscal {
      *            allowed object is {@link String }
      * 
      */
-    public void setCodigoPostal(String value) {
+    public void setCodigoPostal(String value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setCodigoPostal
         this.codigoPostal = value;
     }
 

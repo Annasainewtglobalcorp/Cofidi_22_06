@@ -45,7 +45,7 @@ public class XxcofidiUsuarioLdapTabHome extends
         EntityHome<XxcofidiUsuarioLdapTab> {
 
     // Variable autogenerada por la herramienta
-    private static final long         serialVersionUID            = -6068281638210187123L;
+    private static final long         serialVersionUID            = -6068281638210187123L; // DMAP Comment : Dead Code Detected - The Following Field has no reference serialVersionUID
     private ModeloConsultaUsuarioLDAP poModeloConsultaUsuarioLDAP = null;
 
     @In(value = "#{entityManager}")
@@ -58,7 +58,7 @@ public class XxcofidiUsuarioLdapTabHome extends
     private String                    psClave;
 
     // Metodo autogenerado por la herramienta
-    public void setXxcofidiUsuarioLdapTabIdUsuarioLdapPk(BigDecimal id) {
+    public void setXxcofidiUsuarioLdapTabIdUsuarioLdapPk(BigDecimal id) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setXxcofidiUsuarioLdapTabIdUsuarioLdapPk
         setId(id);
     }
 
@@ -76,7 +76,7 @@ public class XxcofidiUsuarioLdapTabHome extends
     }
 
     // Metodo autogenerado por la herramienta
-    public void load() {
+    public void load() { // DMAP Comment : Dead Code Detected - The Following Method has no reference load
         if (isIdDefined()) {
             wire();
         }
@@ -88,18 +88,18 @@ public class XxcofidiUsuarioLdapTabHome extends
     }
 
     // Metodo autogenerado por la herramienta
-    public boolean isWired() {
+    public boolean isWired() { // DMAP Comment : Dead Code Detected - The Following Method has no reference isWired
         return true;
     }
 
     // Metodo autogenerado por la herramienta
-    public XxcofidiUsuarioLdapTab getDefinedInstance() {
+    public XxcofidiUsuarioLdapTab getDefinedInstance() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getDefinedInstance
         return isIdDefined() ? getInstance() : null;
     }
 
     // Metodo autogenerado por la herramienta
     @Override
-    protected void initDefaultMessages() {
+    protected void initDefaultMessages() { // DMAP Comment : Dead Code Detected - The Following Method has no reference initDefaultMessages
         Expressions loExpressions = new Expressions();
         if (this.getCreatedMessage() == null) {
             this.setCreatedMessage(loExpressions
@@ -126,7 +126,7 @@ public class XxcofidiUsuarioLdapTabHome extends
     /**
      * getters y setters de las variables privadas
      */
-    public ModeloConsultaUsuarioLDAP getModeloConsUsuarioLDAP() {
+    public ModeloConsultaUsuarioLDAP getModeloConsUsuarioLDAP() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getModeloConsUsuarioLDAP
         // Se llena el modelo si es nulo
         if (poModeloConsultaUsuarioLDAP == null) {
             buscarUsuarioLdap();
@@ -153,7 +153,7 @@ public class XxcofidiUsuarioLdapTabHome extends
      * 
      * @return Cadena con el nombre de la página para recargarla
      */
-    public String altaUsuarioLdap() {
+    public String altaUsuarioLdap() { // DMAP Comment : Dead Code Detected - The Following Method has no reference altaUsuarioLdap
         info("altaUsuarioLdap: " + getInstance().getNomUsuarioLdap());
 
         getInstance().setCveUsuarioLdap(
@@ -223,7 +223,7 @@ public class XxcofidiUsuarioLdapTabHome extends
      * @param toInstanciaNueva
      *            Nuevo valor de la instancia
      */
-    public void colocaInstancia(XxcofidiUsuarioLdapTab toInstanciaNueva) {
+    public void colocaInstancia(XxcofidiUsuarioLdapTab toInstanciaNueva) { // DMAP Comment : Dead Code Detected - The Following Method has no reference colocaInstancia
         setInstance(toInstanciaNueva);
         if (toInstanciaNueva != null) {
             setId(toInstanciaNueva.getIdUsuarioLdapPk());
@@ -236,7 +236,7 @@ public class XxcofidiUsuarioLdapTabHome extends
      * Desbloquea a todos los usuarios con rol administrador de usuarios y
      * administrador de sistema
      */
-    public String desbloquearAdmins() {
+    public String desbloquearAdmins() { // DMAP Comment : Dead Code Detected - The Following Method has no reference desbloquearAdmins
         try {
             Query poQryReset = poEntityManager
                     .createNamedQuery("updResetUsrAdmin");

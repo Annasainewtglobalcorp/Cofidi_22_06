@@ -1,3 +1,4 @@
+ /* This application remediation was done for embedded Oracle SQL to make it compatible with PostgreSQL with Newt DMAP Version: v2026.05.0.2_v8.6.0.9 on Date: 22-Jun-2026 */
 /*
  * Project: COFIDI
  * 
@@ -44,6 +45,136 @@ import mx.com.televisa.cofidi.utilities.Constantes;
  */
 @Entity
 @Table(name = "XXCOFIDI_USU_ORI_EMP_TAB", schema = Constantes.lsSCHEMA)
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier128
+DMAP ConvertedQuery - SELECT DISTINCT uoe.xxcofidiEmpresaCtTab FROM            XxcofidiUsuOriEmpTab        uoe WHERE           uoe.xxcofidiUsuarioTab      =?1 AND             uoe.xxcofidiOrigenCtTab     =?2 AND             uoe.xxcofidiEmpresaCtTab IN (?3)
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier127
+DMAP ConvertedQuery - SELECT DISTINCT uoe.xxcofidiEmpresaCtTab FROM            XxcofidiUsuOriEmpTab        uoe WHERE           uoe.xxcofidiUsuarioTab      =?1 AND             uoe.xxcofidiOrigenCtTab     =?2 AND             uoe.xxcofidiEmpresaCtTab IN (?3)
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier126
+DMAP ConvertedQuery - DELETE FROM     XxcofidiUsuOriEmpTab     uoe WHERE           uoe.xxcofidiUsuarioTab   =:usr AND             uoe.xxcofidiEmpresaCtTab IN              (:empresas)
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier125
+DMAP ConvertedQuery - DELETE FROM     XxcofidiUsuOriEmpTab     uoe WHERE           uoe.xxcofidiUsuarioTab   =:usr AND             uoe.xxcofidiEmpresaCtTab IN              (:empresas)
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier124
+DMAP ConvertedQuery - SELECT DISTINCT uoe.xxcofidiEmpresaCtTab FROM            XxcofidiUsuOriEmpTab       uoe WHERE           uoe.xxcofidiUsuarioTab     =?1 AND             uoe.xxcofidiOrigenCtTab IN (?2)
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier123
+DMAP ConvertedQuery - SELECT DISTINCT uoe.xxcofidiEmpresaCtTab FROM            XxcofidiUsuOriEmpTab       uoe WHERE           uoe.xxcofidiUsuarioTab     =?1 AND             uoe.xxcofidiOrigenCtTab IN (?2)
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier122
+DMAP ConvertedQuery - DELETE FROM     XxcofidiUsuOriEmpTab     uoe WHERE          uoe.xxcofidiUsuarioTab   =:usr AND            uoe.xxcofidiOrigenCtTab  IN             (:origenes)
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier121
+DMAP ConvertedQuery - DELETE FROM     XxcofidiUsuOriEmpTab     uoe WHERE          uoe.xxcofidiUsuarioTab   =:usr AND            uoe.xxcofidiOrigenCtTab  IN             (:origenes)
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier120
+DMAP ConvertedQuery - SELECT DISTINCT uoe.xxcofidiEmpresaCtTab FROM            XxcofidiUsuOriEmpTab    uoe WHERE           uoe.xxcofidiUsuarioTab  =?1 AND             uoe.xxcofidiOrigenCtTab =?2
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier119
+DMAP ConvertedQuery - SELECT DISTINCT uoe.xxcofidiEmpresaCtTab FROM            XxcofidiUsuOriEmpTab    uoe WHERE           uoe.xxcofidiUsuarioTab  =?1 AND             uoe.xxcofidiOrigenCtTab =?2
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier118
+DMAP ConvertedQuery - SELECT DISTINCT (uoe.xxcofidiOrigenCtTab) FROM            XxcofidiUsuOriEmpTab      uoe WHERE           uoe.xxcofidiUsuarioTab    =?
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier117
+DMAP ConvertedQuery - SELECT DISTINCT (uoe.xxcofidiOrigenCtTab) FROM            XxcofidiUsuOriEmpTab      uoe WHERE           uoe.xxcofidiUsuarioTab    =?
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier116
+DMAP ConvertedQuery - SELECT DISTINCT uoe.xxcofidiEmpresaCtTab FROM            XxcofidiUsuOriEmpTab            uoe WHERE           uoe.xxcofidiUsuarioTab          =?1 AND             uoe.xxcofidiOrigenCtTab  NOT IN (?2)
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier115
+DMAP ConvertedQuery - SELECT DISTINCT uoe.xxcofidiEmpresaCtTab FROM            XxcofidiUsuOriEmpTab            uoe WHERE           uoe.xxcofidiUsuarioTab          =?1 AND             uoe.xxcofidiOrigenCtTab  NOT IN (?2)
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier114
+DMAP ConvertedQuery - SELECT DISTINCT uoe.xxcofidiEmpresaCtTab FROM            XxcofidiUsuOriEmpTab             uoe WHERE           uoe.xxcofidiUsuarioTab           =?1 AND             uoe.xxcofidiOrigenCtTab       IN (?2)AND             uoe.xxcofidiEmpresaCtTab  NOT IN (?3)
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier113
+DMAP ConvertedQuery - SELECT DISTINCT uoe.xxcofidiEmpresaCtTab FROM            XxcofidiUsuOriEmpTab             uoe WHERE           uoe.xxcofidiUsuarioTab           =?1 AND             uoe.xxcofidiOrigenCtTab       IN (?2)AND             uoe.xxcofidiEmpresaCtTab  NOT IN (?3)
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier112
+DMAP ConvertedQuery - DELETE FROM     XxcofidiUsuOriEmpTab     uoe WHERE          uoe.xxcofidiUsuarioTab   =:usr AND            uoe.xxcofidiOrigenCtTab  IN             (:origenes) AND            uoe.xxcofidiEmpresaCtTab  IN             (:empresas)
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier111
+DMAP ConvertedQuery - DELETE FROM     XxcofidiUsuOriEmpTab     uoe WHERE          uoe.xxcofidiUsuarioTab   =:usr AND            uoe.xxcofidiOrigenCtTab  IN             (:origenes) AND            uoe.xxcofidiEmpresaCtTab  IN             (:empresas)
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier110
+DMAP ConvertedQuery - SELECT DISTINCT uoe.xxcofidiEmpresaCtTab FROM            XxcofidiUsuOriEmpTab     uoe WHERE           uoe.xxcofidiUsuarioTab   =:usr AND             uoe.xxcofidiEmpresaCtTab NOT IN          (:empresas)
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier109
+DMAP ConvertedQuery - SELECT DISTINCT uoe.xxcofidiEmpresaCtTab FROM            XxcofidiUsuOriEmpTab     uoe WHERE           uoe.xxcofidiUsuarioTab   =:usr AND             uoe.xxcofidiEmpresaCtTab NOT IN          (:empresas)
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier108
+DMAP ConvertedQuery - SELECT DISTINCT uoe.xxcofidiEmpresaCtTab FROM           XxcofidiUsuOriEmpTab uoe WHERE          uoe.xxcofidiUsuarioTab   =:usr AND            uoe.xxcofidiOrigenCtTab  IN             (:origenes)
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier107
+DMAP ConvertedQuery - SELECT DISTINCT uoe.xxcofidiEmpresaCtTab FROM           XxcofidiUsuOriEmpTab uoe WHERE          uoe.xxcofidiUsuarioTab   =:usr AND            uoe.xxcofidiOrigenCtTab  IN             (:origenes)
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier106
+DMAP ConvertedQuery - UPDATE FROM XxcofidiUsuOriEmpTab     uoe SET xxcofidiOrigenCtTab = :origen WHERE       uoe.xxcofidiUsuarioTab   =:usr AND         uoe.xxcofidiEmpresaCtTab IN          (:empresas)
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier105
+DMAP ConvertedQuery - UPDATE FROM XxcofidiUsuOriEmpTab     uoe SET xxcofidiOrigenCtTab = :origen WHERE       uoe.xxcofidiUsuarioTab   =:usr AND         uoe.xxcofidiEmpresaCtTab IN          (:empresas)
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier104
+DMAP ConvertedQuery - SELECT DISTINCT (uoe.xxcofidiEmpresaCtTab) FROM            XxcofidiUsuOriEmpTab       uoe WHERE           uoe.xxcofidiUsuarioTab     =? ORDER BY        uoe.xxcofidiEmpresaCtTab.                nomEmpresa
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier103
+DMAP ConvertedQuery - SELECT DISTINCT (uoe.xxcofidiEmpresaCtTab) FROM            XxcofidiUsuOriEmpTab       uoe WHERE           uoe.xxcofidiUsuarioTab     =? ORDER BY        uoe.xxcofidiEmpresaCtTab.                nomEmpresa
+**/
+
 @NamedQueries({
         @NamedQuery(
                 name = "selOrigenesUsuario",
@@ -134,9 +265,13 @@ import mx.com.televisa.cofidi.utilities.Constantes;
 public class XxcofidiUsuOriEmpTab implements java.io.Serializable {
 
     // Variable autogenerada por la herramienta
-    private static final long    serialVersionUID = -3113881116136338824L;
+    private static final long    serialVersionUID = -3113881116136338824L; // DMAP Comment : Dead Code Detected - The Following Field has no reference serialVersionUID
 
     // Variable autogenerada por la herramienta
+/**
+DMAP TAG:  Annotation Converted 
+DMAP ConvertedQuery : @Column(precision = 22, scale = 3)
+**/
     private BigDecimal           idUsuOriEmpPk;
     // Variable autogenerada por la herramienta
     private XxcofidiEmpresaCtTab xxcofidiEmpresaCtTab;
@@ -156,12 +291,12 @@ public class XxcofidiUsuOriEmpTab implements java.io.Serializable {
     @GeneratedValue(generator = "usu_ori_emp_sequence")
     @SequenceGenerator(name = "usu_ori_emp_sequence",
             sequenceName = "XXCOFIDI_USU_ORI_EMP_SQ", allocationSize = 1)
-    public BigDecimal getIdUsuOriEmpPk() {
+    public BigDecimal getIdUsuOriEmpPk() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getIdUsuOriEmpPk
         return this.idUsuOriEmpPk;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setIdUsuOriEmpPk(BigDecimal idUsuOriEmpPk) {
+    public void setIdUsuOriEmpPk(BigDecimal idUsuOriEmpPk) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setIdUsuOriEmpPk
         this.idUsuOriEmpPk = idUsuOriEmpPk;
     }
 
@@ -169,12 +304,12 @@ public class XxcofidiUsuOriEmpTab implements java.io.Serializable {
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "ID_EMPRESA_FK", nullable = false)
     @NotNull
-    public XxcofidiEmpresaCtTab getXxcofidiEmpresaCtTab() {
+    public XxcofidiEmpresaCtTab getXxcofidiEmpresaCtTab() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getXxcofidiEmpresaCtTab
         return this.xxcofidiEmpresaCtTab;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setXxcofidiEmpresaCtTab(
+    public void setXxcofidiEmpresaCtTab( // DMAP Comment : Dead Code Detected - The Following Method has no reference setXxcofidiEmpresaCtTab
             XxcofidiEmpresaCtTab xxcofidiEmpresaCtTab) {
         this.xxcofidiEmpresaCtTab = xxcofidiEmpresaCtTab;
     }
@@ -183,12 +318,12 @@ public class XxcofidiUsuOriEmpTab implements java.io.Serializable {
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "ID_ORIGEN_FK", nullable = false)
     @NotNull
-    public XxcofidiOrigenCtTab getXxcofidiOrigenCtTab() {
+    public XxcofidiOrigenCtTab getXxcofidiOrigenCtTab() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getXxcofidiOrigenCtTab
         return this.xxcofidiOrigenCtTab;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setXxcofidiOrigenCtTab(
+    public void setXxcofidiOrigenCtTab( // DMAP Comment : Dead Code Detected - The Following Method has no reference setXxcofidiOrigenCtTab
             XxcofidiOrigenCtTab xxcofidiOrigenCtTab) {
         this.xxcofidiOrigenCtTab = xxcofidiOrigenCtTab;
     }
@@ -197,12 +332,12 @@ public class XxcofidiUsuOriEmpTab implements java.io.Serializable {
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "ID_USUARIO_FK", nullable = false)
     @NotNull
-    public XxcofidiUsuarioTab getXxcofidiUsuarioTab() {
+    public XxcofidiUsuarioTab getXxcofidiUsuarioTab() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getXxcofidiUsuarioTab
         return this.xxcofidiUsuarioTab;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setXxcofidiUsuarioTab(XxcofidiUsuarioTab xxcofidiUsuarioTab) {
+    public void setXxcofidiUsuarioTab(XxcofidiUsuarioTab xxcofidiUsuarioTab) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setXxcofidiUsuarioTab
         this.xxcofidiUsuarioTab = xxcofidiUsuarioTab;
     }
 

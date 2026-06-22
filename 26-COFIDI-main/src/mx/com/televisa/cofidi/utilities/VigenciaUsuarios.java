@@ -47,7 +47,7 @@ import org.jboss.seam.annotations.Name;
 public class VigenciaUsuarios implements Serializable {
 
     // Variable autogenerada por la herramienta
-    private static final long serialVersionUID = 3581299292529379391L;
+    private static final long serialVersionUID = 3581299292529379391L; // DMAP Comment : Dead Code Detected - The Following Field has no reference serialVersionUID
 
     private static final Logger poLOGGER = Logger.getLogger(
                                                  VigenciaUsuarios.class);
@@ -60,7 +60,7 @@ public class VigenciaUsuarios implements Serializable {
      * 
      * @param toEm
      */
-    public void revisionAutomaticaVigenciaUsuarios(EntityManager toEm) {
+    public void revisionAutomaticaVigenciaUsuarios(EntityManager toEm) { // DMAP Comment : Dead Code Detected - The Following Method has no reference revisionAutomaticaVigenciaUsuarios
 
         /**
          * -------------1.- LEER PARAMETROS
@@ -134,7 +134,7 @@ public class VigenciaUsuarios implements Serializable {
      * 
      * @param toEm
      */
-    public void notificacionAutomaticaVigecia(EntityManager toEm) {
+    public void notificacionAutomaticaVigecia(EntityManager toEm) { // DMAP Comment : Dead Code Detected - The Following Method has no reference notificacionAutomaticaVigecia
 
         /**
          * -------------1.- LEER PARAMETROS
@@ -215,7 +215,7 @@ public class VigenciaUsuarios implements Serializable {
      * 
      * @param toEm
      */
-    public void revisionAutomaticaVigenciaContrasenia(EntityManager toEm) {
+    public void revisionAutomaticaVigenciaContrasenia(EntityManager toEm) { // DMAP Comment : Dead Code Detected - The Following Method has no reference revisionAutomaticaVigenciaContrasenia
 
         /**
          * -------------1.- LEER PARAMETROS
@@ -642,7 +642,7 @@ public class VigenciaUsuarios implements Serializable {
      * @param toEntityManager
      */
     @SuppressWarnings("unchecked")
-    public void validarFechaVigenciaUsuariosAuditoria(
+    public void validarFechaVigenciaUsuariosAuditoria( // DMAP Comment : Dead Code Detected - The Following Method has no reference validarFechaVigenciaUsuariosAuditoria
             EntityManager toEntityManager) {
 
         List<XxcofidiUsuarioTab> laUsrList =

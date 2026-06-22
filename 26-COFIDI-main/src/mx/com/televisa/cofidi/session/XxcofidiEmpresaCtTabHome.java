@@ -52,7 +52,7 @@ import org.jboss.seam.framework.EntityHome;
 public class XxcofidiEmpresaCtTabHome extends EntityHome<XxcofidiEmpresaCtTab> {
 
     // Variable autogenerada por la herramienta
-    private static final long         serialVersionUID = 7660150702624703124L;
+    private static final long         serialVersionUID = 7660150702624703124L; // DMAP Comment : Dead Code Detected - The Following Field has no reference serialVersionUID
 
     // Variable autogenerada por la herramienta
     @In(create = true)
@@ -91,7 +91,7 @@ public class XxcofidiEmpresaCtTabHome extends EntityHome<XxcofidiEmpresaCtTab> {
     }
 
     // Metodo autogenerado por la herramienta
-    public void load() {
+    public void load() { // DMAP Comment : Dead Code Detected - The Following Method has no reference load
         if (isIdDefined()) {
             wire();
         }
@@ -108,7 +108,7 @@ public class XxcofidiEmpresaCtTabHome extends EntityHome<XxcofidiEmpresaCtTab> {
     }
 
     // Metodo autogenerado por la herramienta
-    public boolean isWired() {
+    public boolean isWired() { // DMAP Comment : Dead Code Detected - The Following Method has no reference isWired
         if (getInstance().getXxcofidiEstadoCtTab() == null)
             return false;
         return true;
@@ -158,7 +158,7 @@ public class XxcofidiEmpresaCtTabHome extends EntityHome<XxcofidiEmpresaCtTab> {
 
     // Metodo autogenerado por la herramienta
     @Override
-    protected void initDefaultMessages() {
+    protected void initDefaultMessages() { // DMAP Comment : Dead Code Detected - The Following Method has no reference initDefaultMessages
         Expressions loExpressions = new Expressions();
         if (this.getCreatedMessage() == null) {
             this.setCreatedMessage(loExpressions
@@ -188,7 +188,7 @@ public class XxcofidiEmpresaCtTabHome extends EntityHome<XxcofidiEmpresaCtTab> {
      * 
      * @param rfc
      */
-    public void setRfc(String rfc) {
+    public void setRfc(String rfc) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setRfc
         this.psRfc = rfc;
     }
 
@@ -198,7 +198,7 @@ public class XxcofidiEmpresaCtTabHome extends EntityHome<XxcofidiEmpresaCtTab> {
      * @return
      *         int
      */
-    public int getTipoEmpresa() {
+    public int getTipoEmpresa() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getTipoEmpresa
         return piTipoEmpresa;
     }
 
@@ -207,7 +207,7 @@ public class XxcofidiEmpresaCtTabHome extends EntityHome<XxcofidiEmpresaCtTab> {
      * 
      * @param tipoEmpresa
      */
-    public void setTipoEmpresa(int tipoEmpresa) {
+    public void setTipoEmpresa(int tipoEmpresa) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setTipoEmpresa
         this.piTipoEmpresa = tipoEmpresa;
     }
 
@@ -217,7 +217,7 @@ public class XxcofidiEmpresaCtTabHome extends EntityHome<XxcofidiEmpresaCtTab> {
      * @return
      *         List<XxcofidiEmpresaCtTab>
      */
-    public List<XxcofidiOrigenCtTab> getOrigenesSelecc() {
+    public List<XxcofidiOrigenCtTab> getOrigenesSelecc() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getOrigenesSelecc
         return paOrigenesSelecc;
     }
 
@@ -226,7 +226,7 @@ public class XxcofidiEmpresaCtTabHome extends EntityHome<XxcofidiEmpresaCtTab> {
      * 
      * @param origenesSelecc
      */
-    public void setOrigenesSelecc(List<XxcofidiOrigenCtTab> origenesSelecc) {
+    public void setOrigenesSelecc(List<XxcofidiOrigenCtTab> origenesSelecc) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setOrigenesSelecc
         this.paOrigenesSelecc = origenesSelecc;
     }
 
@@ -236,7 +236,7 @@ public class XxcofidiEmpresaCtTabHome extends EntityHome<XxcofidiEmpresaCtTab> {
      * @return
      *         List<XxcofidiSerieCtTab>
      */
-    public List<XxcofidiSerieCtTab> getSeriesSelecc() {
+    public List<XxcofidiSerieCtTab> getSeriesSelecc() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getSeriesSelecc
         return paSeriesSelecc;
     }
 
@@ -245,7 +245,7 @@ public class XxcofidiEmpresaCtTabHome extends EntityHome<XxcofidiEmpresaCtTab> {
      * 
      * @param seriesSelecc
      */
-    public void setSeriesSelecc(List<XxcofidiSerieCtTab> seriesSelecc) {
+    public void setSeriesSelecc(List<XxcofidiSerieCtTab> seriesSelecc) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setSeriesSelecc
         this.paSeriesSelecc = seriesSelecc;
     }
 
@@ -255,7 +255,7 @@ public class XxcofidiEmpresaCtTabHome extends EntityHome<XxcofidiEmpresaCtTab> {
      * @return
      *         ModeloEmpresa
      */
-    public ModeloEmpresa getModeloEmpresa() {
+    public ModeloEmpresa getModeloEmpresa() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getModeloEmpresa
         return poModeloEmpresa;
     }
 
@@ -265,7 +265,7 @@ public class XxcofidiEmpresaCtTabHome extends EntityHome<XxcofidiEmpresaCtTab> {
      * @return
      *         ModeloConsultaSerie
      */
-    public ModeloConsultaSerie getModeloSerie() {
+    public ModeloConsultaSerie getModeloSerie() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getModeloSerie
         if (poModeloSerie == null) {
             poModeloSerie = new ModeloConsultaSerie(commonbd.seleccionarSeries());
         }
@@ -278,7 +278,7 @@ public class XxcofidiEmpresaCtTabHome extends EntityHome<XxcofidiEmpresaCtTab> {
      * @return
      *         ModeloConsultaOrigen
      */
-    public ModeloConsultaOrigen getModeloOrigen() {
+    public ModeloConsultaOrigen getModeloOrigen() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getModeloOrigen
         if (poModeloOrigen == null) {
             poModeloOrigen = new ModeloConsultaOrigen(commonbd.seleccionarOrigenes());
         }
@@ -335,7 +335,7 @@ public class XxcofidiEmpresaCtTabHome extends EntityHome<XxcofidiEmpresaCtTab> {
      * 
      * @return Cadena con el nombre de la página para recargarla
      */
-    public String altaEmpresa() {
+    public String altaEmpresa() { // DMAP Comment : Dead Code Detected - The Following Method has no reference altaEmpresa
 
         info("altaEmpresa: " + getInstance().getRfc());
 
@@ -401,7 +401,7 @@ public class XxcofidiEmpresaCtTabHome extends EntityHome<XxcofidiEmpresaCtTab> {
      * 
      * @return Cadena vacía
      */
-    public String eliminarEmpresa(XxcofidiEmpresaCtTab toEmpresa) {
+    public String eliminarEmpresa(XxcofidiEmpresaCtTab toEmpresa) { // DMAP Comment : Dead Code Detected - The Following Method has no reference eliminarEmpresa
 
         info("eliminarEmpresa: " + toEmpresa.getIdEmpresaPk());
 
@@ -422,7 +422,7 @@ public class XxcofidiEmpresaCtTabHome extends EntityHome<XxcofidiEmpresaCtTab> {
     /**
      * Lee de la base de datos los origenes y series relacionadas a la empresa
      */
-    public void leerOrigenesSeriesEmpresa(XxcofidiEmpresaCtTab toEmpresa) {
+    public void leerOrigenesSeriesEmpresa(XxcofidiEmpresaCtTab toEmpresa) { // DMAP Comment : Dead Code Detected - The Following Method has no reference leerOrigenesSeriesEmpresa
         setInstance(toEmpresa);
         setXxcofidiEmpresaCtTabIdEmpresaPk(toEmpresa.getIdEmpresaPk());
         paOrigenesSelecc = commonbd.seleccionarOrigenesEmpresa(toEmpresa);

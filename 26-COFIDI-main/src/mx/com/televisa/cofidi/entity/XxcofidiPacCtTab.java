@@ -1,3 +1,4 @@
+ /* This application remediation was done for embedded Oracle SQL to make it compatible with PostgreSQL with Newt DMAP Version: v2026.05.0.2_v8.6.0.9 on Date: 22-Jun-2026 */
 /*
  * Project: COFIDI
  * 
@@ -44,15 +45,29 @@ import mx.com.televisa.cofidi.utilities.Constantes;
  */
 @Entity
 @Table(name = "XXCOFIDI_PAC_CT_TAB", schema = Constantes.lsSCHEMA)
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier80
+DMAP ConvertedQuery - select p from XxcofidiPacCtTab p where p.xxcofidiEstadoCtTab=?
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier79
+DMAP ConvertedQuery - select p from XxcofidiPacCtTab p where p.xxcofidiEstadoCtTab=?
+**/
+
 @NamedQueries({
         @NamedQuery(name = "selPacByEstado", query = "select p from XxcofidiPacCtTab p where p.xxcofidiEstadoCtTab=?")
 })
 public class XxcofidiPacCtTab implements java.io.Serializable {
 
     // Variable autogenerada por la herramienta
-    private static final long   serialVersionUID = -7488899887871786999L;
+    private static final long   serialVersionUID = -7488899887871786999L; // DMAP Comment : Dead Code Detected - The Following Field has no reference serialVersionUID
 
     // Variable autogenerada por la herramienta
+/**
+DMAP TAG:  Annotation Converted 
+DMAP ConvertedQuery : @Column(precision = 22, scale = 3)
+**/
     private BigDecimal          idPacPk;
     // Variable autogenerada por la herramienta
     private XxcofidiEstadoCtTab xxcofidiEstadoCtTab;
@@ -68,36 +83,36 @@ public class XxcofidiPacCtTab implements java.io.Serializable {
     @Column(name = "ID_PAC_PK", unique = true, precision = 22, scale = 0)
     @GeneratedValue(generator = "pac_sequence")
     @SequenceGenerator(name = "pac_sequence", sequenceName = "XXCOFIDI_PAC_SQ", allocationSize = 1)
-    public BigDecimal getIdPacPk() {
+    public BigDecimal getIdPacPk() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getIdPacPk
         return this.idPacPk;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setIdPacPk(BigDecimal idPacPk) {
+    public void setIdPacPk(BigDecimal idPacPk) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setIdPacPk
         this.idPacPk = idPacPk;
     }
 
     // Metodo autogenerado por la herramienta
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "ID_ESTADO_FK")
-    public XxcofidiEstadoCtTab getXxcofidiEstadoCtTab() {
+    public XxcofidiEstadoCtTab getXxcofidiEstadoCtTab() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getXxcofidiEstadoCtTab
         return this.xxcofidiEstadoCtTab;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setXxcofidiEstadoCtTab(XxcofidiEstadoCtTab xxcofidiEstadoCtTab) {
+    public void setXxcofidiEstadoCtTab(XxcofidiEstadoCtTab xxcofidiEstadoCtTab) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setXxcofidiEstadoCtTab
         this.xxcofidiEstadoCtTab = xxcofidiEstadoCtTab;
     }
 
     // Metodo autogenerado por la herramienta
     @Column(name = "PAC", nullable = false)
     @NotNull
-    public String getPac() {
+    public String getPac() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getPac
         return this.pac;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setPac(String pac) {
+    public void setPac(String pac) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setPac
         this.pac = pac;
     }
 

@@ -40,7 +40,7 @@ public class ObjectFactory {
      * Create an instance of {@link Comprobante.Impuestos.Traslados }
      * 
      */
-    public Comprobante.Impuestos.Traslados createComprobanteImpuestosTraslados() {
+    public Comprobante.Impuestos.Traslados createComprobanteImpuestosTraslados() { // DMAP Comment : Dead Code Detected - The Following Method has no reference createComprobanteImpuestosTraslados
         return new Comprobante.Impuestos.Traslados();
     }
 
@@ -48,7 +48,7 @@ public class ObjectFactory {
      * Create an instance of {@link Comprobante.Conceptos.Concepto }
      * 
      */
-    public Comprobante.Conceptos.Concepto createComprobanteConceptosConcepto() {
+    public Comprobante.Conceptos.Concepto createComprobanteConceptosConcepto() { // DMAP Comment : Dead Code Detected - The Following Method has no reference createComprobanteConceptosConcepto
         return new Comprobante.Conceptos.Concepto();
     }
 
@@ -56,7 +56,7 @@ public class ObjectFactory {
      * Create an instance of {@link Comprobante.Conceptos.Concepto.Impuestos.Traslados.Traslado }
      * 
      */
-    public Comprobante.Conceptos.Concepto.Impuestos.Traslados.Traslado createComprobanteConceptosConceptoImpuestosTrasladosTraslado() {
+    public Comprobante.Conceptos.Concepto.Impuestos.Traslados.Traslado createComprobanteConceptosConceptoImpuestosTrasladosTraslado() { // DMAP Comment : Dead Code Detected - The Following Method has no reference createComprobanteConceptosConceptoImpuestosTrasladosTraslado
         return new Comprobante.Conceptos.Concepto.Impuestos.Traslados.Traslado();
     }
 
@@ -64,7 +64,7 @@ public class ObjectFactory {
      * Create an instance of {@link Comprobante.Conceptos.Concepto.Parte.InformacionAduanera }
      * 
      */
-    public Comprobante.Conceptos.Concepto.Parte.InformacionAduanera createComprobanteConceptosConceptoParteInformacionAduanera() {
+    public Comprobante.Conceptos.Concepto.Parte.InformacionAduanera createComprobanteConceptosConceptoParteInformacionAduanera() { // DMAP Comment : Dead Code Detected - The Following Method has no reference createComprobanteConceptosConceptoParteInformacionAduanera
         return new Comprobante.Conceptos.Concepto.Parte.InformacionAduanera();
     }
 
@@ -72,7 +72,7 @@ public class ObjectFactory {
      * Create an instance of {@link Comprobante.Conceptos.Concepto.CuentaPredial }
      * 
      */
-    public Comprobante.Conceptos.Concepto.CuentaPredial createComprobanteConceptosConceptoCuentaPredial() {
+    public Comprobante.Conceptos.Concepto.CuentaPredial createComprobanteConceptosConceptoCuentaPredial() { // DMAP Comment : Dead Code Detected - The Following Method has no reference createComprobanteConceptosConceptoCuentaPredial
         return new Comprobante.Conceptos.Concepto.CuentaPredial();
     }
 
@@ -80,7 +80,7 @@ public class ObjectFactory {
      * Create an instance of {@link Comprobante.Conceptos }
      * 
      */
-    public Comprobante.Conceptos createComprobanteConceptos() {
+    public Comprobante.Conceptos createComprobanteConceptos() { // DMAP Comment : Dead Code Detected - The Following Method has no reference createComprobanteConceptos
         return new Comprobante.Conceptos();
     }
 
@@ -88,7 +88,7 @@ public class ObjectFactory {
      * Create an instance of {@link Comprobante.Conceptos.Concepto.Impuestos.Traslados }
      * 
      */
-    public Comprobante.Conceptos.Concepto.Impuestos.Traslados createComprobanteConceptosConceptoImpuestosTraslados() {
+    public Comprobante.Conceptos.Concepto.Impuestos.Traslados createComprobanteConceptosConceptoImpuestosTraslados() { // DMAP Comment : Dead Code Detected - The Following Method has no reference createComprobanteConceptosConceptoImpuestosTraslados
         return new Comprobante.Conceptos.Concepto.Impuestos.Traslados();
     }
 
@@ -96,7 +96,7 @@ public class ObjectFactory {
      * Create an instance of {@link Comprobante.Impuestos.Retenciones.Retencion }
      * 
      */
-    public Comprobante.Impuestos.Retenciones.Retencion createComprobanteImpuestosRetencionesRetencion() {
+    public Comprobante.Impuestos.Retenciones.Retencion createComprobanteImpuestosRetencionesRetencion() { // DMAP Comment : Dead Code Detected - The Following Method has no reference createComprobanteImpuestosRetencionesRetencion
         return new Comprobante.Impuestos.Retenciones.Retencion();
     }
 
@@ -104,7 +104,7 @@ public class ObjectFactory {
      * Create an instance of {@link Comprobante.Conceptos.Concepto.Impuestos.Retenciones }
      * 
      */
-    public Comprobante.Conceptos.Concepto.Impuestos.Retenciones createComprobanteConceptosConceptoImpuestosRetenciones() {
+    public Comprobante.Conceptos.Concepto.Impuestos.Retenciones createComprobanteConceptosConceptoImpuestosRetenciones() { // DMAP Comment : Dead Code Detected - The Following Method has no reference createComprobanteConceptosConceptoImpuestosRetenciones
         return new Comprobante.Conceptos.Concepto.Impuestos.Retenciones();
     }
 
@@ -112,7 +112,7 @@ public class ObjectFactory {
      * Create an instance of {@link Comprobante.Impuestos.Traslados.Traslado }
      * 
      */
-    public Comprobante.Impuestos.Traslados.Traslado createComprobanteImpuestosTrasladosTraslado() {
+    public Comprobante.Impuestos.Traslados.Traslado createComprobanteImpuestosTrasladosTraslado() { // DMAP Comment : Dead Code Detected - The Following Method has no reference createComprobanteImpuestosTrasladosTraslado
         return new Comprobante.Impuestos.Traslados.Traslado();
     }
 
@@ -120,7 +120,7 @@ public class ObjectFactory {
      * Create an instance of {@link Comprobante }
      * 
      */
-    public Comprobante createComprobante() {
+    public Comprobante createComprobante() { // DMAP Comment : Dead Code Detected - The Following Method has no reference createComprobante
         return new Comprobante();
     }
 
@@ -128,7 +128,7 @@ public class ObjectFactory {
      * Create an instance of {@link Comprobante.CfdiRelacionados }
      * 
      */
-    public Comprobante.CfdiRelacionados createComprobanteCfdiRelacionados() {
+    public Comprobante.CfdiRelacionados createComprobanteCfdiRelacionados() { // DMAP Comment : Dead Code Detected - The Following Method has no reference createComprobanteCfdiRelacionados
         return new Comprobante.CfdiRelacionados();
     }
 
@@ -136,7 +136,7 @@ public class ObjectFactory {
      * Create an instance of {@link Comprobante.Addenda }
      * 
      */
-    public Comprobante.Addenda createComprobanteAddenda() {
+    public Comprobante.Addenda createComprobanteAddenda() { // DMAP Comment : Dead Code Detected - The Following Method has no reference createComprobanteAddenda
         return new Comprobante.Addenda();
     }
 
@@ -144,7 +144,7 @@ public class ObjectFactory {
      * Create an instance of {@link Comprobante.Conceptos.Concepto.ComplementoConcepto }
      * 
      */
-    public Comprobante.Conceptos.Concepto.ComplementoConcepto createComprobanteConceptosConceptoComplementoConcepto() {
+    public Comprobante.Conceptos.Concepto.ComplementoConcepto createComprobanteConceptosConceptoComplementoConcepto() { // DMAP Comment : Dead Code Detected - The Following Method has no reference createComprobanteConceptosConceptoComplementoConcepto
         return new Comprobante.Conceptos.Concepto.ComplementoConcepto();
     }
 
@@ -152,7 +152,7 @@ public class ObjectFactory {
      * Create an instance of {@link Comprobante.Conceptos.Concepto.Impuestos }
      * 
      */
-    public Comprobante.Conceptos.Concepto.Impuestos createComprobanteConceptosConceptoImpuestos() {
+    public Comprobante.Conceptos.Concepto.Impuestos createComprobanteConceptosConceptoImpuestos() { // DMAP Comment : Dead Code Detected - The Following Method has no reference createComprobanteConceptosConceptoImpuestos
         return new Comprobante.Conceptos.Concepto.Impuestos();
     }
 
@@ -160,7 +160,7 @@ public class ObjectFactory {
      * Create an instance of {@link Comprobante.Conceptos.Concepto.Impuestos.Retenciones.Retencion }
      * 
      */
-    public Comprobante.Conceptos.Concepto.Impuestos.Retenciones.Retencion createComprobanteConceptosConceptoImpuestosRetencionesRetencion() {
+    public Comprobante.Conceptos.Concepto.Impuestos.Retenciones.Retencion createComprobanteConceptosConceptoImpuestosRetencionesRetencion() { // DMAP Comment : Dead Code Detected - The Following Method has no reference createComprobanteConceptosConceptoImpuestosRetencionesRetencion
         return new Comprobante.Conceptos.Concepto.Impuestos.Retenciones.Retencion();
     }
 
@@ -168,7 +168,7 @@ public class ObjectFactory {
      * Create an instance of {@link Comprobante.Impuestos }
      * 
      */
-    public Comprobante.Impuestos createComprobanteImpuestos() {
+    public Comprobante.Impuestos createComprobanteImpuestos() { // DMAP Comment : Dead Code Detected - The Following Method has no reference createComprobanteImpuestos
         return new Comprobante.Impuestos();
     }
 
@@ -176,7 +176,7 @@ public class ObjectFactory {
      * Create an instance of {@link Comprobante.Conceptos.Concepto.InformacionAduanera }
      * 
      */
-    public Comprobante.Conceptos.Concepto.InformacionAduanera createComprobanteConceptosConceptoInformacionAduanera() {
+    public Comprobante.Conceptos.Concepto.InformacionAduanera createComprobanteConceptosConceptoInformacionAduanera() { // DMAP Comment : Dead Code Detected - The Following Method has no reference createComprobanteConceptosConceptoInformacionAduanera
         return new Comprobante.Conceptos.Concepto.InformacionAduanera();
     }
 
@@ -184,7 +184,7 @@ public class ObjectFactory {
      * Create an instance of {@link Comprobante.Impuestos.Retenciones }
      * 
      */
-    public Comprobante.Impuestos.Retenciones createComprobanteImpuestosRetenciones() {
+    public Comprobante.Impuestos.Retenciones createComprobanteImpuestosRetenciones() { // DMAP Comment : Dead Code Detected - The Following Method has no reference createComprobanteImpuestosRetenciones
         return new Comprobante.Impuestos.Retenciones();
     }
 
@@ -192,7 +192,7 @@ public class ObjectFactory {
      * Create an instance of {@link Comprobante.Complemento }
      * 
      */
-    public Comprobante.Complemento createComprobanteComplemento() {
+    public Comprobante.Complemento createComprobanteComplemento() { // DMAP Comment : Dead Code Detected - The Following Method has no reference createComprobanteComplemento
         return new Comprobante.Complemento();
     }
 
@@ -200,7 +200,7 @@ public class ObjectFactory {
      * Create an instance of {@link Comprobante.CfdiRelacionados.CfdiRelacionado }
      * 
      */
-    public Comprobante.CfdiRelacionados.CfdiRelacionado createComprobanteCfdiRelacionadosCfdiRelacionado() {
+    public Comprobante.CfdiRelacionados.CfdiRelacionado createComprobanteCfdiRelacionadosCfdiRelacionado() { // DMAP Comment : Dead Code Detected - The Following Method has no reference createComprobanteCfdiRelacionadosCfdiRelacionado
         return new Comprobante.CfdiRelacionados.CfdiRelacionado();
     }
 
@@ -208,7 +208,7 @@ public class ObjectFactory {
      * Create an instance of {@link Comprobante.Conceptos.Concepto.Parte }
      * 
      */
-    public Comprobante.Conceptos.Concepto.Parte createComprobanteConceptosConceptoParte() {
+    public Comprobante.Conceptos.Concepto.Parte createComprobanteConceptosConceptoParte() { // DMAP Comment : Dead Code Detected - The Following Method has no reference createComprobanteConceptosConceptoParte
         return new Comprobante.Conceptos.Concepto.Parte();
     }
 
@@ -216,7 +216,7 @@ public class ObjectFactory {
      * Create an instance of {@link Comprobante.Receptor }
      * 
      */
-    public Comprobante.Receptor createComprobanteReceptor() {
+    public Comprobante.Receptor createComprobanteReceptor() { // DMAP Comment : Dead Code Detected - The Following Method has no reference createComprobanteReceptor
         return new Comprobante.Receptor();
     }
 
@@ -224,7 +224,7 @@ public class ObjectFactory {
      * Create an instance of {@link Comprobante.Emisor }
      * 
      */
-    public Comprobante.Emisor createComprobanteEmisor() {
+    public Comprobante.Emisor createComprobanteEmisor() { // DMAP Comment : Dead Code Detected - The Following Method has no reference createComprobanteEmisor
         return new Comprobante.Emisor();
     }
 

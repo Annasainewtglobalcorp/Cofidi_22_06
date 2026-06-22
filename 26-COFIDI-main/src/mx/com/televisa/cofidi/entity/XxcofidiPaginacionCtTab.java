@@ -1,3 +1,4 @@
+ /* This application remediation was done for embedded Oracle SQL to make it compatible with PostgreSQL with Newt DMAP Version: v2026.05.0.2_v8.6.0.9 on Date: 22-Jun-2026 */
 /*
  * Project: COFIDI
  * 
@@ -40,6 +41,16 @@ import mx.com.televisa.cofidi.utilities.Constantes;
  */
 @Entity
 @Table(name = "XXCOFIDI_PAGINACION_CT_TAB", schema = Constantes.lsSCHEMA)
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier20
+DMAP ConvertedQuery - SELECT   p FROM     XxcofidiPaginacionCtTab p ORDER BY p.pagina
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier19
+DMAP ConvertedQuery - SELECT   p FROM     XxcofidiPaginacionCtTab p ORDER BY p.pagina
+**/
+
 @NamedQueries({
         @NamedQuery(
                 name = "selPaginas",
@@ -50,11 +61,19 @@ import mx.com.televisa.cofidi.utilities.Constantes;
 public class XxcofidiPaginacionCtTab implements java.io.Serializable {
 
     // Variable autogenerada por la herramienta
-    private static final long serialVersionUID = 2934750567180324848L;
+    private static final long serialVersionUID = 2934750567180324848L; // DMAP Comment : Dead Code Detected - The Following Field has no reference serialVersionUID
 
     // Variable autogenerada por la herramienta
+/**
+DMAP TAG:  Annotation Converted 
+DMAP ConvertedQuery : @Column(precision = 22, scale = 3)
+**/
     private BigDecimal        idPaginacionPk;
     // Variable autogenerada por la herramienta
+/**
+DMAP TAG:  Annotation Converted 
+DMAP ConvertedQuery : @Column(precision = 22, scale = 3)
+**/
     private BigDecimal        pagina;
 
     // Constructor de la Clase
@@ -67,23 +86,23 @@ public class XxcofidiPaginacionCtTab implements java.io.Serializable {
     @GeneratedValue(generator = "paginacion_sequence")
     @SequenceGenerator(name = "paginacion_sequence",
             sequenceName = "XXCOFIDI_PAG_SQ", allocationSize = 1)
-    public BigDecimal getIdPaginacionPk() {
+    public BigDecimal getIdPaginacionPk() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getIdPaginacionPk
         return this.idPaginacionPk;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setIdPaginacionPk(BigDecimal idPaginacionPk) {
+    public void setIdPaginacionPk(BigDecimal idPaginacionPk) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setIdPaginacionPk
         this.idPaginacionPk = idPaginacionPk;
     }
 
     // Metodo autogenerado por la herramienta
     @Column(name = "PAGINA", precision = 22, scale = 0)
-    public BigDecimal getPagina() {
+    public BigDecimal getPagina() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getPagina
         return this.pagina;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setPagina(BigDecimal pagina) {
+    public void setPagina(BigDecimal pagina) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setPagina
         this.pagina = pagina;
     }
 

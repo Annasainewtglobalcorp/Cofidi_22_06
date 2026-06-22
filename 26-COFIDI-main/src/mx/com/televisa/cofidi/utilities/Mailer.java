@@ -48,7 +48,7 @@ import org.jboss.seam.annotations.Name;
 public class Mailer implements Serializable {
 
     // Variable autogenerada por la herramienta
-    private static final long   serialVersionUID = -8993429785728160385L;
+    private static final long   serialVersionUID = -8993429785728160385L; // DMAP Comment : Dead Code Detected - The Following Field has no reference serialVersionUID
     private static final Logger poLOGGER         = Logger.getLogger(
                                                          Mailer.class);
 
@@ -70,7 +70,7 @@ public class Mailer implements Serializable {
      * @return true, si el correo fue enviado correctamente, false en caso
      *         contrario
      */
-    public boolean enviarCorreo(XxcofidiUsuarioCorreoTab toUsuarioCorreo) {
+    public boolean enviarCorreo(XxcofidiUsuarioCorreoTab toUsuarioCorreo) { // DMAP Comment : Dead Code Detected - The Following Method has no reference enviarCorreo
         boolean lbResultado = false;
         poLOGGER.info("Enviando a: " + psCorreo);
         try {
@@ -136,7 +136,7 @@ public class Mailer implements Serializable {
         Session loSession = Session.getInstance(loProperties,
                 new Authenticator() {
 
-                    protected PasswordAuthentication getPasswordAuthentication() {
+                    protected PasswordAuthentication getPasswordAuthentication() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getPasswordAuthentication
                         return new PasswordAuthentication(lsUsuario, lsClave);
                     }
                 });
@@ -173,27 +173,27 @@ public class Mailer implements Serializable {
     }
 
     // Getter's y Setter's generados automaticamente
-    public String getCuerpo() {
+    public String getCuerpo() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getCuerpo
         return psCuerpo;
     }
 
-    public void setCuerpo(String cuerpo) {
+    public void setCuerpo(String cuerpo) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setCuerpo
         this.psCuerpo = cuerpo;
     }
 
-    public String getAsunto() {
+    public String getAsunto() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getAsunto
         return psAsunto;
     }
 
-    public void setAsunto(String asunto) {
+    public void setAsunto(String asunto) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setAsunto
         this.psAsunto = asunto;
     }
 
-    public String getCorreo() {
+    public String getCorreo() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getCorreo
         return psCorreo;
     }
 
-    public void setCorreo(String correo) {
+    public void setCorreo(String correo) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setCorreo
         this.psCorreo = correo;
     }
 

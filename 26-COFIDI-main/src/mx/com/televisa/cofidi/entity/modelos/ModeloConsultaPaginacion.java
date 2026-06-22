@@ -36,7 +36,7 @@ public class ModeloConsultaPaginacion extends
         SelectableDataModel<XxcofidiPaginacionCtTab> {
 
     // Variable autogenerada por la herramienta
-    private static final long   serialVersionUID = -4287823922201797696L;
+    private static final long   serialVersionUID = -4287823922201797696L; // DMAP Comment : Dead Code Detected - The Following Field has no reference serialVersionUID
     private static final Logger poLOGGER         = Logger.getLogger(
                                                          ModeloConsultaPaginacion
                                                          .class);
@@ -60,7 +60,7 @@ public class ModeloConsultaPaginacion extends
      */
     @SuppressWarnings("unchecked")
     @Override
-    public XxcofidiPaginacionCtTab getRowData(String tsIdPaginacion) {
+    public XxcofidiPaginacionCtTab getRowData(String tsIdPaginacion) { // DMAP Comment : Dead Code Detected - The Following Method has no reference getRowData
         poLOGGER.info("idInstancia: " + tsIdPaginacion);
         Integer liIdPaginacion = Integer.parseInt(tsIdPaginacion);
         List<XxcofidiPaginacionCtTab> laListaPermisos =
@@ -86,7 +86,7 @@ public class ModeloConsultaPaginacion extends
      * @return Identificador
      */
     @Override
-    public Object getRowKey(XxcofidiPaginacionCtTab toPaginacion) {
+    public Object getRowKey(XxcofidiPaginacionCtTab toPaginacion) { // DMAP Comment : Dead Code Detected - The Following Method has no reference getRowKey
         return toPaginacion.getIdPaginacionPk();
     }
 

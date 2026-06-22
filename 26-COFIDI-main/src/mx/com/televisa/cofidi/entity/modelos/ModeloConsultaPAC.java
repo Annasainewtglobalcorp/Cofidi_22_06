@@ -35,7 +35,7 @@ public class ModeloConsultaPAC extends ListDataModel<XxcofidiPacCtTab>
         implements java.io.Serializable, SelectableDataModel<XxcofidiPacCtTab> {
 
     // Variable autogenerada por la herramienta
-    private static final long   serialVersionUID = -4287823922201797696L;
+    private static final long   serialVersionUID = -4287823922201797696L; // DMAP Comment : Dead Code Detected - The Following Field has no reference serialVersionUID
     private static final Logger poLOGGER         = Logger.getLogger(
                                                          ModeloConsultaPAC
                                                          .class);
@@ -59,7 +59,7 @@ public class ModeloConsultaPAC extends ListDataModel<XxcofidiPacCtTab>
      */
     @SuppressWarnings("unchecked")
     @Override
-    public XxcofidiPacCtTab getRowData(String tsIdPac) {
+    public XxcofidiPacCtTab getRowData(String tsIdPac) { // DMAP Comment : Dead Code Detected - The Following Method has no reference getRowData
         poLOGGER.info("idInstancia: " + tsIdPac);
         Integer liIdPac = Integer.parseInt(tsIdPac);
         List<XxcofidiPacCtTab> laListaPermisos = (List<XxcofidiPacCtTab>)
@@ -85,7 +85,7 @@ public class ModeloConsultaPAC extends ListDataModel<XxcofidiPacCtTab>
      * @return Identificador
      */
     @Override
-    public Object getRowKey(XxcofidiPacCtTab toPac) {
+    public Object getRowKey(XxcofidiPacCtTab toPac) { // DMAP Comment : Dead Code Detected - The Following Method has no reference getRowKey
         return toPac.getIdPacPk();
     }
 

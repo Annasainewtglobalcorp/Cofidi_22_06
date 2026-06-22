@@ -1,3 +1,4 @@
+ /* This application remediation was done for embedded Oracle SQL to make it compatible with PostgreSQL with Newt DMAP Version: v2026.05.0.2_v8.6.0.9 on Date: 22-Jun-2026 */
 /*
  * Project: COFIDI
  * 
@@ -46,6 +47,26 @@ import mx.com.televisa.cofidi.utilities.Constantes;
  */
 @Entity
 @Table(name = "XXCOFIDI_ROL_CT_TAB", schema = Constantes.lsSCHEMA)
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier78
+DMAP ConvertedQuery - SELECT   r FROM     XxcofidiRolCtTab r ORDER BY r DESC
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier77
+DMAP ConvertedQuery - SELECT r FROM   XxcofidiRolCtTab r WHERE  r.idRolPk        =?
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier76
+DMAP ConvertedQuery - SELECT   r FROM     XxcofidiRolCtTab r ORDER BY r DESC
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier75
+DMAP ConvertedQuery - SELECT r FROM   XxcofidiRolCtTab r WHERE  r.idRolPk        =?
+**/
+
 @NamedQueries({
         @NamedQuery(
                 name = "selRolById",
@@ -62,9 +83,13 @@ import mx.com.televisa.cofidi.utilities.Constantes;
 public class XxcofidiRolCtTab implements java.io.Serializable {
 
     // Variable autogenerada por la herramienta
-    private static final long       serialVersionUID    = -896702866724208693L;
+    private static final long       serialVersionUID    = -896702866724208693L; // DMAP Comment : Dead Code Detected - The Following Field has no reference serialVersionUID
 
     // Variable autogenerada por la herramienta
+/**
+DMAP TAG:  Annotation Converted 
+DMAP ConvertedQuery : @Column(precision = 22, scale = 3)
+**/
     private BigDecimal              idRolPk;
     // Variable autogenerada por la herramienta
     private String                  rol;
@@ -82,12 +107,12 @@ public class XxcofidiRolCtTab implements java.io.Serializable {
     @GeneratedValue(generator = "rol_sequence")
     @SequenceGenerator(name = "rol_sequence",
             sequenceName = "XXCOFIDI_ROL_SQ", allocationSize = 1)
-    public BigDecimal getIdRolPk() {
+    public BigDecimal getIdRolPk() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getIdRolPk
         return this.idRolPk;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setIdRolPk(BigDecimal idRolPk) {
+    public void setIdRolPk(BigDecimal idRolPk) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setIdRolPk
         this.idRolPk = idRolPk;
     }
 
@@ -95,23 +120,23 @@ public class XxcofidiRolCtTab implements java.io.Serializable {
     @Column(name = "ROL", nullable = false, length = 50)
     @NotNull
     @Size(max = 50)
-    public String getRol() {
+    public String getRol() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getRol
         return this.rol;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setRol(String rol) {
+    public void setRol(String rol) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setRol
         this.rol = rol;
     }
 
     // Metodo autogenerado por la herramienta
     @OneToMany(fetch = FetchType.LAZY, mappedBy = "xxcofidiRolCtTab")
-    public Set<XxcofidiUsuarioTab> getXxcofidiUsuarioTabs() {
+    public Set<XxcofidiUsuarioTab> getXxcofidiUsuarioTabs() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getXxcofidiUsuarioTabs
         return this.xxcofidiUsuarioTabs;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setXxcofidiUsuarioTabs(
+    public void setXxcofidiUsuarioTabs( // DMAP Comment : Dead Code Detected - The Following Method has no reference setXxcofidiUsuarioTabs
             Set<XxcofidiUsuarioTab> xxcofidiUsuarioTabs) {
         this.xxcofidiUsuarioTabs = xxcofidiUsuarioTabs;
     }

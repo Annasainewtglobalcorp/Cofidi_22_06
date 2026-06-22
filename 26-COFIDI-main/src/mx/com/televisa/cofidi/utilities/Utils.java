@@ -71,7 +71,7 @@ import com.lowagie.text.pdf.PdfReader;
 public class Utils implements Serializable {
 
     // Variable autogenerada por la herramienta
-    private static final long    serialVersionUID = -6632312052944995755L;
+    private static final long    serialVersionUID = -6632312052944995755L; // DMAP Comment : Dead Code Detected - The Following Field has no reference serialVersionUID
     private static final Logger  poLOGGER         = Logger.getLogger(
                                                           Utils.class);
     private static DecimalFormat poFormatoMoneda  = new DecimalFormat();
@@ -95,31 +95,31 @@ public class Utils implements Serializable {
 
     // Constantes para determinar el formato de la fecha
     /** Para transformar fecha en el formato "dd-MM-yyyy", ej. 29-01-2013 */
-    public static final Integer             liDD_MM_YYYY          = new Integer(
+    public static final Integer             liDD_MM_YYYY          = new Integer( // DMAP Comment : Dead Code Detected - The Following Field has no reference liDD_MM_YYYY
                                                                           0);
     /** Para transformar fecha en el formato "yyyy-MM-dd", ej. 2013-01-29 */
-    public static final Integer             liYYYY_MM_DD          = new Integer(
+    public static final Integer             liYYYY_MM_DD          = new Integer( // DMAP Comment : Dead Code Detected - The Following Field has no reference liYYYY_MM_DD
                                                                           1);
     /** Para transformar fecha en el formato "dd MMMM yyyy" ej. 29-Enero-2013 */
-    public static final Integer             liDD_MMMM_YYYY        = new Integer(
+    public static final Integer             liDD_MMMM_YYYY        = new Integer( // DMAP Comment : Dead Code Detected - The Following Field has no reference liDD_MMMM_YYYY
                                                                           2);
     /** Para transformar fecha en el formato "dd/MM/yyyy", ej. 29/01/2013 */
-    public static final Integer             liDD_MM_YYYY_2        = new Integer(
+    public static final Integer             liDD_MM_YYYY_2        = new Integer( // DMAP Comment : Dead Code Detected - The Following Field has no reference liDD_MM_YYYY_2
                                                                           3);
     /** Para transformar fecha en el formato "yyyyMMdd", ej. 20130129 */
-    public static final Integer             liYYYYMMDD            = new Integer(
+    public static final Integer             liYYYYMMDD            = new Integer( // DMAP Comment : Dead Code Detected - The Following Field has no reference liYYYYMMDD
                                                                           4);
     /**
      * Para transformar fecha en el formato "MM/yyyy", ej. 01/2013 para Enero
      * 2013
      */
-    public static final Integer             liMM_YYYY             = new Integer(
+    public static final Integer             liMM_YYYY             = new Integer( // DMAP Comment : Dead Code Detected - The Following Field has no reference liMM_YYYY
                                                                           5);
-    public static final Integer             liDD_MM_YYYY_HHMMSS   = new Integer(
+    public static final Integer             liDD_MM_YYYY_HHMMSS   = new Integer( // DMAP Comment : Dead Code Detected - The Following Field has no reference liDD_MM_YYYY_HHMMSS
                                                                           6);
-    public static final Integer             liYYYY_DD_MM          = new Integer(
+    public static final Integer             liYYYY_DD_MM          = new Integer( // DMAP Comment : Dead Code Detected - The Following Field has no reference liYYYY_DD_MM
                                                                           7);
-    public static final Integer             liYYYY_MM_dd_T_HHMMSS = new Integer(
+    public static final Integer             liYYYY_MM_dd_T_HHMMSS = new Integer( // DMAP Comment : Dead Code Detected - The Following Field has no reference liYYYY_MM_dd_T_HHMMSS
                                                                           8);
 
     /**
@@ -154,7 +154,7 @@ public class Utils implements Serializable {
      *            El formato de fecha deseado
      * @return La fecha en cadena con el formato deseado
      */
-    public static String formatearFecha(Date ttFecha, int tiFormato) {
+    public static String formatearFecha(Date ttFecha, int tiFormato) { // DMAP Comment : Dead Code Detected - The Following Method has no reference formatearFecha
         if (ttFecha == null)
             return Constantes.lsCAD_VACIA;
         return paSdf[tiFormato].format(ttFecha);
@@ -178,7 +178,7 @@ public class Utils implements Serializable {
      *            formato de fecha deseado
      * @return La fecha transformada o la fecha del dia en caso de error
      */
-    public static Date castearFecha(String ttFecha, int tiFormato) {
+    public static Date castearFecha(String ttFecha, int tiFormato) { // DMAP Comment : Dead Code Detected - The Following Method has no reference castearFecha
         Date ltFechaDate = null;
         if (isNullOrEmpty(ttFecha)) {
             return ltFechaDate;
@@ -201,7 +201,7 @@ public class Utils implements Serializable {
      *            Numero de dias a restar a la fecha base
      * @return Fecha (Date) N dias antes
      */
-    public static Date obtenerFechaNDiasAntes(Date tsFecha, int tiDiasAntes) {
+    public static Date obtenerFechaNDiasAntes(Date tsFecha, int tiDiasAntes) { // DMAP Comment : Dead Code Detected - The Following Method has no reference obtenerFechaNDiasAntes
         Date ltFechaAnterior = null;
 
         Calendar loCalendar = Calendar.getInstance();
@@ -226,7 +226,7 @@ public class Utils implements Serializable {
      *            <li>Utils.FATAL = Error Fatal</li>
      *            </ul>
      */
-    public static void agregarMensaje(String tsMensaje, int tiTipo) {
+    public static void agregarMensaje(String tsMensaje, int tiTipo) { // DMAP Comment : Dead Code Detected - The Following Method has no reference agregarMensaje
         switch (tiTipo) {
         case liINFO:
             agregarMsgInfo(tsMensaje);
@@ -257,7 +257,7 @@ public class Utils implements Serializable {
      *            Identificador del componente en pantalla al que pertenece el
      *            mensaje
      */
-    public static void agregarMensaje(String tsMensaje, int tiTipo,
+    public static void agregarMensaje(String tsMensaje, int tiTipo, // DMAP Comment : Dead Code Detected - The Following Method has no reference agregarMensaje
             String tiIdComponente) {
         switch (tiTipo) {
         case liINFO:
@@ -286,7 +286,7 @@ public class Utils implements Serializable {
     /**
      * Limpia todos los mensajes del contexto
      */
-    public static void limpiarMensajes() {
+    public static void limpiarMensajes() { // DMAP Comment : Dead Code Detected - The Following Method has no reference limpiarMensajes
         FacesMessages.instance().clear();
         FacesMessages.instance().clearGlobalMessages();
         StatusMessages.instance().clear();
@@ -348,7 +348,7 @@ public class Utils implements Serializable {
      *            El usuario que se quiere tener el nombre completo
      * @return una cadena con el nombre y apellidos
      */
-    public static final String getNombreCompleto(XxcofidiUsuarioTab toUsuario) {
+    public static final String getNombreCompleto(XxcofidiUsuarioTab toUsuario) { // DMAP Comment : Dead Code Detected - The Following Method has no reference getNombreCompleto
         if (toUsuario == null) {
             return Constantes.lsCAD_VACIA;
         }
@@ -370,7 +370,7 @@ public class Utils implements Serializable {
      * @param toRecurso
      *            Recurso que se desea cerrar
      */
-    public static void cerrarRecurso(Closeable toRecurso) {
+    public static void cerrarRecurso(Closeable toRecurso) { // DMAP Comment : Dead Code Detected - The Following Method has no reference cerrarRecurso
         if (toRecurso != null) {
             try {
                 toRecurso.close();
@@ -387,7 +387,7 @@ public class Utils implements Serializable {
      * 
      * @return Los archivos unidos en formato byte[]
      */
-    public static byte[] unirPdf(List<XxcofidiDocumentoTab> laDocumentos) {
+    public static byte[] unirPdf(List<XxcofidiDocumentoTab> laDocumentos) { // DMAP Comment : Dead Code Detected - The Following Method has no reference unirPdf
 
         ByteArrayOutputStream loBaos = new ByteArrayOutputStream();
         try {
@@ -443,7 +443,7 @@ public class Utils implements Serializable {
      * 
      * @return Los archivos unidos en formato byte[]
      */
-    public static byte[] unirZip(List<XxcofidiDocumentoTab> taDocumentos) {
+    public static byte[] unirZip(List<XxcofidiDocumentoTab> taDocumentos) { // DMAP Comment : Dead Code Detected - The Following Method has no reference unirZip
         ByteArrayOutputStream loBaos = new ByteArrayOutputStream();
         try {
             poLOGGER.info("unirZip() ");
@@ -478,7 +478,7 @@ public class Utils implements Serializable {
      * 
      * @return Los archivos unidos en formato byte[]
      */
-    public static byte[] unirXml(List<XxcofidiDocumentoTab> taDocumentos) {
+    public static byte[] unirXml(List<XxcofidiDocumentoTab> taDocumentos) { // DMAP Comment : Dead Code Detected - The Following Method has no reference unirXml
         ByteArrayOutputStream loBaos = new ByteArrayOutputStream();
         try {
             poLOGGER.info("unirXml() ");
@@ -533,7 +533,7 @@ public class Utils implements Serializable {
      *            El número a validar
      * @return
      */
-    public static boolean isNumeroValido(String tsNumero) {
+    public static boolean isNumeroValido(String tsNumero) { // DMAP Comment : Dead Code Detected - The Following Method has no reference isNumeroValido
         if (isNullOrEmpty(tsNumero)) {
             return false;
         }
@@ -551,7 +551,7 @@ public class Utils implements Serializable {
      *            Cadena a transformar
      * @return La cadena sin espacios y en mayusculas
      */
-    public static String formatearCadena(String tsCadena) {
+    public static String formatearCadena(String tsCadena) { // DMAP Comment : Dead Code Detected - The Following Method has no reference formatearCadena
         return tsCadena.trim().toUpperCase();
     }
 
@@ -597,7 +597,7 @@ public class Utils implements Serializable {
      * @param toConsultaDto
      *            Objeto de transporte que contiene las fechas
      */
-    public static final void castearFechasBetween(ConsultaDTO toConsultaDto) {
+    public static final void castearFechasBetween(ConsultaDTO toConsultaDto) { // DMAP Comment : Dead Code Detected - The Following Method has no reference castearFechasBetween
         Calendar loHoy = Calendar.getInstance();
         loHoy.setTime(toConsultaDto.getFechaInicial());
         loHoy.set(Calendar.HOUR_OF_DAY, 0);
@@ -817,7 +817,7 @@ public class Utils implements Serializable {
      * @return Una cadena vacia si el campo es null, SI en caso de ser true y NO
      *         en caso de ser false
      */
-    public static String validarSiNO(Boolean tbCampo) {
+    public static String validarSiNO(Boolean tbCampo) { // DMAP Comment : Dead Code Detected - The Following Method has no reference validarSiNO
         if (tbCampo == null) {
             return Constantes.lsCAD_VACIA;
         }
@@ -836,7 +836,7 @@ public class Utils implements Serializable {
      * @return 0 en caso de error o el valor de la cadena en un objeto Big
      *         Decimal
      */
-    public static BigDecimal casteaNumero(String tsCadena) {
+    public static BigDecimal casteaNumero(String tsCadena) { // DMAP Comment : Dead Code Detected - The Following Method has no reference casteaNumero
         if (isNullOrEmpty(tsCadena)) {
             return BigDecimal.ZERO;
         }
@@ -856,7 +856,7 @@ public class Utils implements Serializable {
      * @return true si la lista apunta a null o esta vacia, false en caso
      *         contrario
      */
-    public static String getValorNoNull(String tsCadena) {
+    public static String getValorNoNull(String tsCadena) { // DMAP Comment : Dead Code Detected - The Following Method has no reference getValorNoNull
         return tsCadena != null ? tsCadena : Constantes.lsCAD_VACIA;
     }
 
@@ -865,7 +865,7 @@ public class Utils implements Serializable {
      * devuelve su valor
      * 
      **/
-    public static BigDecimal getValorNoNull(BigDecimal toNumero) {
+    public static BigDecimal getValorNoNull(BigDecimal toNumero) { // DMAP Comment : Dead Code Detected - The Following Method has no reference getValorNoNull
         return toNumero != null ? toNumero : BigDecimal.ZERO;
     }
 
@@ -876,7 +876,7 @@ public class Utils implements Serializable {
      *            fecha java.util.Date o null en caso de no traer informacion
      * @return
      */
-    public static java.util.Date getValorXMLCalendar(
+    public static java.util.Date getValorXMLCalendar( // DMAP Comment : Dead Code Detected - The Following Method has no reference getValorXMLCalendar
             mx.com.televisa.cofidi.cfdi33.Comprobante toCfdi33) {
         return toCfdi33.getFecha() != null ? toCfdi33.getFecha()
                 .toGregorianCalendar().getTime() : null;
@@ -948,7 +948,7 @@ public class Utils implements Serializable {
      * @throws SerialException
      * @throws SQLException
      */
-    public static java.sql.Blob convertirBlob(String lsRutaArchivo)
+    public static java.sql.Blob convertirBlob(String lsRutaArchivo) // DMAP Comment : Dead Code Detected - The Following Method has no reference convertirBlob
             throws IOException, SerialException, SQLException {
 
         File loPdfGenerado = new File(lsRutaArchivo);
@@ -968,7 +968,7 @@ public class Utils implements Serializable {
      * @throws SerialException
      * @throws SQLException
      */
-    public static java.sql.Blob convertirBlob(File loArchivo)
+    public static java.sql.Blob convertirBlob(File loArchivo) // DMAP Comment : Dead Code Detected - The Following Method has no reference convertirBlob
             throws IOException, SerialException, SQLException {
 
         byte[] laPdfData = Files.toByteArray(loArchivo);
@@ -986,7 +986,7 @@ public class Utils implements Serializable {
      *            Tipo de comprobante (I, E, T, P)
      * @return
      */
-    public static String getTipoComprobanteReporte(
+    public static String getTipoComprobanteReporte( // DMAP Comment : Dead Code Detected - The Following Method has no reference getTipoComprobanteReporte
             CTipoDeComprobante toTipoComprobante) {
 
         String lsTipoComprobante = toTipoComprobante.value();
@@ -1020,7 +1020,7 @@ public class Utils implements Serializable {
      *            Fecha del dia
      * @return
      */
-    public static String getNombreNuevoComprobanteV32(
+    public static String getNombreNuevoComprobanteV32( // DMAP Comment : Dead Code Detected - The Following Method has no reference getNombreNuevoComprobanteV32
             mx.com.televisa.cofidi.cfdi.Comprobante loCfdi, String tsUUID,
             String lsFecDelDia) {
 
@@ -1055,7 +1055,7 @@ public class Utils implements Serializable {
      *            Fecha del dia
      * @return
      */
-    public static String getNombreNuevoComprobanteV2(
+    public static String getNombreNuevoComprobanteV2( // DMAP Comment : Dead Code Detected - The Following Method has no reference getNombreNuevoComprobanteV2
             mx.com.televisa.cofidi.cfd.Comprobante loCfd, String lsFecDelDia) {
 
         // Cadena para renombrar
@@ -1089,7 +1089,7 @@ public class Utils implements Serializable {
      *            Fecha del dia
      * @return
      */
-    public static String getNombreNuevoRetenciones(
+    public static String getNombreNuevoRetenciones( // DMAP Comment : Dead Code Detected - The Following Method has no reference getNombreNuevoRetenciones
             mx.com.televisa.cofidi.retenciones.Retenciones toCRet,
             String tsUUID, String lsFecDelDia) {
 
@@ -1131,7 +1131,7 @@ public class Utils implements Serializable {
      *            Fecha del dia
      * @return
      */
-    public static String getNombreNuevoComprobanteV33(
+    public static String getNombreNuevoComprobanteV33( // DMAP Comment : Dead Code Detected - The Following Method has no reference getNombreNuevoComprobanteV33
             mx.com.televisa.cofidi.cfdi33.Comprobante loCfdi33, String tsUUID,
             String lsFecDelDia) {
 
@@ -1157,7 +1157,7 @@ public class Utils implements Serializable {
      *            Carpeta/Directorio que se desea crear en el filte system
      * @return true si se genero correctamente, false en caso contrario
      */
-    public static boolean crearCarpeta(String tsCarpeta) {
+    public static boolean crearCarpeta(String tsCarpeta) { // DMAP Comment : Dead Code Detected - The Following Method has no reference crearCarpeta
         try {
             File loCarpetaACrear = new File(tsCarpeta);
             loCarpetaACrear.mkdirs();
@@ -1179,7 +1179,7 @@ public class Utils implements Serializable {
      * @return true si se encuentra el origen especificado, false sino se
      *         encuentra
      */
-    public static boolean isContieneOrigen(
+    public static boolean isContieneOrigen( // DMAP Comment : Dead Code Detected - The Following Method has no reference isContieneOrigen
             List<XxcofidiOrigenCtTab> taOrigenesActualesUsuario,
             XxcofidiOrigenCtTab toOrigenSelecc) {
         for (XxcofidiOrigenCtTab loOrigenActual : taOrigenesActualesUsuario) {
@@ -1201,7 +1201,7 @@ public class Utils implements Serializable {
      * @return Lista con elementos unicos
      */
     @SuppressWarnings({ "rawtypes", "unchecked" })
-    public static List eliminarDuplicados(List taListaConDuplicados) {
+    public static List eliminarDuplicados(List taListaConDuplicados) { // DMAP Comment : Dead Code Detected - The Following Method has no reference eliminarDuplicados
         Set taListaSinDuplicados = new HashSet(taListaConDuplicados);
         return new ArrayList(taListaSinDuplicados);
     }

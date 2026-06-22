@@ -35,17 +35,17 @@ import javax.xml.bind.annotation.XmlType;
 @XmlEnum
 public enum CTipoDeComprobante {
 
-    I,
-    E,
-    T,
-    N,
-    P;
+    I, // DMAP Comment : Dead Code Detected - The Following Field has no reference I
+    E, // DMAP Comment : Dead Code Detected - The Following Field has no reference E
+    T, // DMAP Comment : Dead Code Detected - The Following Field has no reference T
+    N, // DMAP Comment : Dead Code Detected - The Following Field has no reference N
+    P; // DMAP Comment : Dead Code Detected - The Following Field has no reference P
 
-    public String value() {
+    public String value() { // DMAP Comment : Dead Code Detected - The Following Method has no reference value
         return name();
     }
 
-    public static CTipoDeComprobante fromValue(String v) {
+    public static CTipoDeComprobante fromValue(String v) { // DMAP Comment : Dead Code Detected - The Following Method has no reference fromValue
         return valueOf(v);
     }
 

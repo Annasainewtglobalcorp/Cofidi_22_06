@@ -42,18 +42,18 @@ public class XxcofidiUsuarioCorreoTabHome extends
         EntityHome<XxcofidiUsuarioCorreoTab> {
 
     // Variable autogenerada por la herramienta
-    private static final long           serialVersionUID              = -7962153559179229530L;
+    private static final long           serialVersionUID              = -7962153559179229530L; // DMAP Comment : Dead Code Detected - The Following Field has no reference serialVersionUID
     private ModeloConsultaUsuarioCorreo poModeloConsultaUsuarioCorreo = null;
 
     @In(value = "#{entityManager}")
-    private EntityManager               poEntityManager;
+    private EntityManager               poEntityManager; // DMAP Comment : Dead Code Detected - The Following Field has no reference poEntityManager
     @In(value = "#{commonbd}")
     private Commonbd                    poCommonbd;
 
     private String                      psClave;
 
     // Metodo autogenerado por la herramienta
-    public void setXxcofidiUsuarioCorreoTabIdUsuarioCorreoPk(BigDecimal id) {
+    public void setXxcofidiUsuarioCorreoTabIdUsuarioCorreoPk(BigDecimal id) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setXxcofidiUsuarioCorreoTabIdUsuarioCorreoPk
         setId(id);
     }
 
@@ -71,7 +71,7 @@ public class XxcofidiUsuarioCorreoTabHome extends
     }
 
     // Metodo autogenerado por la herramienta
-    public void load() {
+    public void load() { // DMAP Comment : Dead Code Detected - The Following Method has no reference load
         if (isIdDefined()) {
             wire();
         }
@@ -83,18 +83,18 @@ public class XxcofidiUsuarioCorreoTabHome extends
     }
 
     // Metodo autogenerado por la herramienta
-    public boolean isWired() {
+    public boolean isWired() { // DMAP Comment : Dead Code Detected - The Following Method has no reference isWired
         return true;
     }
 
     // Metodo autogenerado por la herramienta
-    public XxcofidiUsuarioCorreoTab getDefinedInstance() {
+    public XxcofidiUsuarioCorreoTab getDefinedInstance() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getDefinedInstance
         return isIdDefined() ? getInstance() : null;
     }
 
     // Metodo autogenerado por la herramienta
     @Override
-    protected void initDefaultMessages() {
+    protected void initDefaultMessages() { // DMAP Comment : Dead Code Detected - The Following Method has no reference initDefaultMessages
         Expressions loExpressions = new Expressions();
         if (this.getCreatedMessage() == null) {
             this.setCreatedMessage(loExpressions
@@ -121,7 +121,7 @@ public class XxcofidiUsuarioCorreoTabHome extends
     /**
      * getters y setters de las variables privadas
      */
-    public ModeloConsultaUsuarioCorreo getModeloConsUsuarioCorreo() {
+    public ModeloConsultaUsuarioCorreo getModeloConsUsuarioCorreo() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getModeloConsUsuarioCorreo
         // Se llena el modelo si es nulo
         if (poModeloConsultaUsuarioCorreo == null)
             buscarUsuarioCorreo();
@@ -147,7 +147,7 @@ public class XxcofidiUsuarioCorreoTabHome extends
      * 
      * @return Cadena con el nombre de la página para recargarla
      */
-    public String altaUsuarioCorreo() {
+    public String altaUsuarioCorreo() { // DMAP Comment : Dead Code Detected - The Following Method has no reference altaUsuarioCorreo
         info("altaUsuarioCorreo: " + getInstance().getNomUsuarioCorreo());
 
         getInstance().setCveUsuarioCorreo(
@@ -216,7 +216,7 @@ public class XxcofidiUsuarioCorreoTabHome extends
      * @param toInstanciaNueva
      *            Nuevo valor de la instancia
      */
-    public void colocaInstancia(XxcofidiUsuarioCorreoTab toInstanciaNueva) {
+    public void colocaInstancia(XxcofidiUsuarioCorreoTab toInstanciaNueva) { // DMAP Comment : Dead Code Detected - The Following Method has no reference colocaInstancia
         setInstance(toInstanciaNueva);
         if (toInstanciaNueva != null) {
             setId(toInstanciaNueva.getIdUsuarioCorreoPk());

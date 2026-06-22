@@ -35,11 +35,11 @@ import javax.xml.bind.annotation.XmlType;
 public enum CTipoFactor {
 
     @XmlEnumValue("Tasa")
-    TASA("Tasa"),
+    TASA("Tasa"), // DMAP Comment : Dead Code Detected - The Following Field has no reference TASA
     @XmlEnumValue("Cuota")
-    CUOTA("Cuota"),
+    CUOTA("Cuota"), // DMAP Comment : Dead Code Detected - The Following Field has no reference CUOTA
     @XmlEnumValue("Exento")
-    EXENTO("Exento");
+    EXENTO("Exento"); // DMAP Comment : Dead Code Detected - The Following Field has no reference EXENTO
     private final String value;
 
     CTipoFactor(String v) {
@@ -50,7 +50,7 @@ public enum CTipoFactor {
         return value;
     }
 
-    public static CTipoFactor fromValue(String v) {
+    public static CTipoFactor fromValue(String v) { // DMAP Comment : Dead Code Detected - The Following Method has no reference fromValue
         for (CTipoFactor c: CTipoFactor.values()) {
             if (c.value.equals(v)) {
                 return c;

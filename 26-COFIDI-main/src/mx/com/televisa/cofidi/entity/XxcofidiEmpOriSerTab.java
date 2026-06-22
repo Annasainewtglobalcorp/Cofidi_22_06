@@ -1,3 +1,4 @@
+ /* This application remediation was done for embedded Oracle SQL to make it compatible with PostgreSQL with Newt DMAP Version: v2026.05.0.2_v8.6.0.9 on Date: 22-Jun-2026 */
 /*
  * Project: COFIDI
  * 
@@ -44,6 +45,66 @@ import mx.com.televisa.cofidi.utilities.Constantes;
  */
 @Entity
 @Table(name = "XXCOFIDI_EMP_ORI_SER_TAB", schema = Constantes.lsSCHEMA)
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier92
+DMAP ConvertedQuery - SELECT DISTINCT eos.xxcofidiEmpresaCtTab FROM            XxcofidiEmpOriSerTab     eos WHERE           eos.xxcofidiOrigenCtTab  =?1 AND             eos.xxcofidiEmpresaCtTab IN                                       (?2)
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier91
+DMAP ConvertedQuery - SELECT DISTINCT eos.xxcofidiEmpresaCtTab FROM            XxcofidiEmpOriSerTab     eos WHERE           eos.xxcofidiOrigenCtTab  =?1 AND             eos.xxcofidiEmpresaCtTab IN                                       (?2)
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier90
+DMAP ConvertedQuery - SELECT DISTINCT eos.xxcofidiOrigenCtTab FROM            XxcofidiEmpOriSerTab     eos WHERE           eos.xxcofidiEmpresaCtTab =?
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier89
+DMAP ConvertedQuery - SELECT DISTINCT eos.xxcofidiOrigenCtTab FROM            XxcofidiEmpOriSerTab     eos WHERE           eos.xxcofidiEmpresaCtTab =?
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier88
+DMAP ConvertedQuery - SELECT DISTINCT eo.xxcofidiEmpresaCtTab FROM            XxcofidiEmpOriSerTab           eo WHERE           eo.xxcofidiOrigenCtTab         =?1 AND             eo.xxcofidiEmpresaCtTab     IN (?2)AND             eo.xxcofidiEmpresaCtTab NOT IN (?3)
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier87
+DMAP ConvertedQuery - SELECT DISTINCT eo.xxcofidiEmpresaCtTab FROM            XxcofidiEmpOriSerTab           eo WHERE           eo.xxcofidiOrigenCtTab         =?1 AND             eo.xxcofidiEmpresaCtTab     IN (?2)AND             eo.xxcofidiEmpresaCtTab NOT IN (?3)
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier86
+DMAP ConvertedQuery - DELETE FROM XxcofidiEmpOriSerTab         eos WHERE       eos.xxcofidiEmpresaCtTab     =:emp
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier85
+DMAP ConvertedQuery - DELETE FROM XxcofidiEmpOriSerTab         eos WHERE       eos.xxcofidiEmpresaCtTab     =:emp
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier84
+DMAP ConvertedQuery - SELECT DISTINCT eos.xxcofidiEmpresaCtTab FROM            XxcofidiEmpOriSerTab     eos WHERE           eos.xxcofidiOrigenCtTab IN              (:origenes) ORDER BY        eos.xxcofidiEmpresaCtTab.                nomEmpresa
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier83
+DMAP ConvertedQuery - SELECT DISTINCT eos.xxcofidiEmpresaCtTab FROM            XxcofidiEmpOriSerTab     eos WHERE           eos.xxcofidiOrigenCtTab IN              (:origenes) ORDER BY        eos.xxcofidiEmpresaCtTab.                nomEmpresa
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier82
+DMAP ConvertedQuery - SELECT DISTINCT eos.xxcofidiSerieCtTab FROM            XxcofidiEmpOriSerTab     eos WHERE           eos.xxcofidiEmpresaCtTab =?
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier81
+DMAP ConvertedQuery - SELECT DISTINCT eos.xxcofidiSerieCtTab FROM            XxcofidiEmpOriSerTab     eos WHERE           eos.xxcofidiEmpresaCtTab =?
+**/
+
 @NamedQueries({
         @NamedQuery(
                 name = "selEmpresasOrigenes",
@@ -85,9 +146,13 @@ import mx.com.televisa.cofidi.utilities.Constantes;
 public class XxcofidiEmpOriSerTab implements java.io.Serializable {
 
     // Variable autogenerada por la herramienta
-    private static final long    serialVersionUID = 2486064651831243957L;
+    private static final long    serialVersionUID = 2486064651831243957L; // DMAP Comment : Dead Code Detected - The Following Field has no reference serialVersionUID
 
     // Variable autogenerada por la herramienta
+/**
+DMAP TAG:  Annotation Converted 
+DMAP ConvertedQuery : @Column(precision = 22, scale = 3)
+**/
     private BigDecimal           idEmpOriSerPk;
     // Variable autogenerada por la herramienta
     private XxcofidiEmpresaCtTab xxcofidiEmpresaCtTab;
@@ -107,12 +172,12 @@ public class XxcofidiEmpOriSerTab implements java.io.Serializable {
     @GeneratedValue(generator = "emp_ori_ser_sequence")
     @SequenceGenerator(name = "emp_ori_ser_sequence",
             sequenceName = "XXCOFIDI_EMP_ORI_SER_SQ", allocationSize = 1)
-    public BigDecimal getIdEmpOriSerPk() {
+    public BigDecimal getIdEmpOriSerPk() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getIdEmpOriSerPk
         return this.idEmpOriSerPk;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setIdEmpOriSerPk(BigDecimal idEmpOriSerPk) {
+    public void setIdEmpOriSerPk(BigDecimal idEmpOriSerPk) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setIdEmpOriSerPk
         this.idEmpOriSerPk = idEmpOriSerPk;
     }
 
@@ -120,12 +185,12 @@ public class XxcofidiEmpOriSerTab implements java.io.Serializable {
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "ID_EMPRESA_FK", nullable = false)
     @NotNull
-    public XxcofidiEmpresaCtTab getXxcofidiEmpresaCtTab() {
+    public XxcofidiEmpresaCtTab getXxcofidiEmpresaCtTab() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getXxcofidiEmpresaCtTab
         return this.xxcofidiEmpresaCtTab;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setXxcofidiEmpresaCtTab(
+    public void setXxcofidiEmpresaCtTab( // DMAP Comment : Dead Code Detected - The Following Method has no reference setXxcofidiEmpresaCtTab
             XxcofidiEmpresaCtTab xxcofidiEmpresaCtTab) {
         this.xxcofidiEmpresaCtTab = xxcofidiEmpresaCtTab;
     }
@@ -134,12 +199,12 @@ public class XxcofidiEmpOriSerTab implements java.io.Serializable {
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "ID_ORIGEN_FK", nullable = false)
     @NotNull
-    public XxcofidiOrigenCtTab getXxcofidiOrigenCtTab() {
+    public XxcofidiOrigenCtTab getXxcofidiOrigenCtTab() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getXxcofidiOrigenCtTab
         return this.xxcofidiOrigenCtTab;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setXxcofidiOrigenCtTab(
+    public void setXxcofidiOrigenCtTab( // DMAP Comment : Dead Code Detected - The Following Method has no reference setXxcofidiOrigenCtTab
             XxcofidiOrigenCtTab xxcofidiOrigenCtTab) {
         this.xxcofidiOrigenCtTab = xxcofidiOrigenCtTab;
     }
@@ -147,12 +212,12 @@ public class XxcofidiEmpOriSerTab implements java.io.Serializable {
     // Metodo autogenerado por la herramienta
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "ID_SERIE_FK")
-    public XxcofidiSerieCtTab getXxcofidiSerieCtTab() {
+    public XxcofidiSerieCtTab getXxcofidiSerieCtTab() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getXxcofidiSerieCtTab
         return this.xxcofidiSerieCtTab;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setXxcofidiSerieCtTab(XxcofidiSerieCtTab xxcofidiSerieCtTab) {
+    public void setXxcofidiSerieCtTab(XxcofidiSerieCtTab xxcofidiSerieCtTab) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setXxcofidiSerieCtTab
         this.xxcofidiSerieCtTab = xxcofidiSerieCtTab;
     }
 

@@ -35,7 +35,7 @@ import org.apache.log4j.Logger;
 public class Bitacorabd implements Serializable {
 
     // Variable autogenerada por la herramienta
-    private static final long   serialVersionUID = -7270151394490882485L;
+    private static final long   serialVersionUID = -7270151394490882485L; // DMAP Comment : Dead Code Detected - The Following Field has no reference serialVersionUID
     private static final Logger poLOGGER         = Logger.getLogger(
                                                          Bitacorabd.class);
 
@@ -53,7 +53,7 @@ public class Bitacorabd implements Serializable {
      * @param toEntityManager
      *            Manejador de Entities
      */
-    public void insertarEventoBitacora(String tsEvento,
+    public void insertarEventoBitacora(String tsEvento, // DMAP Comment : Dead Code Detected - The Following Method has no reference insertarEventoBitacora
             XxcofidiUsuarioTab toUsuario, EntityManager toEntityManager) {
 
         // INSERTAR EN XXCOFIDI_BITACORA_TAB
@@ -86,7 +86,7 @@ public class Bitacorabd implements Serializable {
      * @param toEntityManager
      *            Manejador de Entities
      */
-    public void insertarEventoABC(String tsEvento,
+    public void insertarEventoABC(String tsEvento, // DMAP Comment : Dead Code Detected - The Following Method has no reference insertarEventoABC
             String tsDescripcion,
             XxcofidiUsuarioTab toUsuarioMovimiento,
             XxcofidiUsuarioTab toUsuarioAfectado,

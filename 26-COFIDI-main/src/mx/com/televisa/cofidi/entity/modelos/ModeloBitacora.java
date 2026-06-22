@@ -36,7 +36,7 @@ public class ModeloBitacora extends ListDataModel<XxcofidiBitacoraTab>
         SelectableDataModel<XxcofidiBitacoraTab> {
 
     // Variable autogenerada por la herramienta
-    private static final long   serialVersionUID = -646637386735418759L;
+    private static final long   serialVersionUID = -646637386735418759L; // DMAP Comment : Dead Code Detected - The Following Field has no reference serialVersionUID
     private static final Logger poLOGGER         = Logger.getLogger(
                                                          ModeloBitacora.class);
 
@@ -59,7 +59,7 @@ public class ModeloBitacora extends ListDataModel<XxcofidiBitacoraTab>
      */
     @SuppressWarnings("unchecked")
     @Override
-    public XxcofidiBitacoraTab getRowData(String tsIdBitacora) {
+    public XxcofidiBitacoraTab getRowData(String tsIdBitacora) { // DMAP Comment : Dead Code Detected - The Following Method has no reference getRowData
         poLOGGER.info("idInstancia: " + tsIdBitacora);
         Integer liIdOrigen = Integer.parseInt(tsIdBitacora);
         List<XxcofidiBitacoraTab> laListaBitacora = (List<XxcofidiBitacoraTab>)
@@ -85,7 +85,7 @@ public class ModeloBitacora extends ListDataModel<XxcofidiBitacoraTab>
      * @return Identificador
      */
     @Override
-    public Object getRowKey(XxcofidiBitacoraTab toBitacora) {
+    public Object getRowKey(XxcofidiBitacoraTab toBitacora) { // DMAP Comment : Dead Code Detected - The Following Method has no reference getRowKey
         return toBitacora.getIdBitacoraPk();
     }
 

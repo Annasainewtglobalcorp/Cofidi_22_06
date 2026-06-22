@@ -74,7 +74,7 @@ public class Authenticator {
     private boolean            pbLoginAdmin = false;
 
     @Observer(Identity.EVENT_POST_AUTHENTICATE)
-    public void despues() {
+    public void despues() { // DMAP Comment : Dead Code Detected - The Following Method has no reference despues
         if (!SessionListener.validarSesion(usr.getIdUsuarioPk().intValue())) {
             Utils.agregarMsgFatal("El usuario ya cuenta con una sesión activa, "
                     + "sólo se permite una sesion a la vez");
@@ -95,7 +95,7 @@ public class Authenticator {
      * @return true si el usuario acceso correctamente al sistema, false en caso
      *         contrario
      */
-    public boolean authenticate() {
+    public boolean authenticate() { // DMAP Comment : Dead Code Detected - The Following Method has no reference authenticate
         log.info("authenticating {0}", credentials.getUsername());
         log.info("pbLoginAdmin: " + pbLoginAdmin);
 
@@ -431,11 +431,11 @@ public class Authenticator {
     }
 
     // getters y setters generados automaticamente
-    public boolean isPbLoginAdmin() {
+    public boolean isPbLoginAdmin() { // DMAP Comment : Dead Code Detected - The Following Method has no reference isPbLoginAdmin
         return pbLoginAdmin;
     }
 
-    public void setPbLoginAdmin(boolean pbLoginAdmin) {
+    public void setPbLoginAdmin(boolean pbLoginAdmin) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setPbLoginAdmin
         this.pbLoginAdmin = pbLoginAdmin;
     }
 

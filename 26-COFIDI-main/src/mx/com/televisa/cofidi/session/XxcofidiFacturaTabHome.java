@@ -1,3 +1,4 @@
+ /* This application remediation was done for embedded Oracle SQL to make it compatible with PostgreSQL with Newt DMAP Version: v2026.05.0.2_v8.6.0.9 on Date: 22-Jun-2026 */
 /*
  * Project: COFIDI
  * 
@@ -62,7 +63,7 @@ import org.jboss.seam.framework.EntityHome;
 public class XxcofidiFacturaTabHome extends EntityHome<XxcofidiFacturaTab> {
 
     // Variable autogenerada por la herramienta
-    private static final long serialVersionUID = 1619427263373118274L;
+    private static final long serialVersionUID = 1619427263373118274L; // DMAP Comment : Dead Code Detected - The Following Field has no reference serialVersionUID
 
     // Variable autogenerada por la herramienta
     @In(create = true)
@@ -87,24 +88,24 @@ public class XxcofidiFacturaTabHome extends EntityHome<XxcofidiFacturaTab> {
     private List<XxcofidiCfdiRelacionadoTab> paDocRelFac = null;
 
     // Metodo autogenerado por la herramienta
-    public void setXxcofidiFacturaTabIdFacturaPk(BigDecimal id) {
+    public void setXxcofidiFacturaTabIdFacturaPk(BigDecimal id) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setXxcofidiFacturaTabIdFacturaPk
         setId(id);
     }
 
     // Metodo autogenerado por la herramienta
-    public BigDecimal getXxcofidiFacturaTabIdFacturaPk() {
+    public BigDecimal getXxcofidiFacturaTabIdFacturaPk() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getXxcofidiFacturaTabIdFacturaPk
         return (BigDecimal) getId();
     }
 
     // Metodo autogenerado por la herramienta
     @Override
-    protected XxcofidiFacturaTab createInstance() {
+    protected XxcofidiFacturaTab createInstance() { // DMAP Comment : Dead Code Detected - The Following Method has no reference createInstance
         XxcofidiFacturaTab xxcofidiFacturaTab = new XxcofidiFacturaTab();
         return xxcofidiFacturaTab;
     }
 
     // Metodo autogenerado por la herramienta
-    public void load() {
+    public void load() { // DMAP Comment : Dead Code Detected - The Following Method has no reference load
         if (isIdDefined()) {
             wire();
         }
@@ -133,7 +134,7 @@ public class XxcofidiFacturaTabHome extends EntityHome<XxcofidiFacturaTab> {
     }
 
     // Metodo autogenerado por la herramienta
-    public boolean isWired() {
+    public boolean isWired() { // DMAP Comment : Dead Code Detected - The Following Method has no reference isWired
         if (getInstance().getXxcofidiEstadoCtTab() == null)
             return false;
         return true;
@@ -146,7 +147,7 @@ public class XxcofidiFacturaTabHome extends EntityHome<XxcofidiFacturaTab> {
 
     // Metodo autogenerado por la herramienta
     @Override
-    protected void initDefaultMessages() {
+    protected void initDefaultMessages() { // DMAP Comment : Dead Code Detected - The Following Method has no reference initDefaultMessages
         Expressions loExpressions = new Expressions();
         if (this.getCreatedMessage() == null) {
             this.setCreatedMessage(loExpressions
@@ -219,7 +220,7 @@ public class XxcofidiFacturaTabHome extends EntityHome<XxcofidiFacturaTab> {
      * 
      * @return ModeloConsultaFactura
      */
-    public ModeloConsultaFactura getModeloConsFact() {
+    public ModeloConsultaFactura getModeloConsFact() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getModeloConsFact
         return poModeloConsFact;
     }
 
@@ -228,7 +229,7 @@ public class XxcofidiFacturaTabHome extends EntityHome<XxcofidiFacturaTab> {
      * 
      * @return List<XxcofidiFacturaTab>
      */
-    public List<XxcofidiFacturaTab> getFacturasSelecc() {
+    public List<XxcofidiFacturaTab> getFacturasSelecc() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getFacturasSelecc
         return paFacturasSelecc;
     }
 
@@ -236,7 +237,7 @@ public class XxcofidiFacturaTabHome extends EntityHome<XxcofidiFacturaTab> {
      * Metodo setter de la lista de objetos XxcofidiFacturaTab
      * 
      */
-    public void setFacturasSelecc(List<XxcofidiFacturaTab> facturasSelecc) {
+    public void setFacturasSelecc(List<XxcofidiFacturaTab> facturasSelecc) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setFacturasSelecc
         this.paFacturasSelecc = facturasSelecc;
     }
 
@@ -245,7 +246,7 @@ public class XxcofidiFacturaTabHome extends EntityHome<XxcofidiFacturaTab> {
      * 
      * @return List<DocRelFacDTO>
      */
-    public List<XxcofidiCfdiRelacionadoTab> getDocRelFac() {
+    public List<XxcofidiCfdiRelacionadoTab> getDocRelFac() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getDocRelFac
         if (paDocRelFac == null && getInstance().getIdFacturaPk() != null
                 && getInstance().getIdFacturaPk().longValue() > 0) {
             // XXX, ROS, Verificar que se traiga la informacion correcta y
@@ -259,11 +260,11 @@ public class XxcofidiFacturaTabHome extends EntityHome<XxcofidiFacturaTab> {
      * Metodo setter de la lista de objetos paDocRelFac
      * 
      */
-    public void setDocRelFac(List<XxcofidiCfdiRelacionadoTab> paDocRelFac) {
+    public void setDocRelFac(List<XxcofidiCfdiRelacionadoTab> paDocRelFac) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setDocRelFac
         this.paDocRelFac = paDocRelFac;
     }
 
-    public void colocaInstancia(XxcofidiFacturaTab toFactura) {
+    public void colocaInstancia(XxcofidiFacturaTab toFactura) { // DMAP Comment : Dead Code Detected - The Following Method has no reference colocaInstancia
         info("colocaInstancia(): " + toFactura);
         setInstance(toFactura);
     }
@@ -282,6 +283,16 @@ public class XxcofidiFacturaTabHome extends EntityHome<XxcofidiFacturaTab> {
     public List<XxcofidiFacturaTab> getListaFacturas(String tsHqlQuery,
             boolean tbFiltrarFechas) {
         try {
+/**
+DMAP TAG: Query converted but found same: Identifier98
+DMAP ConvertedQuery - select count(distinct f)  /*tsHqlQuery*/DMAP_VAR
+**/
+
+/**
+DMAP TAG: Query converted but found same: Identifier97
+DMAP ConvertedQuery - select count(distinct f)  /*tsHqlQuery*/DMAP_VAR
+**/
+
             Query loQryCount = poEntityManager
                     .createQuery("select count(distinct f) " + tsHqlQuery);
 
@@ -317,6 +328,16 @@ public class XxcofidiFacturaTabHome extends EntityHome<XxcofidiFacturaTab> {
             if (poDto.getPaginaActual() > liNumeroPaginas) {
                 poDto.setPaginaActual(liNumeroPaginas);
             }
+
+/**
+DMAP TAG: Query converted but found same: Identifier96
+DMAP ConvertedQuery - select distinct (f)  /*tsHqlQuery*/DMAP_VAR
+**/
+
+/**
+DMAP TAG: Query converted but found same: Identifier95
+DMAP ConvertedQuery - select distinct (f)  /*tsHqlQuery*/DMAP_VAR
+**/
 
             Query loQryConsulta = poEntityManager
                     .createQuery("select distinct (f) " + tsHqlQuery);
@@ -381,7 +402,7 @@ public class XxcofidiFacturaTabHome extends EntityHome<XxcofidiFacturaTab> {
      * 
      * @return
      */
-    public String eliminarFactura(XxcofidiFacturaTab toFactura) {
+    public String eliminarFactura(XxcofidiFacturaTab toFactura) { // DMAP Comment : Dead Code Detected - The Following Method has no reference eliminarFactura
 
         info("eliminarFactura: " + toFactura.getFolio());
 
@@ -414,7 +435,7 @@ public class XxcofidiFacturaTabHome extends EntityHome<XxcofidiFacturaTab> {
      * 
      * @return
      */
-    public String eliminarFacturas() {
+    public String eliminarFacturas() { // DMAP Comment : Dead Code Detected - The Following Method has no reference eliminarFacturas
 
         if (paFacturasSelecc == null || paFacturasSelecc.isEmpty()) {
             Utils.agregarMsgWarn("Necesita seleccionar al menos un registro "
@@ -457,7 +478,7 @@ public class XxcofidiFacturaTabHome extends EntityHome<XxcofidiFacturaTab> {
      * 
      * @return
      */
-    public String descargarDocumento(BigDecimal toIdDocumento) {
+    public String descargarDocumento(BigDecimal toIdDocumento) { // DMAP Comment : Dead Code Detected - The Following Method has no reference descargarDocumento
 
         info("descargarDocumento, toIdDocumento: " + toIdDocumento);
 
@@ -550,7 +571,7 @@ public class XxcofidiFacturaTabHome extends EntityHome<XxcofidiFacturaTab> {
      *            Indica si es en formato pdf (true) o xml (false)
      * @return
      */
-    public String descargarDocumentos(boolean tbIsPDF) {
+    public String descargarDocumentos(boolean tbIsPDF) { // DMAP Comment : Dead Code Detected - The Following Method has no reference descargarDocumentos
 
         try {
             info("FormatoExportacion: " + poDto.getFormatoExportacion());
@@ -799,12 +820,22 @@ public class XxcofidiFacturaTabHome extends EntityHome<XxcofidiFacturaTab> {
      * 
      * @return
      */
-    public String lanzarReporteFacturas() {
+    public String lanzarReporteFacturas() { // DMAP Comment : Dead Code Detected - The Following Method has no reference lanzarReporteFacturas
 
         List<XxcofidiFacturaTab> laFacturas = new ArrayList<XxcofidiFacturaTab>(
                 0);
 
         Object[] laHqlQuery = getConsultaFacturas();
+
+/**
+DMAP TAG: Query converted: Identifier94
+DMAP ConvertedQuery - select distinct (f) 
+**/
+
+/**
+DMAP TAG: Query converted: Identifier93
+DMAP ConvertedQuery - select distinct (f) 
+**/
 
         Query loQryCount = poEntityManager.createQuery("select distinct (f) "
                 + laHqlQuery[1]);
@@ -825,7 +856,7 @@ public class XxcofidiFacturaTabHome extends EntityHome<XxcofidiFacturaTab> {
      * 
      * @return
      */
-    public String colocarOrigenDefecto() {
+    public String colocarOrigenDefecto() { // DMAP Comment : Dead Code Detected - The Following Method has no reference colocarOrigenDefecto
         // Se setea la descripcion
         getDto().setOrigen(paOrigenUsr.get(0));
 
@@ -840,7 +871,7 @@ public class XxcofidiFacturaTabHome extends EntityHome<XxcofidiFacturaTab> {
      * Realiza la descarga del documento seleccionado
      * 
      */
-    public String descargarDocumentoRelacionado(
+    public String descargarDocumentoRelacionado( // DMAP Comment : Dead Code Detected - The Following Method has no reference descargarDocumentoRelacionado
             XxcofidiCfdiRelacionadoTab toDocRel) {
         info("descargarDocumentoRelacionado(): " + toDocRel);
 

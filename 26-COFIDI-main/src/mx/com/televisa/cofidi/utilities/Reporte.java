@@ -48,7 +48,7 @@ import org.apache.log4j.Logger;
  */
 public class Reporte implements Serializable {
 
-    private static final long   serialVersionUID = -7706907429110580064L;
+    private static final long   serialVersionUID = -7706907429110580064L; // DMAP Comment : Dead Code Detected - The Following Field has no reference serialVersionUID
     private static final Logger poLOGGER         = Logger.getLogger(
                                                          Reporte.class);
     public static final String  lsPDF            = "pdf";
@@ -119,7 +119,7 @@ public class Reporte implements Serializable {
      * 
      * @return
      */
-    public String generarReporteUsuarios(List<XxcofidiUsuarioTab> taUsuarios,
+    public String generarReporteUsuarios(List<XxcofidiUsuarioTab> taUsuarios, // DMAP Comment : Dead Code Detected - The Following Method has no reference generarReporteUsuarios
             Map<String, Object> taParametros) {
 
         poLOGGER.info("generarReporteUsuarios: ");
@@ -173,7 +173,7 @@ public class Reporte implements Serializable {
      * @return true si el reporte se escribio correctamente, false en caso
      *         contrario
      */
-    public boolean escribirReporteGenerico(String tsRutArchivoFinal,
+    public boolean escribirReporteGenerico(String tsRutArchivoFinal, // DMAP Comment : Dead Code Detected - The Following Method has no reference escribirReporteGenerico
             ReporteGenericoDTO toReporteGenerico, boolean tbIsVersion33) {
 
         poLOGGER.info("escribirReporteGenerico: ");
@@ -216,7 +216,7 @@ public class Reporte implements Serializable {
      * 
      * @return
      */
-    public String generarReporteFacturas(List<XxcofidiFacturaTab> taFacturas) {
+    public String generarReporteFacturas(List<XxcofidiFacturaTab> taFacturas) { // DMAP Comment : Dead Code Detected - The Following Method has no reference generarReporteFacturas
 
         poLOGGER.info("generaReporteFacturas: ");
         FacesContext loContexto = null;
@@ -273,7 +273,7 @@ public class Reporte implements Serializable {
      * 
      * @return
      */
-    public String generarReporteUsuariosABC(
+    public String generarReporteUsuariosABC( // DMAP Comment : Dead Code Detected - The Following Method has no reference generarReporteUsuariosABC
             List<XxcofidiHistoricoUsuarioTab> taHistoricoUsuarios) {
 
         poLOGGER.info("generarReporteUsuariosABC:");

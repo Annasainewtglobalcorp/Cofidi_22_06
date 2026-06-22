@@ -349,7 +349,7 @@ public class Retenciones {
      *         possible object is {@link Retenciones.Emisor }
      * 
      */
-    public Retenciones.Emisor getEmisor() {
+    public Retenciones.Emisor getEmisor() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getEmisor
         return emisor;
     }
 
@@ -360,7 +360,7 @@ public class Retenciones {
      *            allowed object is {@link Retenciones.Emisor }
      * 
      */
-    public void setEmisor(Retenciones.Emisor value) {
+    public void setEmisor(Retenciones.Emisor value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setEmisor
         this.emisor = value;
     }
 
@@ -371,7 +371,7 @@ public class Retenciones {
      *         possible object is {@link Retenciones.Receptor }
      * 
      */
-    public Retenciones.Receptor getReceptor() {
+    public Retenciones.Receptor getReceptor() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getReceptor
         return receptor;
     }
 
@@ -382,7 +382,7 @@ public class Retenciones {
      *            allowed object is {@link Retenciones.Receptor }
      * 
      */
-    public void setReceptor(Retenciones.Receptor value) {
+    public void setReceptor(Retenciones.Receptor value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setReceptor
         this.receptor = value;
     }
 
@@ -393,7 +393,7 @@ public class Retenciones {
      *         possible object is {@link Retenciones.Periodo }
      * 
      */
-    public Retenciones.Periodo getPeriodo() {
+    public Retenciones.Periodo getPeriodo() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getPeriodo
         return periodo;
     }
 
@@ -404,7 +404,7 @@ public class Retenciones {
      *            allowed object is {@link Retenciones.Periodo }
      * 
      */
-    public void setPeriodo(Retenciones.Periodo value) {
+    public void setPeriodo(Retenciones.Periodo value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setPeriodo
         this.periodo = value;
     }
 
@@ -415,7 +415,7 @@ public class Retenciones {
      *         possible object is {@link Retenciones.Totales }
      * 
      */
-    public Retenciones.Totales getTotales() {
+    public Retenciones.Totales getTotales() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getTotales
         return totales;
     }
 
@@ -426,7 +426,7 @@ public class Retenciones {
      *            allowed object is {@link Retenciones.Totales }
      * 
      */
-    public void setTotales(Retenciones.Totales value) {
+    public void setTotales(Retenciones.Totales value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setTotales
         this.totales = value;
     }
 
@@ -437,7 +437,7 @@ public class Retenciones {
      *         possible object is {@link Retenciones.Complemento }
      * 
      */
-    public Retenciones.Complemento getComplemento() {
+    public Retenciones.Complemento getComplemento() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getComplemento
         return complemento;
     }
 
@@ -448,7 +448,7 @@ public class Retenciones {
      *            allowed object is {@link Retenciones.Complemento }
      * 
      */
-    public void setComplemento(Retenciones.Complemento value) {
+    public void setComplemento(Retenciones.Complemento value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setComplemento
         this.complemento = value;
     }
 
@@ -459,7 +459,7 @@ public class Retenciones {
      *         possible object is {@link Retenciones.Addenda }
      * 
      */
-    public Retenciones.Addenda getAddenda() {
+    public Retenciones.Addenda getAddenda() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getAddenda
         return addenda;
     }
 
@@ -470,7 +470,7 @@ public class Retenciones {
      *            allowed object is {@link Retenciones.Addenda }
      * 
      */
-    public void setAddenda(Retenciones.Addenda value) {
+    public void setAddenda(Retenciones.Addenda value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setAddenda
         this.addenda = value;
     }
 
@@ -481,7 +481,7 @@ public class Retenciones {
      *         possible object is {@link String }
      * 
      */
-    public String getVersion() {
+    public String getVersion() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getVersion
         if (version == null) {
             return "1.0";
         } else {
@@ -496,7 +496,7 @@ public class Retenciones {
      *            allowed object is {@link String }
      * 
      */
-    public void setVersion(String value) {
+    public void setVersion(String value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setVersion
         this.version = value;
     }
 
@@ -507,7 +507,7 @@ public class Retenciones {
      *         possible object is {@link String }
      * 
      */
-    public String getFolioInt() {
+    public String getFolioInt() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getFolioInt
         return folioInt;
     }
 
@@ -518,7 +518,7 @@ public class Retenciones {
      *            allowed object is {@link String }
      * 
      */
-    public void setFolioInt(String value) {
+    public void setFolioInt(String value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setFolioInt
         this.folioInt = value;
     }
 
@@ -529,7 +529,7 @@ public class Retenciones {
      *         possible object is {@link String }
      * 
      */
-    public String getSello() {
+    public String getSello() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getSello
         return sello;
     }
 
@@ -540,7 +540,7 @@ public class Retenciones {
      *            allowed object is {@link String }
      * 
      */
-    public void setSello(String value) {
+    public void setSello(String value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setSello
         this.sello = value;
     }
 
@@ -551,7 +551,7 @@ public class Retenciones {
      *         possible object is {@link String }
      * 
      */
-    public String getNumCert() {
+    public String getNumCert() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getNumCert
         return numCert;
     }
 
@@ -562,7 +562,7 @@ public class Retenciones {
      *            allowed object is {@link String }
      * 
      */
-    public void setNumCert(String value) {
+    public void setNumCert(String value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setNumCert
         this.numCert = value;
     }
 
@@ -573,7 +573,7 @@ public class Retenciones {
      *         possible object is {@link String }
      * 
      */
-    public String getCert() {
+    public String getCert() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getCert
         return cert;
     }
 
@@ -584,7 +584,7 @@ public class Retenciones {
      *            allowed object is {@link String }
      * 
      */
-    public void setCert(String value) {
+    public void setCert(String value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setCert
         this.cert = value;
     }
 
@@ -595,7 +595,7 @@ public class Retenciones {
      *         possible object is {@link XMLGregorianCalendar }
      * 
      */
-    public XMLGregorianCalendar getFechaExp() {
+    public XMLGregorianCalendar getFechaExp() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getFechaExp
         return fechaExp;
     }
 
@@ -606,7 +606,7 @@ public class Retenciones {
      *            allowed object is {@link XMLGregorianCalendar }
      * 
      */
-    public void setFechaExp(XMLGregorianCalendar value) {
+    public void setFechaExp(XMLGregorianCalendar value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setFechaExp
         this.fechaExp = value;
     }
 
@@ -617,7 +617,7 @@ public class Retenciones {
      *         possible object is {@link String }
      * 
      */
-    public String getCveRetenc() {
+    public String getCveRetenc() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getCveRetenc
         return cveRetenc;
     }
 
@@ -628,7 +628,7 @@ public class Retenciones {
      *            allowed object is {@link String }
      * 
      */
-    public void setCveRetenc(String value) {
+    public void setCveRetenc(String value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setCveRetenc
         this.cveRetenc = value;
     }
 
@@ -639,7 +639,7 @@ public class Retenciones {
      *         possible object is {@link String }
      * 
      */
-    public String getDescRetenc() {
+    public String getDescRetenc() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getDescRetenc
         return descRetenc;
     }
 
@@ -650,7 +650,7 @@ public class Retenciones {
      *            allowed object is {@link String }
      * 
      */
-    public void setDescRetenc(String value) {
+    public void setDescRetenc(String value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setDescRetenc
         this.descRetenc = value;
     }
 
@@ -708,7 +708,7 @@ public class Retenciones {
          * 
          * 
          */
-        public List<Object> getAny() {
+        public List<Object> getAny() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getAny
             if (any == null) {
                 any = new ArrayList<Object>();
             }
@@ -771,7 +771,7 @@ public class Retenciones {
          * 
          * 
          */
-        public List<Object> getAny() {
+        public List<Object> getAny() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getAny
             if (any == null) {
                 any = new ArrayList<Object>();
             }
@@ -828,7 +828,7 @@ public class Retenciones {
          *         possible object is {@link String }
          * 
          */
-        public String getRFCEmisor() {
+        public String getRFCEmisor() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getRFCEmisor
             return rfcEmisor;
         }
 
@@ -839,7 +839,7 @@ public class Retenciones {
          *            allowed object is {@link String }
          * 
          */
-        public void setRFCEmisor(String value) {
+        public void setRFCEmisor(String value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setRFCEmisor
             this.rfcEmisor = value;
         }
 
@@ -850,7 +850,7 @@ public class Retenciones {
          *         possible object is {@link String }
          * 
          */
-        public String getNomDenRazSocE() {
+        public String getNomDenRazSocE() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getNomDenRazSocE
             return nomDenRazSocE;
         }
 
@@ -861,7 +861,7 @@ public class Retenciones {
          *            allowed object is {@link String }
          * 
          */
-        public void setNomDenRazSocE(String value) {
+        public void setNomDenRazSocE(String value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setNomDenRazSocE
             this.nomDenRazSocE = value;
         }
 
@@ -872,7 +872,7 @@ public class Retenciones {
          *         possible object is {@link String }
          * 
          */
-        public String getCURPE() {
+        public String getCURPE() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getCURPE
             return curpe;
         }
 
@@ -883,7 +883,7 @@ public class Retenciones {
          *            allowed object is {@link String }
          * 
          */
-        public void setCURPE(String value) {
+        public void setCURPE(String value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setCURPE
             this.curpe = value;
         }
 
@@ -947,7 +947,7 @@ public class Retenciones {
          * Gets the value of the mesIni property.
          * 
          */
-        public int getMesIni() {
+        public int getMesIni() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getMesIni
             return mesIni;
         }
 
@@ -955,7 +955,7 @@ public class Retenciones {
          * Sets the value of the mesIni property.
          * 
          */
-        public void setMesIni(int value) {
+        public void setMesIni(int value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setMesIni
             this.mesIni = value;
         }
 
@@ -963,7 +963,7 @@ public class Retenciones {
          * Gets the value of the mesFin property.
          * 
          */
-        public int getMesFin() {
+        public int getMesFin() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getMesFin
             return mesFin;
         }
 
@@ -971,7 +971,7 @@ public class Retenciones {
          * Sets the value of the mesFin property.
          * 
          */
-        public void setMesFin(int value) {
+        public void setMesFin(int value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setMesFin
             this.mesFin = value;
         }
 
@@ -979,7 +979,7 @@ public class Retenciones {
          * Gets the value of the ejerc property.
          * 
          */
-        public int getEjerc() {
+        public int getEjerc() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getEjerc
             return ejerc;
         }
 
@@ -987,7 +987,7 @@ public class Retenciones {
          * Sets the value of the ejerc property.
          * 
          */
-        public void setEjerc(int value) {
+        public void setEjerc(int value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setEjerc
             this.ejerc = value;
         }
 
@@ -1094,7 +1094,7 @@ public class Retenciones {
          *         possible object is {@link Retenciones.Receptor.Nacional }
          * 
          */
-        public Retenciones.Receptor.Nacional getNacional() {
+        public Retenciones.Receptor.Nacional getNacional() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getNacional
             return nacional;
         }
 
@@ -1105,7 +1105,7 @@ public class Retenciones {
          *            allowed object is {@link Retenciones.Receptor.Nacional }
          * 
          */
-        public void setNacional(Retenciones.Receptor.Nacional value) {
+        public void setNacional(Retenciones.Receptor.Nacional value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setNacional
             this.nacional = value;
         }
 
@@ -1116,7 +1116,7 @@ public class Retenciones {
          *         possible object is {@link Retenciones.Receptor.Extranjero }
          * 
          */
-        public Retenciones.Receptor.Extranjero getExtranjero() {
+        public Retenciones.Receptor.Extranjero getExtranjero() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getExtranjero
             return extranjero;
         }
 
@@ -1127,7 +1127,7 @@ public class Retenciones {
          *            allowed object is {@link Retenciones.Receptor.Extranjero }
          * 
          */
-        public void setExtranjero(Retenciones.Receptor.Extranjero value) {
+        public void setExtranjero(Retenciones.Receptor.Extranjero value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setExtranjero
             this.extranjero = value;
         }
 
@@ -1138,7 +1138,7 @@ public class Retenciones {
          *         possible object is {@link String }
          * 
          */
-        public String getNacionalidad() {
+        public String getNacionalidad() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getNacionalidad
             return nacionalidad;
         }
 
@@ -1149,7 +1149,7 @@ public class Retenciones {
          *            allowed object is {@link String }
          * 
          */
-        public void setNacionalidad(String value) {
+        public void setNacionalidad(String value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setNacionalidad
             this.nacionalidad = value;
         }
 
@@ -1206,7 +1206,7 @@ public class Retenciones {
              *         possible object is {@link String }
              * 
              */
-            public String getNumRegIdTrib() {
+            public String getNumRegIdTrib() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getNumRegIdTrib
                 return numRegIdTrib;
             }
 
@@ -1217,7 +1217,7 @@ public class Retenciones {
              *            allowed object is {@link String }
              * 
              */
-            public void setNumRegIdTrib(String value) {
+            public void setNumRegIdTrib(String value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setNumRegIdTrib
                 this.numRegIdTrib = value;
             }
 
@@ -1228,7 +1228,7 @@ public class Retenciones {
              *         possible object is {@link String }
              * 
              */
-            public String getNomDenRazSocR() {
+            public String getNomDenRazSocR() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getNomDenRazSocR
                 return nomDenRazSocR;
             }
 
@@ -1239,7 +1239,7 @@ public class Retenciones {
              *            allowed object is {@link String }
              * 
              */
-            public void setNomDenRazSocR(String value) {
+            public void setNomDenRazSocR(String value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setNomDenRazSocR
                 this.nomDenRazSocR = value;
             }
 
@@ -1298,7 +1298,7 @@ public class Retenciones {
              *         possible object is {@link String }
              * 
              */
-            public String getRFCRecep() {
+            public String getRFCRecep() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getRFCRecep
                 return rfcRecep;
             }
 
@@ -1309,7 +1309,7 @@ public class Retenciones {
              *            allowed object is {@link String }
              * 
              */
-            public void setRFCRecep(String value) {
+            public void setRFCRecep(String value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setRFCRecep
                 this.rfcRecep = value;
             }
 
@@ -1320,7 +1320,7 @@ public class Retenciones {
              *         possible object is {@link String }
              * 
              */
-            public String getNomDenRazSocR() {
+            public String getNomDenRazSocR() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getNomDenRazSocR
                 return nomDenRazSocR;
             }
 
@@ -1331,7 +1331,7 @@ public class Retenciones {
              *            allowed object is {@link String }
              * 
              */
-            public void setNomDenRazSocR(String value) {
+            public void setNomDenRazSocR(String value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setNomDenRazSocR
                 this.nomDenRazSocR = value;
             }
 
@@ -1342,7 +1342,7 @@ public class Retenciones {
              *         possible object is {@link String }
              * 
              */
-            public String getCURPR() {
+            public String getCURPR() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getCURPR
                 return curpr;
             }
 
@@ -1353,7 +1353,7 @@ public class Retenciones {
              *            allowed object is {@link String }
              * 
              */
-            public void setCURPR(String value) {
+            public void setCURPR(String value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setCURPR
                 this.curpr = value;
             }
 
@@ -1451,7 +1451,7 @@ public class Retenciones {
          * 
          * 
          */
-        public List<Retenciones.Totales.ImpRetenidos> getImpRetenidos() {
+        public List<Retenciones.Totales.ImpRetenidos> getImpRetenidos() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getImpRetenidos
             if (impRetenidos == null) {
                 impRetenidos = new ArrayList<Retenciones.Totales.ImpRetenidos>();
             }
@@ -1465,7 +1465,7 @@ public class Retenciones {
          *         possible object is {@link BigDecimal }
          * 
          */
-        public BigDecimal getMontoTotOperacion() {
+        public BigDecimal getMontoTotOperacion() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getMontoTotOperacion
             return montoTotOperacion;
         }
 
@@ -1476,7 +1476,7 @@ public class Retenciones {
          *            allowed object is {@link BigDecimal }
          * 
          */
-        public void setMontoTotOperacion(BigDecimal value) {
+        public void setMontoTotOperacion(BigDecimal value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setMontoTotOperacion
             this.montoTotOperacion = value;
         }
 
@@ -1487,7 +1487,7 @@ public class Retenciones {
          *         possible object is {@link BigDecimal }
          * 
          */
-        public BigDecimal getMontoTotGrav() {
+        public BigDecimal getMontoTotGrav() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getMontoTotGrav
             return montoTotGrav;
         }
 
@@ -1498,7 +1498,7 @@ public class Retenciones {
          *            allowed object is {@link BigDecimal }
          * 
          */
-        public void setMontoTotGrav(BigDecimal value) {
+        public void setMontoTotGrav(BigDecimal value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setMontoTotGrav
             this.montoTotGrav = value;
         }
 
@@ -1509,7 +1509,7 @@ public class Retenciones {
          *         possible object is {@link BigDecimal }
          * 
          */
-        public BigDecimal getMontoTotExent() {
+        public BigDecimal getMontoTotExent() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getMontoTotExent
             return montoTotExent;
         }
 
@@ -1520,7 +1520,7 @@ public class Retenciones {
          *            allowed object is {@link BigDecimal }
          * 
          */
-        public void setMontoTotExent(BigDecimal value) {
+        public void setMontoTotExent(BigDecimal value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setMontoTotExent
             this.montoTotExent = value;
         }
 
@@ -1531,7 +1531,7 @@ public class Retenciones {
          *         possible object is {@link BigDecimal }
          * 
          */
-        public BigDecimal getMontoTotRet() {
+        public BigDecimal getMontoTotRet() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getMontoTotRet
             return montoTotRet;
         }
 
@@ -1542,7 +1542,7 @@ public class Retenciones {
          *            allowed object is {@link BigDecimal }
          * 
          */
-        public void setMontoTotRet(BigDecimal value) {
+        public void setMontoTotRet(BigDecimal value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setMontoTotRet
             this.montoTotRet = value;
         }
 
@@ -1602,7 +1602,7 @@ public class Retenciones {
              *         possible object is {@link BigDecimal }
              * 
              */
-            public BigDecimal getBaseRet() {
+            public BigDecimal getBaseRet() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getBaseRet
                 return baseRet;
             }
 
@@ -1613,7 +1613,7 @@ public class Retenciones {
              *            allowed object is {@link BigDecimal }
              * 
              */
-            public void setBaseRet(BigDecimal value) {
+            public void setBaseRet(BigDecimal value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setBaseRet
                 this.baseRet = value;
             }
 
@@ -1624,7 +1624,7 @@ public class Retenciones {
              *         possible object is {@link String }
              * 
              */
-            public String getImpuesto() {
+            public String getImpuesto() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getImpuesto
                 return impuesto;
             }
 
@@ -1635,7 +1635,7 @@ public class Retenciones {
              *            allowed object is {@link String }
              * 
              */
-            public void setImpuesto(String value) {
+            public void setImpuesto(String value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setImpuesto
                 this.impuesto = value;
             }
 
@@ -1646,7 +1646,7 @@ public class Retenciones {
              *         possible object is {@link BigDecimal }
              * 
              */
-            public BigDecimal getMontoRet() {
+            public BigDecimal getMontoRet() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getMontoRet
                 return montoRet;
             }
 
@@ -1657,7 +1657,7 @@ public class Retenciones {
              *            allowed object is {@link BigDecimal }
              * 
              */
-            public void setMontoRet(BigDecimal value) {
+            public void setMontoRet(BigDecimal value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setMontoRet
                 this.montoRet = value;
             }
 
@@ -1668,7 +1668,7 @@ public class Retenciones {
              *         possible object is {@link String }
              * 
              */
-            public String getTipoPagoRet() {
+            public String getTipoPagoRet() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getTipoPagoRet
                 return tipoPagoRet;
             }
 
@@ -1679,7 +1679,7 @@ public class Retenciones {
              *            allowed object is {@link String }
              * 
              */
-            public void setTipoPagoRet(String value) {
+            public void setTipoPagoRet(String value) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setTipoPagoRet
                 this.tipoPagoRet = value;
             }
 

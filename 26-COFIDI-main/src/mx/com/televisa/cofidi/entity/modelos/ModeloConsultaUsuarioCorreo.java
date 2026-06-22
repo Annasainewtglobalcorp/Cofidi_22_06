@@ -36,7 +36,7 @@ public class ModeloConsultaUsuarioCorreo extends
         java.io.Serializable, SelectableDataModel<XxcofidiUsuarioCorreoTab> {
 
     // Variable autogenerada por la herramienta
-    private static final long   serialVersionUID = -4287823922201797696L;
+    private static final long   serialVersionUID = -4287823922201797696L; // DMAP Comment : Dead Code Detected - The Following Field has no reference serialVersionUID
     private static final Logger poLOGGER         = Logger.getLogger(
                                                          ModeloConsultaUsuarioCorreo
                                                          .class);
@@ -60,7 +60,7 @@ public class ModeloConsultaUsuarioCorreo extends
      */
     @SuppressWarnings("unchecked")
     @Override
-    public XxcofidiUsuarioCorreoTab getRowData(String tsIdUsuarioCorreo) {
+    public XxcofidiUsuarioCorreoTab getRowData(String tsIdUsuarioCorreo) { // DMAP Comment : Dead Code Detected - The Following Method has no reference getRowData
         poLOGGER.info("idInstancia: " + tsIdUsuarioCorreo);
         Integer liIdUsuarioCorreo = Integer.parseInt(tsIdUsuarioCorreo);
         List<XxcofidiUsuarioCorreoTab> laListaPermisos =
@@ -87,7 +87,7 @@ public class ModeloConsultaUsuarioCorreo extends
      * @return Identificador
      */
     @Override
-    public Object getRowKey(XxcofidiUsuarioCorreoTab loUsuarioCorreo) {
+    public Object getRowKey(XxcofidiUsuarioCorreoTab loUsuarioCorreo) { // DMAP Comment : Dead Code Detected - The Following Method has no reference getRowKey
         return loUsuarioCorreo.getIdUsuarioCorreoPk();
     }
 

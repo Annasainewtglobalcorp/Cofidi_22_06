@@ -1,3 +1,4 @@
+ /* This application remediation was done for embedded Oracle SQL to make it compatible with PostgreSQL with Newt DMAP Version: v2026.05.0.2_v8.6.0.9 on Date: 22-Jun-2026 */
 package mx.com.televisa.cofidi.entity;
 
 // Generated Jul 26, 2017 11:27:14 AM by Hibernate Tools 3.4.0.CR1
@@ -25,6 +26,16 @@ import mx.com.televisa.cofidi.utilities.Constantes;
  */
 @Entity
 @Table(name = "XXCOFIDI_CFDI_PAGO_TAB", schema = Constantes.lsSCHEMA)
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier18
+DMAP ConvertedQuery - SELECT p FROM   XxcofidiCfdiPagoTab       p WHERE  p.xxcofidiFacturaTab      =?
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier17
+DMAP ConvertedQuery - SELECT p FROM   XxcofidiCfdiPagoTab       p WHERE  p.xxcofidiFacturaTab      =?
+**/
+
 @NamedQueries({
     @NamedQuery(
             name = "selPagosByFactura",
@@ -34,8 +45,12 @@ import mx.com.televisa.cofidi.utilities.Constantes;
 })
 public class XxcofidiCfdiPagoTab implements java.io.Serializable {
 
-    private static final long serialVersionUID = -3132155989352547568L;
+    private static final long serialVersionUID = -3132155989352547568L; // DMAP Comment : Dead Code Detected - The Following Field has no reference serialVersionUID
 
+/**
+DMAP TAG:  Annotation Converted 
+DMAP ConvertedQuery : @Column(precision = 22, scale = 3)
+**/
     private BigDecimal idCfdiPagoPk;
     private XxcofidiFacturaTab xxcofidiFacturaTab;
     private String uuid;
@@ -55,103 +70,103 @@ public class XxcofidiCfdiPagoTab implements java.io.Serializable {
     @Column(name = "ID_CFDI_PAGO_PK", unique = true, precision = 22, scale = 0)
     @GeneratedValue(generator = "cfdi_cfdi_pago_sequence")
     @SequenceGenerator(name = "cfdi_cfdi_pago_sequence", sequenceName = "XXCOFIDI_CFDI_PAGO_SQ", allocationSize = 1)
-    public BigDecimal getIdCfdiPagoPk() {
+    public BigDecimal getIdCfdiPagoPk() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getIdCfdiPagoPk
         return this.idCfdiPagoPk;
     }
 
-    public void setIdCfdiPagoPk(BigDecimal idCfdiPagoPk) {
+    public void setIdCfdiPagoPk(BigDecimal idCfdiPagoPk) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setIdCfdiPagoPk
         this.idCfdiPagoPk = idCfdiPagoPk;
     }
 
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "ID_FACTURA_FK", nullable = false)
     @NotNull
-    public XxcofidiFacturaTab getXxcofidiFacturaTab() {
+    public XxcofidiFacturaTab getXxcofidiFacturaTab() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getXxcofidiFacturaTab
         return this.xxcofidiFacturaTab;
     }
 
-    public void setXxcofidiFacturaTab(XxcofidiFacturaTab xxcofidiFacturaTab) {
+    public void setXxcofidiFacturaTab(XxcofidiFacturaTab xxcofidiFacturaTab) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setXxcofidiFacturaTab
         this.xxcofidiFacturaTab = xxcofidiFacturaTab;
     }
 
     @Column(name = "UUID", nullable = false, length = 40)
     @NotNull
     @Size(max = 40)
-    public String getUuid() {
+    public String getUuid() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getUuid
         return this.uuid;
     }
 
-    public void setUuid(String uuid) {
+    public void setUuid(String uuid) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setUuid
         this.uuid = uuid;
     }
 
     @Column(name = "IMPORTE_PAGADO", length = 20)
     @Size(max = 20)
-    public String getImportePagado() {
+    public String getImportePagado() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getImportePagado
         return this.importePagado;
     }
 
-    public void setImportePagado(String importePagado) {
+    public void setImportePagado(String importePagado) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setImportePagado
         this.importePagado = importePagado;
     }
 
     @Column(name = "IMPORTE_SALDO_ANT", length = 20)
     @Size(max = 20)
-    public String getImporteSaldoAnt() {
+    public String getImporteSaldoAnt() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getImporteSaldoAnt
         return this.importeSaldoAnt;
     }
 
-    public void setImporteSaldoAnt(String importeSaldoAnt) {
+    public void setImporteSaldoAnt(String importeSaldoAnt) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setImporteSaldoAnt
         this.importeSaldoAnt = importeSaldoAnt;
     }
 
     @Column(name = "IMPORTE_SALDO_INSOLUTO", length = 20)
     @Size(max = 20)
-    public String getImporteSaldoInsoluto() {
+    public String getImporteSaldoInsoluto() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getImporteSaldoInsoluto
         return this.importeSaldoInsoluto;
     }
 
-    public void setImporteSaldoInsoluto(String importeSaldoInsoluto) {
+    public void setImporteSaldoInsoluto(String importeSaldoInsoluto) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setImporteSaldoInsoluto
         this.importeSaldoInsoluto = importeSaldoInsoluto;
     }
 
     @Column(name = "MONEDA_DR", length = 20)
     @Size(max = 20)
-    public String getMonedaDr() {
+    public String getMonedaDr() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getMonedaDr
         return this.monedaDr;
     }
 
-    public void setMonedaDr(String monedaDr) {
+    public void setMonedaDr(String monedaDr) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setMonedaDr
         this.monedaDr = monedaDr;
     }
 
     @Column(name = "NUM_PARCIALIDAD", length = 20)
     @Size(max = 20)
-    public String getNumParcialidad() {
+    public String getNumParcialidad() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getNumParcialidad
         return this.numParcialidad;
     }
 
-    public void setNumParcialidad(String numParcialidad) {
+    public void setNumParcialidad(String numParcialidad) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setNumParcialidad
         this.numParcialidad = numParcialidad;
     }
 
     @Column(name = "TIPO_CAMBIO_DR", length = 20)
     @Size(max = 20)
-    public String getTipoCambioDr() {
+    public String getTipoCambioDr() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getTipoCambioDr
         return this.tipoCambioDr;
     }
 
-    public void setTipoCambioDr(String tipoCambioDr) {
+    public void setTipoCambioDr(String tipoCambioDr) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setTipoCambioDr
         this.tipoCambioDr = tipoCambioDr;
     }
 
     @Column(name = "METODO_PAGO_DR", length = 20)
     @Size(max = 20)
-    public String getMetodoPagoDr() {
+    public String getMetodoPagoDr() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getMetodoPagoDr
         return this.metodoPagoDr;
     }
 
-    public void setMetodoPagoDr(String metodoPagoDr) {
+    public void setMetodoPagoDr(String metodoPagoDr) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setMetodoPagoDr
         this.metodoPagoDr = metodoPagoDr;
     }
 

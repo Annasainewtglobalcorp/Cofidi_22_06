@@ -37,7 +37,7 @@ import org.jboss.seam.annotations.Scope;
 @Scope(ScopeType.APPLICATION)
 public class GenerarQr {
 
-    public void generarQr() {
+    public void generarQr() { // DMAP Comment : Dead Code Detected - The Following Method has no reference generarQr
     }
 
     /**
@@ -47,7 +47,7 @@ public class GenerarQr {
      * @param toReporte
      * @return codigoQr
      * */
-    public static InputStream generaCodigoQr33(ReporteGenericoDTO toReporte) {
+    public static InputStream generaCodigoQr33(ReporteGenericoDTO toReporte) { // DMAP Comment : Dead Code Detected - The Following Method has no reference generaCodigoQr33
 
         StringBuilder loSB;
         loSB = new StringBuilder(

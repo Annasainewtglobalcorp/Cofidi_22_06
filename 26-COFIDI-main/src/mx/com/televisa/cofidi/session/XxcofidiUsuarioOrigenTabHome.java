@@ -41,7 +41,7 @@ public class XxcofidiUsuarioOrigenTabHome extends
         EntityHome<XxcofidiUsuarioOrigenTab> {
 
     // Variable autogenerada por la herramienta
-    private static final long serialVersionUID = 4213565775542828760L;
+    private static final long serialVersionUID = 4213565775542828760L; // DMAP Comment : Dead Code Detected - The Following Field has no reference serialVersionUID
 
     // Metodo autogenerado por la herramienta
     @In(create = true)
@@ -51,25 +51,25 @@ public class XxcofidiUsuarioOrigenTabHome extends
     XxcofidiUsuarioTabHome xxcofidiUsuarioTabHome;
 
     // Metodo autogenerado por la herramienta
-    public void setXxcofidiUsuarioOrigenTabIdUsuarioOrigenPk(BigDecimal id) {
+    public void setXxcofidiUsuarioOrigenTabIdUsuarioOrigenPk(BigDecimal id) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setXxcofidiUsuarioOrigenTabIdUsuarioOrigenPk
         setId(id);
     }
 
     // Metodo autogenerado por la herramienta
-    public BigDecimal getXxcofidiUsuarioOrigenTabIdUsuarioOrigenPk() {
+    public BigDecimal getXxcofidiUsuarioOrigenTabIdUsuarioOrigenPk() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getXxcofidiUsuarioOrigenTabIdUsuarioOrigenPk
         return (BigDecimal) getId();
     }
 
     // Metodo autogenerado por la herramienta
     @Override
-    protected XxcofidiUsuarioOrigenTab createInstance() {
+    protected XxcofidiUsuarioOrigenTab createInstance() { // DMAP Comment : Dead Code Detected - The Following Method has no reference createInstance
         XxcofidiUsuarioOrigenTab xxcofidiUsuarioOrigenTab = 
                 new XxcofidiUsuarioOrigenTab();
         return xxcofidiUsuarioOrigenTab;
     }
 
     // Metodo autogenerado por la herramienta
-    public void load() {
+    public void load() { // DMAP Comment : Dead Code Detected - The Following Method has no reference load
         if (isIdDefined()) {
             wire();
         }
@@ -91,7 +91,7 @@ public class XxcofidiUsuarioOrigenTabHome extends
     }
 
     // Metodo autogenerado por la herramienta
-    public boolean isWired() {
+    public boolean isWired() { // DMAP Comment : Dead Code Detected - The Following Method has no reference isWired
         if (getInstance().getXxcofidiOrigenCtTab() == null)
             return false;
         if (getInstance().getXxcofidiUsuarioTab() == null)
@@ -106,7 +106,7 @@ public class XxcofidiUsuarioOrigenTabHome extends
 
     // Metodo autogenerado por la herramienta
     @Override
-    protected void initDefaultMessages() {
+    protected void initDefaultMessages() { // DMAP Comment : Dead Code Detected - The Following Method has no reference initDefaultMessages
         Expressions loExpressions = new Expressions();
         if (this.getCreatedMessage() == null) {
             this.setCreatedMessage(loExpressions

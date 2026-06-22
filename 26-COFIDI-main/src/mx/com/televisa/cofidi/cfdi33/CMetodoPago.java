@@ -33,15 +33,15 @@ import javax.xml.bind.annotation.XmlType;
 @XmlEnum
 public enum CMetodoPago {
 
-    PUE,
-    PIP,
-    PPD;
+    PUE, // DMAP Comment : Dead Code Detected - The Following Field has no reference PUE
+    PIP, // DMAP Comment : Dead Code Detected - The Following Field has no reference PIP
+    PPD; // DMAP Comment : Dead Code Detected - The Following Field has no reference PPD
 
-    public String value() {
+    public String value() { // DMAP Comment : Dead Code Detected - The Following Method has no reference value
         return name();
     }
 
-    public static CMetodoPago fromValue(String v) {
+    public static CMetodoPago fromValue(String v) { // DMAP Comment : Dead Code Detected - The Following Method has no reference fromValue
         return valueOf(v);
     }
 

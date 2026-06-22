@@ -45,9 +45,13 @@ import mx.com.televisa.cofidi.utilities.Constantes;
 public class XxcofidiSeriesEmpresaTab implements java.io.Serializable {
 
     // Variable autogenerada por la herramienta
-    private static final long    serialVersionUID = -7845318276543068227L;
+    private static final long    serialVersionUID = -7845318276543068227L; // DMAP Comment : Dead Code Detected - The Following Field has no reference serialVersionUID
 
     // Variable autogenerada por la herramienta
+/**
+DMAP TAG:  Annotation Converted 
+DMAP ConvertedQuery : @Column(precision = 22, scale = 3)
+**/
     private BigDecimal           idSeriesEmpresaPk;
     // Variable autogenerada por la herramienta
     private XxcofidiEmpresaCtTab xxcofidiEmpresaCtTab;
@@ -63,12 +67,12 @@ public class XxcofidiSeriesEmpresaTab implements java.io.Serializable {
     @Column(name = "ID_SERIES_EMPRESA_PK", unique = true, precision = 22, scale = 0)
     @GeneratedValue(generator = "series_empresa_sequence")
     @SequenceGenerator(name = "series_empresa_sequence", sequenceName = "XXCOFIDI_SERIES_EMPRESA_SQ", allocationSize = 1)
-    public BigDecimal getIdSeriesEmpresaPk() {
+    public BigDecimal getIdSeriesEmpresaPk() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getIdSeriesEmpresaPk
         return this.idSeriesEmpresaPk;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setIdSeriesEmpresaPk(BigDecimal idSeriesEmpresaPk) {
+    public void setIdSeriesEmpresaPk(BigDecimal idSeriesEmpresaPk) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setIdSeriesEmpresaPk
         this.idSeriesEmpresaPk = idSeriesEmpresaPk;
     }
 
@@ -76,12 +80,12 @@ public class XxcofidiSeriesEmpresaTab implements java.io.Serializable {
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "ID_EMPRESA_FK", nullable = false)
     @NotNull
-    public XxcofidiEmpresaCtTab getXxcofidiEmpresaCtTab() {
+    public XxcofidiEmpresaCtTab getXxcofidiEmpresaCtTab() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getXxcofidiEmpresaCtTab
         return this.xxcofidiEmpresaCtTab;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setXxcofidiEmpresaCtTab(
+    public void setXxcofidiEmpresaCtTab( // DMAP Comment : Dead Code Detected - The Following Method has no reference setXxcofidiEmpresaCtTab
             XxcofidiEmpresaCtTab xxcofidiEmpresaCtTab) {
         this.xxcofidiEmpresaCtTab = xxcofidiEmpresaCtTab;
     }
@@ -90,12 +94,12 @@ public class XxcofidiSeriesEmpresaTab implements java.io.Serializable {
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "ID_SERIE_FK", nullable = false)
     @NotNull
-    public XxcofidiSerieCtTab getXxcofidiSerieCtTab() {
+    public XxcofidiSerieCtTab getXxcofidiSerieCtTab() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getXxcofidiSerieCtTab
         return this.xxcofidiSerieCtTab;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setXxcofidiSerieCtTab(XxcofidiSerieCtTab xxcofidiSerieCtTab) {
+    public void setXxcofidiSerieCtTab(XxcofidiSerieCtTab xxcofidiSerieCtTab) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setXxcofidiSerieCtTab
         this.xxcofidiSerieCtTab = xxcofidiSerieCtTab;
     }
 

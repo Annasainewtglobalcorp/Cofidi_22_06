@@ -49,7 +49,7 @@ import org.jboss.seam.framework.EntityHome;
 public class XxcofidiSerieCtTabHome extends EntityHome<XxcofidiSerieCtTab> {
 
     // Variable autogenerada por la herramienta
-    private static final long   serialVersionUID      = 5037792256488872355L;
+    private static final long   serialVersionUID      = 5037792256488872355L; // DMAP Comment : Dead Code Detected - The Following Field has no reference serialVersionUID
     private ModeloConsultaSerie poModeloConsultaSerie = null;
     private String              psSerie;
 
@@ -61,12 +61,12 @@ public class XxcofidiSerieCtTabHome extends EntityHome<XxcofidiSerieCtTab> {
     private EntityManager       poEntityManager;
 
     // Metodo autogenerado por la herramienta
-    public void setXxcofidiSerieCtTabIdSeriePk(BigDecimal id) {
+    public void setXxcofidiSerieCtTabIdSeriePk(BigDecimal id) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setXxcofidiSerieCtTabIdSeriePk
         setId(id);
     }
 
     // Metodo autogenerado por la herramienta
-    public BigDecimal getXxcofidiSerieCtTabIdSeriePk() {
+    public BigDecimal getXxcofidiSerieCtTabIdSeriePk() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getXxcofidiSerieCtTabIdSeriePk
         return (BigDecimal) getId();
     }
 
@@ -78,7 +78,7 @@ public class XxcofidiSerieCtTabHome extends EntityHome<XxcofidiSerieCtTab> {
     }
 
     // Metodo autogenerado por la herramienta
-    public void load() {
+    public void load() { // DMAP Comment : Dead Code Detected - The Following Method has no reference load
         if (isIdDefined()) {
             wire();
         }
@@ -95,7 +95,7 @@ public class XxcofidiSerieCtTabHome extends EntityHome<XxcofidiSerieCtTab> {
     }
 
     // Metodo autogenerado por la herramienta
-    public boolean isWired() {
+    public boolean isWired() { // DMAP Comment : Dead Code Detected - The Following Method has no reference isWired
         if (getInstance().getXxcofidiEstadoCtTab() == null)
             return false;
         return true;
@@ -129,7 +129,7 @@ public class XxcofidiSerieCtTabHome extends EntityHome<XxcofidiSerieCtTab> {
 
     // Metodo autogenerado por la herramienta
     @Override
-    protected void initDefaultMessages() {
+    protected void initDefaultMessages() { // DMAP Comment : Dead Code Detected - The Following Method has no reference initDefaultMessages
         Expressions loExpressions = new Expressions();
         if (this.getCreatedMessage() == null) {
             this.setCreatedMessage(loExpressions
@@ -159,7 +159,7 @@ public class XxcofidiSerieCtTabHome extends EntityHome<XxcofidiSerieCtTab> {
      * @return
      *         ModeloConsultaOrigen
      */
-    public ModeloConsultaSerie getModeloConsSerie() {
+    public ModeloConsultaSerie getModeloConsSerie() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getModeloConsSerie
         return poModeloConsultaSerie;
     }
 
@@ -178,7 +178,7 @@ public class XxcofidiSerieCtTabHome extends EntityHome<XxcofidiSerieCtTab> {
      * 
      * @param serie
      */
-    public void setSerie(String serie) {
+    public void setSerie(String serie) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setSerie
         this.psSerie = serie;
     }
 
@@ -231,7 +231,7 @@ public class XxcofidiSerieCtTabHome extends EntityHome<XxcofidiSerieCtTab> {
      * 
      * @return Cadena con el nombre de la página para recargarla
      */
-    public String altaSerie() {
+    public String altaSerie() { // DMAP Comment : Dead Code Detected - The Following Method has no reference altaSerie
         info("altaSerie: " + getInstance().getSerie());
         getInstance().setXxcofidiEstadoCtTab(Constantes.loSTS_ACTIVO_OBJ);
 
@@ -267,7 +267,7 @@ public class XxcofidiSerieCtTabHome extends EntityHome<XxcofidiSerieCtTab> {
      * 
      * @return Cadena vacía
      */
-    public String eliminarSerie(XxcofidiSerieCtTab toSerie) {
+    public String eliminarSerie(XxcofidiSerieCtTab toSerie) { // DMAP Comment : Dead Code Detected - The Following Method has no reference eliminarSerie
         info("eliminarSerie: " + toSerie.getIdSeriePk());
         toSerie.setXxcofidiEstadoCtTab(Constantes.loSTS_BAJA_OBJ);
 

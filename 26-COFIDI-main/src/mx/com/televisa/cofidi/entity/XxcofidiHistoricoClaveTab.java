@@ -1,3 +1,4 @@
+ /* This application remediation was done for embedded Oracle SQL to make it compatible with PostgreSQL with Newt DMAP Version: v2026.05.0.2_v8.6.0.9 on Date: 22-Jun-2026 */
 /*
  * Project: COFIDI
  * 
@@ -48,6 +49,36 @@ import mx.com.televisa.cofidi.utilities.Constantes;
  */
 @Entity
 @Table(name = "XXCOFIDI_HISTORICO_CLAVE_TAB", schema = Constantes.lsSCHEMA)
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier140
+DMAP ConvertedQuery - select hc1 from XxcofidiHistoricoClaveTab hc1 where hc1.fecMovimiento = ( select max (hc2.fecMovimiento) from XxcofidiHistoricoClaveTab hc2 where hc2.xxcofidiUsuarioTab=hc1.xxcofidiUsuarioTab)
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier139
+DMAP ConvertedQuery - select hc1 from XxcofidiHistoricoClaveTab hc1 where hc1.fecMovimiento = ( select max (hc2.fecMovimiento) from XxcofidiHistoricoClaveTab hc2 where hc2.xxcofidiUsuarioTab=hc1.xxcofidiUsuarioTab)
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier138
+DMAP ConvertedQuery - select hc1 from XxcofidiHistoricoClaveTab hc1 where hc1.fecMovimiento = ( select max (hc2.fecMovimiento) from XxcofidiHistoricoClaveTab hc2 where hc2.xxcofidiUsuarioTab=hc1.xxcofidiUsuarioTab) and hc1.fecMovimiento <=:fecha
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier137
+DMAP ConvertedQuery - select hc1 from XxcofidiHistoricoClaveTab hc1 where hc1.fecMovimiento = ( select max (hc2.fecMovimiento) from XxcofidiHistoricoClaveTab hc2 where hc2.xxcofidiUsuarioTab=hc1.xxcofidiUsuarioTab) and hc1.fecMovimiento <=:fecha
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier136
+DMAP ConvertedQuery - select h from XxcofidiHistoricoClaveTab h where h.xxcofidiUsuarioTab=? order by h.fecMovimiento desc
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier135
+DMAP ConvertedQuery - select h from XxcofidiHistoricoClaveTab h where h.xxcofidiUsuarioTab=? order by h.fecMovimiento desc
+**/
+
 @NamedQueries({
         @NamedQuery(name = "selHistoricoClavesUsuario", query = "select h from XxcofidiHistoricoClaveTab h where h.xxcofidiUsuarioTab=? order by h.fecMovimiento desc"),
         @NamedQuery(name = "selHistoricoClaveByUltimaFecha", query = "select hc1 from XxcofidiHistoricoClaveTab hc1 where hc1.fecMovimiento = ( select max (hc2.fecMovimiento) from XxcofidiHistoricoClaveTab hc2 where hc2.xxcofidiUsuarioTab=hc1.xxcofidiUsuarioTab)"),
@@ -56,9 +87,13 @@ import mx.com.televisa.cofidi.utilities.Constantes;
 public class XxcofidiHistoricoClaveTab implements java.io.Serializable {
 
     // Variable autogenerada por la herramienta
-    private static final long  serialVersionUID = -2470378836052823417L;
+    private static final long  serialVersionUID = -2470378836052823417L; // DMAP Comment : Dead Code Detected - The Following Field has no reference serialVersionUID
 
     // Variable autogenerada por la herramienta
+/**
+DMAP TAG:  Annotation Converted 
+DMAP ConvertedQuery : @Column(precision = 22, scale = 3)
+**/
     private BigDecimal         idHistoricoClavePk;
     // Variable autogenerada por la herramienta
     private XxcofidiUsuarioTab xxcofidiUsuarioTab;
@@ -76,12 +111,12 @@ public class XxcofidiHistoricoClaveTab implements java.io.Serializable {
     @Column(name = "ID_HISTORICO_CLAVE_PK", unique = true, precision = 22, scale = 0)
     @GeneratedValue(generator = "historico_clave_sequence")
     @SequenceGenerator(name = "historico_clave_sequence", sequenceName = "XXCOFIDI_HISTORICO_CLAVE_SQ", allocationSize = 1)
-    public BigDecimal getIdHistoricoClavePk() {
+    public BigDecimal getIdHistoricoClavePk() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getIdHistoricoClavePk
         return this.idHistoricoClavePk;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setIdHistoricoClavePk(BigDecimal idHistoricoClavePk) {
+    public void setIdHistoricoClavePk(BigDecimal idHistoricoClavePk) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setIdHistoricoClavePk
         this.idHistoricoClavePk = idHistoricoClavePk;
     }
 
@@ -89,12 +124,12 @@ public class XxcofidiHistoricoClaveTab implements java.io.Serializable {
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "ID_USUARIO_FK", nullable = false)
     @NotNull
-    public XxcofidiUsuarioTab getXxcofidiUsuarioTab() {
+    public XxcofidiUsuarioTab getXxcofidiUsuarioTab() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getXxcofidiUsuarioTab
         return this.xxcofidiUsuarioTab;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setXxcofidiUsuarioTab(XxcofidiUsuarioTab xxcofidiUsuarioTab) {
+    public void setXxcofidiUsuarioTab(XxcofidiUsuarioTab xxcofidiUsuarioTab) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setXxcofidiUsuarioTab
         this.xxcofidiUsuarioTab = xxcofidiUsuarioTab;
     }
 
@@ -102,12 +137,12 @@ public class XxcofidiHistoricoClaveTab implements java.io.Serializable {
     @Column(name = "CVE_USUARIO", nullable = false, length = 50)
     @NotNull
     @Size(max = 50)
-    public String getCveUsuario() {
+    public String getCveUsuario() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getCveUsuario
         return this.cveUsuario;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setCveUsuario(String cveUsuario) {
+    public void setCveUsuario(String cveUsuario) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setCveUsuario
         this.cveUsuario = cveUsuario;
     }
 
@@ -115,12 +150,12 @@ public class XxcofidiHistoricoClaveTab implements java.io.Serializable {
     @Temporal(TemporalType.TIMESTAMP)
     @Column(name = "FEC_MOVIMIENTO", nullable = false)
     @NotNull
-    public Date getFecMovimiento() {
+    public Date getFecMovimiento() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getFecMovimiento
         return this.fecMovimiento;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setFecMovimiento(Date fecMovimiento) {
+    public void setFecMovimiento(Date fecMovimiento) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setFecMovimiento
         this.fecMovimiento = fecMovimiento;
     }
 

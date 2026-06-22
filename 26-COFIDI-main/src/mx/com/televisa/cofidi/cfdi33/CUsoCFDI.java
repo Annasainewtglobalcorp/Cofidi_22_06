@@ -54,49 +54,49 @@ import javax.xml.bind.annotation.XmlType;
 public enum CUsoCFDI {
 
     @XmlEnumValue("G01")
-    G_01("G01"),
+    G_01("G01"), // DMAP Comment : Dead Code Detected - The Following Field has no reference G_01
     @XmlEnumValue("G02")
-    G_02("G02"),
+    G_02("G02"), // DMAP Comment : Dead Code Detected - The Following Field has no reference G_02
     @XmlEnumValue("G03")
-    G_03("G03"),
+    G_03("G03"), // DMAP Comment : Dead Code Detected - The Following Field has no reference G_03
     @XmlEnumValue("I01")
-    I_01("I01"),
+    I_01("I01"), // DMAP Comment : Dead Code Detected - The Following Field has no reference I_01
     @XmlEnumValue("I02")
-    I_02("I02"),
+    I_02("I02"), // DMAP Comment : Dead Code Detected - The Following Field has no reference I_02
     @XmlEnumValue("I03")
-    I_03("I03"),
+    I_03("I03"), // DMAP Comment : Dead Code Detected - The Following Field has no reference I_03
     @XmlEnumValue("I04")
-    I_04("I04"),
+    I_04("I04"), // DMAP Comment : Dead Code Detected - The Following Field has no reference I_04
     @XmlEnumValue("I05")
-    I_05("I05"),
+    I_05("I05"), // DMAP Comment : Dead Code Detected - The Following Field has no reference I_05
     @XmlEnumValue("I06")
-    I_06("I06"),
+    I_06("I06"), // DMAP Comment : Dead Code Detected - The Following Field has no reference I_06
     @XmlEnumValue("I07")
-    I_07("I07"),
+    I_07("I07"), // DMAP Comment : Dead Code Detected - The Following Field has no reference I_07
     @XmlEnumValue("I08")
-    I_08("I08"),
+    I_08("I08"), // DMAP Comment : Dead Code Detected - The Following Field has no reference I_08
     @XmlEnumValue("D01")
-    D_01("D01"),
+    D_01("D01"), // DMAP Comment : Dead Code Detected - The Following Field has no reference D_01
     @XmlEnumValue("D02")
-    D_02("D02"),
+    D_02("D02"), // DMAP Comment : Dead Code Detected - The Following Field has no reference D_02
     @XmlEnumValue("D03")
-    D_03("D03"),
+    D_03("D03"), // DMAP Comment : Dead Code Detected - The Following Field has no reference D_03
     @XmlEnumValue("D04")
-    D_04("D04"),
+    D_04("D04"), // DMAP Comment : Dead Code Detected - The Following Field has no reference D_04
     @XmlEnumValue("D05")
-    D_05("D05"),
+    D_05("D05"), // DMAP Comment : Dead Code Detected - The Following Field has no reference D_05
     @XmlEnumValue("D06")
-    D_06("D06"),
+    D_06("D06"), // DMAP Comment : Dead Code Detected - The Following Field has no reference D_06
     @XmlEnumValue("D07")
-    D_07("D07"),
+    D_07("D07"), // DMAP Comment : Dead Code Detected - The Following Field has no reference D_07
     @XmlEnumValue("D08")
-    D_08("D08"),
+    D_08("D08"), // DMAP Comment : Dead Code Detected - The Following Field has no reference D_08
     @XmlEnumValue("D09")
-    D_09("D09"),
+    D_09("D09"), // DMAP Comment : Dead Code Detected - The Following Field has no reference D_09
     @XmlEnumValue("D10")
-    D_10("D10"),
+    D_10("D10"), // DMAP Comment : Dead Code Detected - The Following Field has no reference D_10
     @XmlEnumValue("P01")
-    P_01("P01");
+    P_01("P01"); // DMAP Comment : Dead Code Detected - The Following Field has no reference P_01
     private final String value;
 
     CUsoCFDI(String v) {
@@ -107,7 +107,7 @@ public enum CUsoCFDI {
         return value;
     }
 
-    public static CUsoCFDI fromValue(String v) {
+    public static CUsoCFDI fromValue(String v) { // DMAP Comment : Dead Code Detected - The Following Method has no reference fromValue
         for (CUsoCFDI c: CUsoCFDI.values()) {
             if (c.value.equals(v)) {
                 return c;

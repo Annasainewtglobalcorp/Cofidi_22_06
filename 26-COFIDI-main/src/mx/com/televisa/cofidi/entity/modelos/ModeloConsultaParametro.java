@@ -37,7 +37,7 @@ public class ModeloConsultaParametro extends
         SelectableDataModel<XxcofidiParametroCtTab> {
 
     // Variable autogenerada por la herramienta
-    private static final long   serialVersionUID = -4287823922201797696L;
+    private static final long   serialVersionUID = -4287823922201797696L; // DMAP Comment : Dead Code Detected - The Following Field has no reference serialVersionUID
     private static final Logger poLOGGER         = Logger.getLogger(
                                                          ModeloConsultaParametro
                                                          .class);
@@ -61,7 +61,7 @@ public class ModeloConsultaParametro extends
      */
     @SuppressWarnings("unchecked")
     @Override
-    public XxcofidiParametroCtTab getRowData(String tsIdParametro) {
+    public XxcofidiParametroCtTab getRowData(String tsIdParametro) { // DMAP Comment : Dead Code Detected - The Following Method has no reference getRowData
         poLOGGER.info("idInstancia: " + tsIdParametro);
         Integer liIdParametro = Integer.parseInt(tsIdParametro);
         List<XxcofidiParametroCtTab> laListaPermisos =
@@ -87,7 +87,7 @@ public class ModeloConsultaParametro extends
      * @return Identificador
      */
     @Override
-    public Object getRowKey(XxcofidiParametroCtTab toParametro) {
+    public Object getRowKey(XxcofidiParametroCtTab toParametro) { // DMAP Comment : Dead Code Detected - The Following Method has no reference getRowKey
         return toParametro.getIdParametroPk();
     }
 

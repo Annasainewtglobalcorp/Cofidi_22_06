@@ -45,7 +45,7 @@ import org.jboss.seam.framework.EntityHome;
 public class XxcofidiPacCtTabHome extends EntityHome<XxcofidiPacCtTab> {
 
     // Variable autogenerada por la herramienta
-    private static final long serialVersionUID    = 914357310249749449L;
+    private static final long serialVersionUID    = 914357310249749449L; // DMAP Comment : Dead Code Detected - The Following Field has no reference serialVersionUID
     private ModeloConsultaPAC poModeloConsultaPAC = null;
     private String            psPac;
 
@@ -57,12 +57,12 @@ public class XxcofidiPacCtTabHome extends EntityHome<XxcofidiPacCtTab> {
     private EntityManager     poEntityManager;
 
     // Metodo autogenerado por la herramienta
-    public void setXxcofidiPacCtTabIdPacPk(BigDecimal id) {
+    public void setXxcofidiPacCtTabIdPacPk(BigDecimal id) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setXxcofidiPacCtTabIdPacPk
         setId(id);
     }
 
     // Metodo autogenerado por la herramienta
-    public BigDecimal getXxcofidiPacCtTabIdPacPk() {
+    public BigDecimal getXxcofidiPacCtTabIdPacPk() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getXxcofidiPacCtTabIdPacPk
         return (BigDecimal) getId();
     }
 
@@ -74,7 +74,7 @@ public class XxcofidiPacCtTabHome extends EntityHome<XxcofidiPacCtTab> {
     }
 
     // Metodo autogenerado por la herramienta
-    public void load() {
+    public void load() { // DMAP Comment : Dead Code Detected - The Following Method has no reference load
         if (isIdDefined()) {
             wire();
         }
@@ -91,7 +91,7 @@ public class XxcofidiPacCtTabHome extends EntityHome<XxcofidiPacCtTab> {
     }
 
     // Metodo autogenerado por la herramienta
-    public boolean isWired() {
+    public boolean isWired() { // DMAP Comment : Dead Code Detected - The Following Method has no reference isWired
         return true;
     }
 
@@ -102,7 +102,7 @@ public class XxcofidiPacCtTabHome extends EntityHome<XxcofidiPacCtTab> {
 
     // Metodo autogenerado por la herramienta
     @Override
-    protected void initDefaultMessages() {
+    protected void initDefaultMessages() { // DMAP Comment : Dead Code Detected - The Following Method has no reference initDefaultMessages
         Expressions loExpressions = new Expressions();
         if (this.getCreatedMessage() == null) {
             this.setCreatedMessage(loExpressions
@@ -129,7 +129,7 @@ public class XxcofidiPacCtTabHome extends EntityHome<XxcofidiPacCtTab> {
     /**
      * getters y setters de las variables privadas
      */
-    public ModeloConsultaPAC getModeloConsPAC() {
+    public ModeloConsultaPAC getModeloConsPAC() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getModeloConsPAC
         return poModeloConsultaPAC;
     }
 
@@ -137,7 +137,7 @@ public class XxcofidiPacCtTabHome extends EntityHome<XxcofidiPacCtTab> {
         return psPac;
     }
 
-    public void setPac(String pac) {
+    public void setPac(String pac) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setPac
         this.psPac = pac;
     }
 
@@ -190,7 +190,7 @@ public class XxcofidiPacCtTabHome extends EntityHome<XxcofidiPacCtTab> {
      * 
      * @return Cadena con el nombre de la página para recargarla
      */
-    public String altaPAC() {
+    public String altaPAC() { // DMAP Comment : Dead Code Detected - The Following Method has no reference altaPAC
         info("altaPAC: " + instance.getPac());
         instance.setXxcofidiEstadoCtTab(Constantes.loSTS_ACTIVO_OBJ);
 
@@ -217,7 +217,7 @@ public class XxcofidiPacCtTabHome extends EntityHome<XxcofidiPacCtTab> {
      * 
      * @return Cadena vacía
      */
-    public String eliminarPAC(XxcofidiPacCtTab toPac) {
+    public String eliminarPAC(XxcofidiPacCtTab toPac) { // DMAP Comment : Dead Code Detected - The Following Method has no reference eliminarPAC
         info("eliminarPAC: " + toPac.getIdPacPk());
         toPac.setXxcofidiEstadoCtTab(Constantes.loSTS_BAJA_OBJ);
 

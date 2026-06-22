@@ -30,7 +30,7 @@ public class XmlFileFilter implements FileFilter {
      * @param loPathName
      *      File apuntando al directorio donde se filtra
      */
-    public boolean accept(File loPathName) {
+    public boolean accept(File loPathName) { // DMAP Comment : Dead Code Detected - The Following Method has no reference accept
 
         String lsName = loPathName.getName().toLowerCase();
 

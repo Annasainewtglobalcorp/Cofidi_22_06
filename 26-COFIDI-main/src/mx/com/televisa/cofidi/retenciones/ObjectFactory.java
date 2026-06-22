@@ -60,7 +60,7 @@ public class ObjectFactory {
      * Create an instance of {@link Retenciones.Addenda }
      * 
      */
-    public Retenciones.Addenda createRetencionesAddenda() {
+    public Retenciones.Addenda createRetencionesAddenda() { // DMAP Comment : Dead Code Detected - The Following Method has no reference createRetencionesAddenda
         return new Retenciones.Addenda();
     }
 
@@ -68,7 +68,7 @@ public class ObjectFactory {
      * Create an instance of {@link Retenciones }
      * 
      */
-    public Retenciones createRetenciones() {
+    public Retenciones createRetenciones() { // DMAP Comment : Dead Code Detected - The Following Method has no reference createRetenciones
         return new Retenciones();
     }
 
@@ -76,7 +76,7 @@ public class ObjectFactory {
      * Create an instance of {@link Retenciones.Emisor }
      * 
      */
-    public Retenciones.Emisor createRetencionesEmisor() {
+    public Retenciones.Emisor createRetencionesEmisor() { // DMAP Comment : Dead Code Detected - The Following Method has no reference createRetencionesEmisor
         return new Retenciones.Emisor();
     }
 
@@ -84,7 +84,7 @@ public class ObjectFactory {
      * Create an instance of {@link Retenciones.Complemento }
      * 
      */
-    public Retenciones.Complemento createRetencionesComplemento() {
+    public Retenciones.Complemento createRetencionesComplemento() { // DMAP Comment : Dead Code Detected - The Following Method has no reference createRetencionesComplemento
         return new Retenciones.Complemento();
     }
 
@@ -92,7 +92,7 @@ public class ObjectFactory {
      * Create an instance of {@link Retenciones.Periodo }
      * 
      */
-    public Retenciones.Periodo createRetencionesPeriodo() {
+    public Retenciones.Periodo createRetencionesPeriodo() { // DMAP Comment : Dead Code Detected - The Following Method has no reference createRetencionesPeriodo
         return new Retenciones.Periodo();
     }
 
@@ -100,7 +100,7 @@ public class ObjectFactory {
      * Create an instance of {@link Retenciones.Totales.ImpRetenidos }
      * 
      */
-    public Retenciones.Totales.ImpRetenidos createRetencionesTotalesImpRetenidos() {
+    public Retenciones.Totales.ImpRetenidos createRetencionesTotalesImpRetenidos() { // DMAP Comment : Dead Code Detected - The Following Method has no reference createRetencionesTotalesImpRetenidos
         return new Retenciones.Totales.ImpRetenidos();
     }
 
@@ -108,7 +108,7 @@ public class ObjectFactory {
      * Create an instance of {@link Retenciones.Receptor }
      * 
      */
-    public Retenciones.Receptor createRetencionesReceptor() {
+    public Retenciones.Receptor createRetencionesReceptor() { // DMAP Comment : Dead Code Detected - The Following Method has no reference createRetencionesReceptor
         return new Retenciones.Receptor();
     }
 
@@ -116,7 +116,7 @@ public class ObjectFactory {
      * Create an instance of {@link Retenciones.Receptor.Nacional }
      * 
      */
-    public Retenciones.Receptor.Nacional createRetencionesReceptorNacional() {
+    public Retenciones.Receptor.Nacional createRetencionesReceptorNacional() { // DMAP Comment : Dead Code Detected - The Following Method has no reference createRetencionesReceptorNacional
         return new Retenciones.Receptor.Nacional();
     }
 
@@ -124,7 +124,7 @@ public class ObjectFactory {
      * Create an instance of {@link Retenciones.Receptor.Extranjero }
      * 
      */
-    public Retenciones.Receptor.Extranjero createRetencionesReceptorExtranjero() {
+    public Retenciones.Receptor.Extranjero createRetencionesReceptorExtranjero() { // DMAP Comment : Dead Code Detected - The Following Method has no reference createRetencionesReceptorExtranjero
         return new Retenciones.Receptor.Extranjero();
     }
 
@@ -132,7 +132,7 @@ public class ObjectFactory {
      * Create an instance of {@link Retenciones.Totales }
      * 
      */
-    public Retenciones.Totales createRetencionesTotales() {
+    public Retenciones.Totales createRetencionesTotales() { // DMAP Comment : Dead Code Detected - The Following Method has no reference createRetencionesTotales
         return new Retenciones.Totales();
     }
 

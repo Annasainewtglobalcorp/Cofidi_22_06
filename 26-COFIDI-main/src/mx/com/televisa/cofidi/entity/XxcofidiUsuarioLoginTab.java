@@ -1,3 +1,4 @@
+ /* This application remediation was done for embedded Oracle SQL to make it compatible with PostgreSQL with Newt DMAP Version: v2026.05.0.2_v8.6.0.9 on Date: 22-Jun-2026 */
 /*
  * Project: COFIDI
  * 
@@ -47,6 +48,86 @@ import mx.com.televisa.cofidi.utilities.Constantes;
  */
 @Entity
 @Table(name = "XXCOFIDI_USUARIO_LOGIN_TAB", schema = Constantes.lsSCHEMA)
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier60
+DMAP ConvertedQuery - SELECT ul2 FROM   XxcofidiUsuarioLoginTab ul2 WHERE  ul2.fecUltimoLogeo      =(                               SELECT max(ul3.fecUltimoLogeo)                                FROM   XxcofidiUsuarioLoginTab ul3                                WHERE  ul3.xxcofidiUsuarioTab  =                                      ul2.xxcofidiUsuarioTab                               )AND    ul2.fecUltimoLogeo = :fecha
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier59
+DMAP ConvertedQuery - SELECT ul2 FROM   XxcofidiUsuarioLoginTab ul2 WHERE  ul2.fecUltimoLogeo      =(                               SELECT max(ul3.fecUltimoLogeo)                                FROM   XxcofidiUsuarioLoginTab ul3                                WHERE  ul3.xxcofidiUsuarioTab  =                                      ul2.xxcofidiUsuarioTab                               )AND    ul2.fecUltimoLogeo = :fecha
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier58
+DMAP ConvertedQuery - SELECT ul FROM   XxcofidiUsuarioLoginTab ul
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier57
+DMAP ConvertedQuery - SELECT ul FROM   XxcofidiUsuarioLoginTab ul
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier56
+DMAP ConvertedQuery - SELECT ul2 FROM   XxcofidiUsuarioLoginTab ul2 WHERE  ul2.fecUltimoLogeo      =(                               SELECT max(ul3.fecUltimoLogeo)                                FROM   XxcofidiUsuarioLoginTab  ul3                                WHERE  ul3.xxcofidiUsuarioTab  =                                      ul2.xxcofidiUsuarioTab                               ) AND    ul2.xxcofidiUsuarioTab.           xxcofidiEstadoCtTab =1 AND    ul2.fecUltimoLogeo      <:fecha
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier55
+DMAP ConvertedQuery - SELECT ul2 FROM   XxcofidiUsuarioLoginTab ul2 WHERE  ul2.fecUltimoLogeo      =(                               SELECT max(ul3.fecUltimoLogeo)                                FROM   XxcofidiUsuarioLoginTab  ul3                                WHERE  ul3.xxcofidiUsuarioTab  =                                      ul2.xxcofidiUsuarioTab                               ) AND    ul2.xxcofidiUsuarioTab.           xxcofidiEstadoCtTab =1 AND    ul2.fecUltimoLogeo      <:fecha
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier54
+DMAP ConvertedQuery - SELECT ul FROM   XxcofidiUsuarioLoginTab ul WHERE  ul.xxcofidiUsuarioTab   =?
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier53
+DMAP ConvertedQuery - SELECT ul FROM   XxcofidiUsuarioLoginTab ul WHERE  ul.xxcofidiUsuarioTab   =?
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier52
+DMAP ConvertedQuery - SELECT ul2 FROM   XxcofidiUsuarioLoginTab ul2 WHERE  ul2.fecUltimoLogeo      =(                                 SELECT MAX(ul3.fecUltimoLogeo)                                  FROM   XxcofidiUsuarioLoginTab ul3                                  WHERE  ul3.xxcofidiUsuarioTab  =                                        ul2.xxcofidiUsuarioTab                                 ) AND    ul2.fecUltimoLogeo      <:fecha
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier51
+DMAP ConvertedQuery - SELECT ul2 FROM   XxcofidiUsuarioLoginTab ul2 WHERE  ul2.fecUltimoLogeo      =(                                 SELECT MAX(ul3.fecUltimoLogeo)                                  FROM   XxcofidiUsuarioLoginTab ul3                                  WHERE  ul3.xxcofidiUsuarioTab  =                                        ul2.xxcofidiUsuarioTab                                 ) AND    ul2.fecUltimoLogeo      <:fecha
+**/
+
+/**
+DMAP TAG: Query needs manual remediation: Identifier50
+DMAP ConvertedQuery - SELECT ul FROM   XxcofidiUsuarioLoginTab ul WHERE  ul.fecUltimoLogeo       > :date
+**/
+
+/**
+DMAP TAG: Query needs manual remediation: Identifier49
+DMAP ConvertedQuery - SELECT ul FROM   XxcofidiUsuarioLoginTab ul WHERE  ul.fecUltimoLogeo       > :date
+**/
+
+/**
+DMAP TAG: Query needs manual remediation: Identifier48
+DMAP ConvertedQuery - SELECT ul FROM   XxcofidiUsuarioLoginTab ul WHERE  ul.fecUltimoLogeo       < :date
+**/
+
+/**
+DMAP TAG: Query needs manual remediation: Identifier47
+DMAP ConvertedQuery - SELECT ul FROM   XxcofidiUsuarioLoginTab ul WHERE  ul.fecUltimoLogeo       < :date
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier46
+DMAP ConvertedQuery - SELECT ul2 FROM XxcofidiUsuarioLoginTab ul2 WHERE ul2.fecUltimoLogeo     = (                                SELECT max(ul3.fecUltimoLogeo)                                FROM   XxcofidiUsuarioLoginTab ul3                                WHERE  ul3.xxcofidiUsuarioTab  =                                      ul2.xxcofidiUsuarioTab                               )
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier45
+DMAP ConvertedQuery - SELECT ul2 FROM XxcofidiUsuarioLoginTab ul2 WHERE ul2.fecUltimoLogeo     = (                                SELECT max(ul3.fecUltimoLogeo)                                FROM   XxcofidiUsuarioLoginTab ul3                                WHERE  ul3.xxcofidiUsuarioTab  =                                      ul2.xxcofidiUsuarioTab                               )
+**/
+
 @NamedQueries({
         @NamedQuery(
                 name = "selAllUsrLogin",
@@ -117,9 +198,13 @@ query = "  SELECT ul2 "
 public class XxcofidiUsuarioLoginTab implements java.io.Serializable {
 
     // Variable autogenerada por la herramienta
-    private static final long  serialVersionUID = -1440506234950601513L;
+    private static final long  serialVersionUID = -1440506234950601513L; // DMAP Comment : Dead Code Detected - The Following Field has no reference serialVersionUID
 
     // Variable autogenerada por la herramienta
+/**
+DMAP TAG:  Annotation Converted 
+DMAP ConvertedQuery : @Column(precision = 22, scale = 3)
+**/
     private BigDecimal         idUsuarioLoginPk;
     // Variable autogenerada por la herramienta
     private XxcofidiUsuarioTab xxcofidiUsuarioTab;
@@ -137,12 +222,12 @@ public class XxcofidiUsuarioLoginTab implements java.io.Serializable {
     @GeneratedValue(generator = "usuario_login_sequence")
     @SequenceGenerator(name = "usuario_login_sequence",
             sequenceName = "XXCOFIDI_USUARIO_LOGIN_SQ", allocationSize = 1)
-    public BigDecimal getIdUsuarioLoginPk() {
+    public BigDecimal getIdUsuarioLoginPk() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getIdUsuarioLoginPk
         return this.idUsuarioLoginPk;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setIdUsuarioLoginPk(BigDecimal idUsuarioLoginPk) {
+    public void setIdUsuarioLoginPk(BigDecimal idUsuarioLoginPk) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setIdUsuarioLoginPk
         this.idUsuarioLoginPk = idUsuarioLoginPk;
     }
 
@@ -150,12 +235,12 @@ public class XxcofidiUsuarioLoginTab implements java.io.Serializable {
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "ID_USUARIO_FK", nullable = false)
     @NotNull
-    public XxcofidiUsuarioTab getXxcofidiUsuarioTab() {
+    public XxcofidiUsuarioTab getXxcofidiUsuarioTab() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getXxcofidiUsuarioTab
         return this.xxcofidiUsuarioTab;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setXxcofidiUsuarioTab(XxcofidiUsuarioTab xxcofidiUsuarioTab) {
+    public void setXxcofidiUsuarioTab(XxcofidiUsuarioTab xxcofidiUsuarioTab) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setXxcofidiUsuarioTab
         this.xxcofidiUsuarioTab = xxcofidiUsuarioTab;
     }
 
@@ -163,12 +248,12 @@ public class XxcofidiUsuarioLoginTab implements java.io.Serializable {
     @Temporal(TemporalType.TIMESTAMP)
     @Column(name = "FEC_ULTIMO_LOGEO", nullable = false)
     @NotNull
-    public Date getFecUltimoLogeo() {
+    public Date getFecUltimoLogeo() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getFecUltimoLogeo
         return this.fecUltimoLogeo;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setFecUltimoLogeo(Date fecUltimoLogeo) {
+    public void setFecUltimoLogeo(Date fecUltimoLogeo) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setFecUltimoLogeo
         this.fecUltimoLogeo = fecUltimoLogeo;
     }
 

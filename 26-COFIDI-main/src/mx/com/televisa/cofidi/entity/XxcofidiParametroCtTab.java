@@ -1,3 +1,4 @@
+ /* This application remediation was done for embedded Oracle SQL to make it compatible with PostgreSQL with Newt DMAP Version: v2026.05.0.2_v8.6.0.9 on Date: 22-Jun-2026 */
 /*
  * Project: COFIDI
  * 
@@ -41,6 +42,26 @@ import mx.com.televisa.cofidi.utilities.Constantes;
  */
 @Entity
 @Table(name = "XXCOFIDI_PARAMETRO_CT_TAB", schema = Constantes.lsSCHEMA)
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier74
+DMAP ConvertedQuery - select p from XxcofidiParametroCtTab p where p.idParametroPk in (:ids)
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier73
+DMAP ConvertedQuery - select p from XxcofidiParametroCtTab p where p.idParametroPk in (:ids)
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier72
+DMAP ConvertedQuery - select p from XxcofidiParametroCtTab p where p=?
+**/
+
+/**
+DMAP TAG: Query converted but found same Need Manual Intervention: Identifier71
+DMAP ConvertedQuery - select p from XxcofidiParametroCtTab p where p=?
+**/
+
 @NamedQueries({
         @NamedQuery(name = "selParametroById", query = "select p from XxcofidiParametroCtTab p where p=?"),
         @NamedQuery(name = "selParametrosById", query = "select p from XxcofidiParametroCtTab p where p.idParametroPk in (:ids)")
@@ -48,9 +69,13 @@ import mx.com.televisa.cofidi.utilities.Constantes;
 public class XxcofidiParametroCtTab implements java.io.Serializable {
 
     // Variable autogenerada por la herramienta
-    private static final long serialVersionUID = -3928106577633161832L;
+    private static final long serialVersionUID = -3928106577633161832L; // DMAP Comment : Dead Code Detected - The Following Field has no reference serialVersionUID
 
     // Variable autogenerada por la herramienta
+/**
+DMAP TAG:  Annotation Converted 
+DMAP ConvertedQuery : @Column(precision = 22, scale = 3)
+**/
     private BigDecimal        idParametroPk;
     // Variable autogenerada por la herramienta
     private String            valor;
@@ -73,46 +98,46 @@ public class XxcofidiParametroCtTab implements java.io.Serializable {
     @Column(name = "ID_PARAMETRO_PK", unique = true, precision = 22, scale = 0)
     @GeneratedValue(generator = "parametro_sequence")
     @SequenceGenerator(name = "parametro_sequence", sequenceName = "XXCOFIDI_PARAMETRO_SQ", allocationSize = 1)
-    public BigDecimal getIdParametroPk() {
+    public BigDecimal getIdParametroPk() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getIdParametroPk
         return this.idParametroPk;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setIdParametroPk(BigDecimal idParametroPk) {
+    public void setIdParametroPk(BigDecimal idParametroPk) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setIdParametroPk
         this.idParametroPk = idParametroPk;
     }
 
     // Metodo autogenerado por la herramienta
     @Column(name = "VALOR", nullable = false)
     @NotNull
-    public String getValor() {
+    public String getValor() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getValor
         return this.valor;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setValor(String valor) {
+    public void setValor(String valor) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setValor
         this.valor = valor;
     }
 
     // Metodo autogenerado por la herramienta
     @Column(name = "DES_PARAMETRO")
-    public String getDesParametro() {
+    public String getDesParametro() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getDesParametro
         return this.desParametro;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setDesParametro(String desParametro) {
+    public void setDesParametro(String desParametro) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setDesParametro
         this.desParametro = desParametro;
     }
 
     // Metodo autogenerado por la herramienta
     @Column(name = "ORDEN", precision = 2, scale = 0)
-    public Byte getOrden() {
+    public Byte getOrden() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getOrden
         return this.orden;
     }
 
     // Metodo autogenerado por la herramienta
-    public void setOrden(Byte orden) {
+    public void setOrden(Byte orden) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setOrden
         this.orden = orden;
     }
 

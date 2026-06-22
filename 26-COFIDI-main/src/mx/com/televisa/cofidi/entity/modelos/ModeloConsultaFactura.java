@@ -36,7 +36,7 @@ public class ModeloConsultaFactura extends ListDataModel<XxcofidiFacturaTab>
         java.io.Serializable, SelectableDataModel<XxcofidiFacturaTab> {
 
     // Variable autogenerada por la herramienta
-    private static final long   serialVersionUID = -4287823922201797696L;
+    private static final long   serialVersionUID = -4287823922201797696L; // DMAP Comment : Dead Code Detected - The Following Field has no reference serialVersionUID
     private static final Logger poLOGGER         = Logger.getLogger(
                                                          ModeloConsultaFactura
                                                          .class);
@@ -60,7 +60,7 @@ public class ModeloConsultaFactura extends ListDataModel<XxcofidiFacturaTab>
      */
     @SuppressWarnings("unchecked")
     @Override
-    public XxcofidiFacturaTab getRowData(String tsIdFactura) {
+    public XxcofidiFacturaTab getRowData(String tsIdFactura) { // DMAP Comment : Dead Code Detected - The Following Method has no reference getRowData
         poLOGGER.info("idInstancia: " + tsIdFactura);
         Integer liIdFactura = Integer.parseInt(tsIdFactura);
         List<XxcofidiFacturaTab> laListaPermisos = (List<XxcofidiFacturaTab>)
@@ -86,7 +86,7 @@ public class ModeloConsultaFactura extends ListDataModel<XxcofidiFacturaTab>
      * @return Identificador
      */
     @Override
-    public Object getRowKey(XxcofidiFacturaTab toFactura) {
+    public Object getRowKey(XxcofidiFacturaTab toFactura) { // DMAP Comment : Dead Code Detected - The Following Method has no reference getRowKey
         return toFactura.getIdFacturaPk();
     }
 

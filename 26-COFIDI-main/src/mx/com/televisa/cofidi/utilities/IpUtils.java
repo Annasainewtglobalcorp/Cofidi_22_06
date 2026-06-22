@@ -86,7 +86,7 @@ public class IpUtils {
      * 
      * @return La ip del cliente
      */
-    public static String getIpFromRequest() {
+    public static String getIpFromRequest() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getIpFromRequest
         HttpServletRequest loRequest = ServletContexts.getInstance()
                 .getRequest();
         String lsIpCliente;

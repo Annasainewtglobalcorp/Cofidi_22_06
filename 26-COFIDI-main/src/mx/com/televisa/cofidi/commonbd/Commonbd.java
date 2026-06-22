@@ -59,7 +59,7 @@ import org.jboss.seam.annotations.Scope;
 public class Commonbd implements Serializable {
 
     // Variable autogenerada por la herramienta
-    private static final long   serialVersionUID = -2580810733404454540L;
+    private static final long   serialVersionUID = -2580810733404454540L; // DMAP Comment : Dead Code Detected - The Following Field has no reference serialVersionUID
     private static final Logger poLOGGER         = Logger.getLogger(
                                                          Commonbd.class);
 
@@ -80,7 +80,7 @@ public class Commonbd implements Serializable {
      * @return Usuario encontrado o null en caso contrario
      */
     @SuppressWarnings("unchecked")
-    public XxcofidiUsuarioTab seleccionarUsuById(String tsUsername) {
+    public XxcofidiUsuarioTab seleccionarUsuById(String tsUsername) { // DMAP Comment : Dead Code Detected - The Following Method has no reference seleccionarUsuById
         List<XxcofidiUsuarioTab> laListaUsuarios = this.poEntityManager
                 .createNamedQuery("selUsuById").setParameter(1, tsUsername)
                 .getResultList();
@@ -100,7 +100,7 @@ public class Commonbd implements Serializable {
      *         registro en la Base de Datos
      */
     @SuppressWarnings("unchecked")
-    public XxcofidiDocumentoTab seleccionarDocById(BigDecimal toIdDocumento) {
+    public XxcofidiDocumentoTab seleccionarDocById(BigDecimal toIdDocumento) { // DMAP Comment : Dead Code Detected - The Following Method has no reference seleccionarDocById
         poLOGGER.info("selDocById: " + toIdDocumento);
         List<XxcofidiDocumentoTab> laListaDocs = this.poEntityManager
                 .createNamedQuery("selDocById")
@@ -117,7 +117,7 @@ public class Commonbd implements Serializable {
      * @return Lista de documentos
      */
     @SuppressWarnings("unchecked")
-    public List<XxcofidiDocumentoTab> seleccionarDocsById(
+    public List<XxcofidiDocumentoTab> seleccionarDocsById( // DMAP Comment : Dead Code Detected - The Following Method has no reference seleccionarDocsById
             List<BigDecimal> taIdsDocumentos) {
         poLOGGER.info("selDocsById, taIdsDocumentos.size(): "
                 + taIdsDocumentos.size());
@@ -137,7 +137,7 @@ public class Commonbd implements Serializable {
      * @return El status desedado o null en caso de no encontrar informacion
      */
     @SuppressWarnings("unchecked")
-    public XxcofidiEstadoCtTab seleccionarEstatusById(BigDecimal toIdEstatus) {
+    public XxcofidiEstadoCtTab seleccionarEstatusById(BigDecimal toIdEstatus) { // DMAP Comment : Dead Code Detected - The Following Method has no reference seleccionarEstatusById
         poLOGGER.info("selEstatusById: " + toIdEstatus);
         List<XxcofidiEstadoCtTab> laListaEstatus = this.poEntityManager
                 .createNamedQuery("selEstatusById")
@@ -152,7 +152,7 @@ public class Commonbd implements Serializable {
      * @return El rol desedado o null en caso de no encontrar informacion
      */
     @SuppressWarnings("unchecked")
-    public XxcofidiRolCtTab seleccionarRolById(BigDecimal toIdRol) {
+    public XxcofidiRolCtTab seleccionarRolById(BigDecimal toIdRol) { // DMAP Comment : Dead Code Detected - The Following Method has no reference seleccionarRolById
         poLOGGER.info("selRolByid: " + toIdRol);
         List<XxcofidiRolCtTab> laRoles = this.poEntityManager
                 .createNamedQuery("selRolById").setParameter(1, toIdRol)
@@ -168,7 +168,7 @@ public class Commonbd implements Serializable {
      */
     @SuppressWarnings("unchecked")
     @Factory(scope = ScopeType.APPLICATION, value = "listaEstados")
-    public List<XxcofidiEstadoCtTab> seleccionarEstados() {
+    public List<XxcofidiEstadoCtTab> seleccionarEstados() { // DMAP Comment : Dead Code Detected - The Following Method has no reference seleccionarEstados
         poLOGGER.info("selEstados");
         List<XxcofidiEstadoCtTab> laEstados = this.poEntityManager
                 .createNamedQuery("selEstados").getResultList();
@@ -182,7 +182,7 @@ public class Commonbd implements Serializable {
      */
     @SuppressWarnings("unchecked")
     @Factory(scope = ScopeType.APPLICATION, value = "listaRoles")
-    public List<XxcofidiRolCtTab> seleccionarRoles() {
+    public List<XxcofidiRolCtTab> seleccionarRoles() { // DMAP Comment : Dead Code Detected - The Following Method has no reference seleccionarRoles
         poLOGGER.info("selRoles");
         List<XxcofidiRolCtTab> laListaRoles = this.poEntityManager
                 .createNamedQuery("selRoles").getResultList();
@@ -195,7 +195,7 @@ public class Commonbd implements Serializable {
      * @return Lista de origenes del sistema
      */
     @SuppressWarnings("unchecked")
-    public List<XxcofidiOrigenCtTab> seleccionarOrigenes() {
+    public List<XxcofidiOrigenCtTab> seleccionarOrigenes() { // DMAP Comment : Dead Code Detected - The Following Method has no reference seleccionarOrigenes
         poLOGGER.info("selOrigenes");
         List<XxcofidiOrigenCtTab> laListaOrigenes = this.poEntityManager
                 .createNamedQuery("selOrigenes").getResultList();
@@ -208,7 +208,7 @@ public class Commonbd implements Serializable {
      * @return Lista de empresas cargadas en el sistema
      */
     @SuppressWarnings("unchecked")
-    public List<XxcofidiEmpresaCtTab> seleccionarEmpresas() {
+    public List<XxcofidiEmpresaCtTab> seleccionarEmpresas() { // DMAP Comment : Dead Code Detected - The Following Method has no reference seleccionarEmpresas
         poLOGGER.info("selEmpresas");
         List<XxcofidiEmpresaCtTab> laListaEmpresas = this.poEntityManager
                 .createNamedQuery("selEmpresas").getResultList();
@@ -225,7 +225,7 @@ public class Commonbd implements Serializable {
      * @return Lista de empresas realacionadas a los origenes especificados
      */
     @SuppressWarnings("unchecked")
-    public List<XxcofidiEmpresaCtTab> seleccionarEmpresasOrigenes(
+    public List<XxcofidiEmpresaCtTab> seleccionarEmpresasOrigenes( // DMAP Comment : Dead Code Detected - The Following Method has no reference seleccionarEmpresasOrigenes
             List<XxcofidiOrigenCtTab> taOrigenes) {
         poLOGGER.info("selEmpresasOrigenes");
         List<XxcofidiEmpresaCtTab> laListaEmpresas = this.poEntityManager
@@ -248,7 +248,7 @@ public class Commonbd implements Serializable {
      * @return Lista de empresas encontradas
      */
     @SuppressWarnings("unchecked")
-    public List<XxcofidiEmpresaCtTab> seleccionarEmpresasByUsuOriEmp(
+    public List<XxcofidiEmpresaCtTab> seleccionarEmpresasByUsuOriEmp( // DMAP Comment : Dead Code Detected - The Following Method has no reference seleccionarEmpresasByUsuOriEmp
             XxcofidiUsuarioTab toUsuario, XxcofidiOrigenCtTab toOrigen,
             List<XxcofidiEmpresaCtTab> taEmpresas) {
         poLOGGER.info("seleccionarEmpresasByUsuOriEmp");
@@ -275,7 +275,7 @@ public class Commonbd implements Serializable {
      * @return Lista de empresas encontradas
      */
     @SuppressWarnings("unchecked")
-    public List<XxcofidiEmpresaCtTab> seleccionarEmpresasExisByUsuOriNotEmp(
+    public List<XxcofidiEmpresaCtTab> seleccionarEmpresasExisByUsuOriNotEmp( // DMAP Comment : Dead Code Detected - The Following Method has no reference seleccionarEmpresasExisByUsuOriNotEmp
             XxcofidiUsuarioTab toUsuario, XxcofidiOrigenCtTab toOrigen,
             List<XxcofidiEmpresaCtTab> taEmpresasSelecc) {
         poLOGGER.info("seleccionarEmpresasExisByUsuOriNotEmp");
@@ -311,7 +311,7 @@ public class Commonbd implements Serializable {
      * @return Lista de empresas encontradas
      */
     @SuppressWarnings("unchecked")
-    public List<XxcofidiEmpresaCtTab> seleccionarEmpresasByUsuNotOri(
+    public List<XxcofidiEmpresaCtTab> seleccionarEmpresasByUsuNotOri( // DMAP Comment : Dead Code Detected - The Following Method has no reference seleccionarEmpresasByUsuNotOri
             XxcofidiUsuarioTab toUsuario, List<XxcofidiOrigenCtTab> taOrigenes) {
         poLOGGER.info("seleccionarEmpresasByUsuNotOri");
         List<XxcofidiEmpresaCtTab> laListaEmpresas = this.poEntityManager
@@ -336,7 +336,7 @@ public class Commonbd implements Serializable {
      * @return Lista de empresas encontradas
      */
     @SuppressWarnings("unchecked")
-    public List<XxcofidiEmpresaCtTab> seleccionarEmpresasByUsuOriNotEmp(
+    public List<XxcofidiEmpresaCtTab> seleccionarEmpresasByUsuOriNotEmp( // DMAP Comment : Dead Code Detected - The Following Method has no reference seleccionarEmpresasByUsuOriNotEmp
             XxcofidiUsuarioTab toUsuario, List<XxcofidiOrigenCtTab> taOrigenes,
             List<XxcofidiEmpresaCtTab> taEmpresas) {
         poLOGGER.info("seleccionarEmpresasByUsuOriNotEmp");
@@ -357,7 +357,7 @@ public class Commonbd implements Serializable {
      * @return Lista de empresas realacionadas al origen especificado
      */
     @SuppressWarnings("unchecked")
-    public List<XxcofidiEmpresaCtTab> seleccionarEmpresasByOriAndEmp(
+    public List<XxcofidiEmpresaCtTab> seleccionarEmpresasByOriAndEmp( // DMAP Comment : Dead Code Detected - The Following Method has no reference seleccionarEmpresasByOriAndEmp
             XxcofidiOrigenCtTab toOrigenes,
             List<XxcofidiEmpresaCtTab> taEmpresasSeleccionadas) {
         poLOGGER.info("seleccionarEmpresasByOriAndEmp");
@@ -374,7 +374,7 @@ public class Commonbd implements Serializable {
      * @return Lista de series del sistema
      */
     @SuppressWarnings("unchecked")
-    public List<XxcofidiSerieCtTab> seleccionarSeries() {
+    public List<XxcofidiSerieCtTab> seleccionarSeries() { // DMAP Comment : Dead Code Detected - The Following Method has no reference seleccionarSeries
         poLOGGER.info("selSeries");
         List<XxcofidiSerieCtTab> laListaSeries = this.poEntityManager
                 .createNamedQuery("selSeries").getResultList();
@@ -391,7 +391,7 @@ public class Commonbd implements Serializable {
      * @return Lista de origenes relacionadas a la empresa especificada
      */
     @SuppressWarnings("unchecked")
-    public List<XxcofidiOrigenCtTab> seleccionarOrigenesEmpresa(
+    public List<XxcofidiOrigenCtTab> seleccionarOrigenesEmpresa( // DMAP Comment : Dead Code Detected - The Following Method has no reference seleccionarOrigenesEmpresa
             XxcofidiEmpresaCtTab toEmpresa) {
         poLOGGER.info("selOrigenesEmpresa");
         List<XxcofidiOrigenCtTab> laListaOrigenesEmpresa = this.poEntityManager
@@ -410,7 +410,7 @@ public class Commonbd implements Serializable {
      * @return Lista de Series relacionadas a la empresa especificada
      */
     @SuppressWarnings("unchecked")
-    public List<XxcofidiSerieCtTab> seleccionarSeriesEmpresa(
+    public List<XxcofidiSerieCtTab> seleccionarSeriesEmpresa( // DMAP Comment : Dead Code Detected - The Following Method has no reference seleccionarSeriesEmpresa
             XxcofidiEmpresaCtTab toEmpresa) {
         poLOGGER.info("selSeriesEmpresa");
         List<XxcofidiSerieCtTab> laListaSeriesEmpresa = this.poEntityManager
@@ -429,7 +429,7 @@ public class Commonbd implements Serializable {
      * @return Lista de origenes relacionados al usuario especificado
      */
     @SuppressWarnings("unchecked")
-    public List<String> seleccionarOrigenesDescByUsuario(
+    public List<String> seleccionarOrigenesDescByUsuario( // DMAP Comment : Dead Code Detected - The Following Method has no reference seleccionarOrigenesDescByUsuario
             XxcofidiUsuarioTab toUsuario) {
         poLOGGER.info("seleccionarOrigenesDescByUsuario");
         List<String> laOrigenesUsuario = this.poEntityManager
@@ -448,7 +448,7 @@ public class Commonbd implements Serializable {
      * @return Lista de origenes relacionados al usuario especificado
      */
     @SuppressWarnings("unchecked")
-    public List<XxcofidiOrigenCtTab> seleccionarOrigenesByUsuario(
+    public List<XxcofidiOrigenCtTab> seleccionarOrigenesByUsuario( // DMAP Comment : Dead Code Detected - The Following Method has no reference seleccionarOrigenesByUsuario
             XxcofidiUsuarioTab toUsuario) {
         poLOGGER.info("seleccionarOrigenesByUsuario");
         List<XxcofidiOrigenCtTab> laOrigenesUsuario = this.poEntityManager
@@ -473,7 +473,7 @@ public class Commonbd implements Serializable {
      * @return Lista de origenes encontrados
      */
     @SuppressWarnings("unchecked")
-    public List<XxcofidiOrigenCtTab> seleccionarOrigenesByUsuAndNotOrigen(
+    public List<XxcofidiOrigenCtTab> seleccionarOrigenesByUsuAndNotOrigen( // DMAP Comment : Dead Code Detected - The Following Method has no reference seleccionarOrigenesByUsuAndNotOrigen
             XxcofidiUsuarioTab toUsuario,
             List<XxcofidiOrigenCtTab> taOrigenesSelecc) {
         poLOGGER.info("seleccionarOrigenesByUsuAndNotOrigen");
@@ -497,7 +497,7 @@ public class Commonbd implements Serializable {
      * @return Lista de origenes encontrados
      */
     @SuppressWarnings("unchecked")
-    public List<XxcofidiOrigenCtTab> seleccionarOrigenesByUsuAndOri(
+    public List<XxcofidiOrigenCtTab> seleccionarOrigenesByUsuAndOri( // DMAP Comment : Dead Code Detected - The Following Method has no reference seleccionarOrigenesByUsuAndOri
             XxcofidiUsuarioTab toUsuario, XxcofidiOrigenCtTab toOrigen) {
         poLOGGER.info("seleccionarOrigenesByUsuAndOri");
         List<XxcofidiOrigenCtTab> laOrigenesUsuario = this.poEntityManager
@@ -517,7 +517,7 @@ public class Commonbd implements Serializable {
      * @return Lista de origenes relacionados al usuario especificado
      */
     @SuppressWarnings("unchecked")
-    public List<String> seleccionarOrigenesUsuarioFacturas(
+    public List<String> seleccionarOrigenesUsuarioFacturas( // DMAP Comment : Dead Code Detected - The Following Method has no reference seleccionarOrigenesUsuarioFacturas
             XxcofidiUsuarioTab toUsuario) {
         poLOGGER.info("seleccionarOrigenesUsuarioFacturas");
         List<String> laOrigenesUsuario = this.poEntityManager
@@ -539,7 +539,7 @@ public class Commonbd implements Serializable {
      * @return Lista de empresas pertenecientes al usuario especificado
      */
     @SuppressWarnings("unchecked")
-    public List<XxcofidiEmpresaCtTab> seleccionarEmpresasUsuario(
+    public List<XxcofidiEmpresaCtTab> seleccionarEmpresasUsuario( // DMAP Comment : Dead Code Detected - The Following Method has no reference seleccionarEmpresasUsuario
             XxcofidiUsuarioTab toUsuario) {
         poLOGGER.info("selEmpresasUsuario");
         List<XxcofidiEmpresaCtTab> laListaEmpresasUsuario = this.poEntityManager
@@ -558,7 +558,7 @@ public class Commonbd implements Serializable {
      * @return Lista de claves historicas del usuario especificado
      */
     @SuppressWarnings("unchecked")
-    public List<XxcofidiHistoricoClaveTab> seleccionarHistoricoClavesUsuario(
+    public List<XxcofidiHistoricoClaveTab> seleccionarHistoricoClavesUsuario( // DMAP Comment : Dead Code Detected - The Following Method has no reference seleccionarHistoricoClavesUsuario
             XxcofidiUsuarioTab toUsuario) {
         poLOGGER.info("selHistoricoClavesUsuario");
         List<XxcofidiHistoricoClaveTab> laListaClaves = this.poEntityManager
@@ -574,7 +574,7 @@ public class Commonbd implements Serializable {
      * @return laLista de todos los usuarios del sistema
      */
     @SuppressWarnings("unchecked")
-    public List<XxcofidiUsuarioTab> seleccionarUsuRep() {
+    public List<XxcofidiUsuarioTab> seleccionarUsuRep() { // DMAP Comment : Dead Code Detected - The Following Method has no reference seleccionarUsuRep
         List<XxcofidiUsuarioTab> laListaUsuarios = this.poEntityManager
                 .createNamedQuery("selUsuRep").getResultList();
         poLOGGER.info("Encontrados: " + laListaUsuarios.size());
@@ -589,7 +589,7 @@ public class Commonbd implements Serializable {
      * 
      * @return El número de usuarios que tienen el rol especificado
      */
-    public long seleccionarCountRol(XxcofidiRolCtTab toRolCtTab) {
+    public long seleccionarCountRol(XxcofidiRolCtTab toRolCtTab) { // DMAP Comment : Dead Code Detected - The Following Method has no reference seleccionarCountRol
         Long liUsuariosConRol = (Long) this.poEntityManager
                 .createNamedQuery("selCountRol1").setParameter(1, toRolCtTab)
                 .getSingleResult();
@@ -607,7 +607,7 @@ public class Commonbd implements Serializable {
      * 
      * @return El número de usuarios que tienen el rol especificado
      */
-    public long seleccionarCountRol(XxcofidiRolCtTab toRolCtTab,
+    public long seleccionarCountRol(XxcofidiRolCtTab toRolCtTab, // DMAP Comment : Dead Code Detected - The Following Method has no reference seleccionarCountRol
             XxcofidiUsuarioTab toUsuarioActual) {
         Long liUsuariosConRol = (Long) this.poEntityManager
                 .createNamedQuery("selCountRol2").setParameter(1, toRolCtTab)
@@ -626,7 +626,7 @@ public class Commonbd implements Serializable {
      *         informacion en el sistema
      */
     @SuppressWarnings("unchecked")
-    public XxcofidiOrigenCtTab seleccionarOrigenByOrigen(String tsOrigen) {
+    public XxcofidiOrigenCtTab seleccionarOrigenByOrigen(String tsOrigen) { // DMAP Comment : Dead Code Detected - The Following Method has no reference seleccionarOrigenByOrigen
         poLOGGER.info("seleccionarOrigenByOrigen");
         List<XxcofidiOrigenCtTab> laListaOrigenes = this.poEntityManager
                 .createNamedQuery("selOrigenByOrigen")
@@ -642,7 +642,7 @@ public class Commonbd implements Serializable {
      */
     @SuppressWarnings("unchecked")
     @Factory(scope = ScopeType.PAGE, value = "listaPaginas")
-    public List<XxcofidiPaginacionCtTab> seleccionarPaginas() {
+    public List<XxcofidiPaginacionCtTab> seleccionarPaginas() { // DMAP Comment : Dead Code Detected - The Following Method has no reference seleccionarPaginas
         List<XxcofidiPaginacionCtTab> laListaPaginas = this.poEntityManager
                 .createNamedQuery("selPaginas").getResultList();
         poLOGGER.info("selPaginas: " + laListaPaginas.size());
@@ -658,7 +658,7 @@ public class Commonbd implements Serializable {
      * @return Una lista de origenes con el estado especifiado
      */
     @SuppressWarnings("unchecked")
-    public List<XxcofidiOrigenCtTab> seleccionarOrigenesByEstado(
+    public List<XxcofidiOrigenCtTab> seleccionarOrigenesByEstado( // DMAP Comment : Dead Code Detected - The Following Method has no reference seleccionarOrigenesByEstado
             XxcofidiEstadoCtTab toEstado) {
         poLOGGER.info("selOrigenesByEstado");
         List<XxcofidiOrigenCtTab> laListaOrigenes = this.poEntityManager
@@ -677,7 +677,7 @@ public class Commonbd implements Serializable {
      * @return Usuario encontrado o null en caso contrario
      */
     @SuppressWarnings("unchecked")
-    public XxcofidiUsuarioLoginTab seleccionarUsrLoginByUsu(
+    public XxcofidiUsuarioLoginTab seleccionarUsrLoginByUsu( // DMAP Comment : Dead Code Detected - The Following Method has no reference seleccionarUsrLoginByUsu
             XxcofidiUsuarioTab toUsuario) {
         List<XxcofidiUsuarioLoginTab> laUsuariosLogin = this.poEntityManager
                 .createNamedQuery("selUsrLoginByUsu")
@@ -697,7 +697,7 @@ public class Commonbd implements Serializable {
      * @return Lista de documentos
      */
     @SuppressWarnings("unchecked")
-    public List<XxcofidiDocumentoTab> seleccionarDocsFact(
+    public List<XxcofidiDocumentoTab> seleccionarDocsFact( // DMAP Comment : Dead Code Detected - The Following Method has no reference seleccionarDocsFact
             List<BigDecimal> taIdsDocumentos, boolean tbPdf) {
         poLOGGER.info("seleccionarDocsFact, taIdsDocumentos.size(): "
                 + taIdsDocumentos.size());
@@ -714,7 +714,7 @@ public class Commonbd implements Serializable {
      * @return Lista de usuarios LDAP
      */
     @SuppressWarnings("unchecked")
-    public List<XxcofidiUsuarioLdapTab> seleccionarUsuariosLdap() {
+    public List<XxcofidiUsuarioLdapTab> seleccionarUsuariosLdap() { // DMAP Comment : Dead Code Detected - The Following Method has no reference seleccionarUsuariosLdap
         poLOGGER.info("seleccionarUsuariosLdap");
         List<XxcofidiUsuarioLdapTab> laUsuariosLdap = this.poEntityManager
                 .createNamedQuery("selUsuariosLdap").getResultList();
@@ -728,7 +728,7 @@ public class Commonbd implements Serializable {
      * @return Lista de usuarios de correo
      */
     @SuppressWarnings("unchecked")
-    public List<XxcofidiUsuarioCorreoTab> seleccionarUsuariosCorreo() {
+    public List<XxcofidiUsuarioCorreoTab> seleccionarUsuariosCorreo() { // DMAP Comment : Dead Code Detected - The Following Method has no reference seleccionarUsuariosCorreo
         poLOGGER.info("seleccionarUsuariosCorreo");
         List<XxcofidiUsuarioCorreoTab> laUsuariosCorreo = this.poEntityManager
                 .createNamedQuery("selUsuariosCorreo").setMaxResults(1)
@@ -743,7 +743,7 @@ public class Commonbd implements Serializable {
      * @return Lista de usuarios de correo
      */
     @SuppressWarnings("unchecked")
-    public List<XxcofidiEmpresaCtTab> seleccionarOriEmpUsu(
+    public List<XxcofidiEmpresaCtTab> seleccionarOriEmpUsu( // DMAP Comment : Dead Code Detected - The Following Method has no reference seleccionarOriEmpUsu
             XxcofidiUsuarioTab toUsuario,
             List<XxcofidiEmpresaCtTab> taEmpresasSeleccionadas) {
         poLOGGER.info("seleccionarOriEmpUsu");
@@ -761,7 +761,7 @@ public class Commonbd implements Serializable {
      * @return Objeto de parametro deseado
      */
     @SuppressWarnings("unchecked")
-    public XxcofidiParametroCtTab seleccionarParametroById(BigDecimal toId) {
+    public XxcofidiParametroCtTab seleccionarParametroById(BigDecimal toId) { // DMAP Comment : Dead Code Detected - The Following Method has no reference seleccionarParametroById
         poLOGGER.info("selParametroById");
         List<XxcofidiParametroCtTab> laParametros = this.poEntityManager
                 .createNamedQuery("selParametroById")
@@ -776,7 +776,7 @@ public class Commonbd implements Serializable {
      * @return Objeto de parametro deseado
      */
     @SuppressWarnings("unchecked")
-    public List<XxcofidiFacturaTab> seleccionarFacturaByUUID(String tsUUID) {
+    public List<XxcofidiFacturaTab> seleccionarFacturaByUUID(String tsUUID) { // DMAP Comment : Dead Code Detected - The Following Method has no reference seleccionarFacturaByUUID
         poLOGGER.info("seleccionarFacturaByUUID(): " + tsUUID);
         List<XxcofidiFacturaTab> laFacturas = this.poEntityManager
                 .createNamedQuery("selFacturaByUUID").setParameter(1, tsUUID)
@@ -791,7 +791,7 @@ public class Commonbd implements Serializable {
      * @return Lista de documentos
      */
     @SuppressWarnings("unchecked")
-    public List<XxcofidiDocumentoTab> seleccionarDocumentosByFacturas(
+    public List<XxcofidiDocumentoTab> seleccionarDocumentosByFacturas( // DMAP Comment : Dead Code Detected - The Following Method has no reference seleccionarDocumentosByFacturas
             List<XxcofidiFacturaTab> taFacturas) {
         poLOGGER.info("seleccionarDocumentosByFacturas(): " + taFacturas.size());
         List<XxcofidiDocumentoTab> laDocumentos = this.poEntityManager
@@ -808,7 +808,7 @@ public class Commonbd implements Serializable {
      * @return Lista de documentos asociados a la factura especificada
      */
     @SuppressWarnings("unchecked")
-    public List<XxcofidiCfdiRelacionadoTab> seleccionarCFDIRelByFactura(
+    public List<XxcofidiCfdiRelacionadoTab> seleccionarCFDIRelByFactura( // DMAP Comment : Dead Code Detected - The Following Method has no reference seleccionarCFDIRelByFactura
             XxcofidiFacturaTab toFactura) {
         poLOGGER.info("seleccionarCFDIRelByFactura()");
         List<XxcofidiCfdiRelacionadoTab> laDocsRel = this.poEntityManager
@@ -825,7 +825,7 @@ public class Commonbd implements Serializable {
      * @return Lista de pagos asociados a la Factura
      */
     @SuppressWarnings("unchecked")
-    public List<XxcofidiCfdiPagoTab> seleccionarPagosByFactura(
+    public List<XxcofidiCfdiPagoTab> seleccionarPagosByFactura( // DMAP Comment : Dead Code Detected - The Following Method has no reference seleccionarPagosByFactura
             XxcofidiCfdiRelacionadoTab toFactura) {
         poLOGGER.info("seleccionarPagosByFactura()");
         List<XxcofidiCfdiPagoTab> laDocsRel = this.poEntityManager

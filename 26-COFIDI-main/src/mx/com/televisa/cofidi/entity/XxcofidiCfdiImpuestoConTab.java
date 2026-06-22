@@ -25,8 +25,12 @@ import mx.com.televisa.cofidi.utilities.Constantes;
 @Table(name = "XXCOFIDI_CFDI_IMPUESTO_CON_TAB", schema = Constantes.lsSCHEMA)
 public class XxcofidiCfdiImpuestoConTab implements java.io.Serializable {
 
-    private static final long serialVersionUID = 4226034907098255692L;
+    private static final long serialVersionUID = 4226034907098255692L; // DMAP Comment : Dead Code Detected - The Following Field has no reference serialVersionUID
 
+/**
+DMAP TAG:  Annotation Converted 
+DMAP ConvertedQuery : @Column(precision = 22, scale = 3)
+**/
     private BigDecimal idCfdiImpuestoConceptoPk;
     private XxcofidiCfdiConceptoTab xxcofidiCfdiConceptoTab;
     private XxcofidiFacturaTab xxcofidiFacturaTab;
@@ -55,21 +59,21 @@ public class XxcofidiCfdiImpuestoConTab implements java.io.Serializable {
     @Column(name = "ID_CFDI_IMPUESTO_CONCEPTO_PK", unique = true, precision = 22, scale = 0)
     @GeneratedValue(generator = "cfdi_cfdi_impuesto_con_sequence")
     @SequenceGenerator(name = "cfdi_cfdi_impuesto_con_sequence", sequenceName = "XXCOFIDI_CFDI_IMPUESTO_CON_SQ", allocationSize = 1)
-    public BigDecimal getIdCfdiImpuestoConceptoPk() {
+    public BigDecimal getIdCfdiImpuestoConceptoPk() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getIdCfdiImpuestoConceptoPk
         return this.idCfdiImpuestoConceptoPk;
     }
 
-    public void setIdCfdiImpuestoConceptoPk(BigDecimal idCfdiImpuestoConceptoPk) {
+    public void setIdCfdiImpuestoConceptoPk(BigDecimal idCfdiImpuestoConceptoPk) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setIdCfdiImpuestoConceptoPk
         this.idCfdiImpuestoConceptoPk = idCfdiImpuestoConceptoPk;
     }
 
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "ID_CFDI_CONCEPTO_FK")
-    public XxcofidiCfdiConceptoTab getXxcofidiCfdiConceptoTab() {
+    public XxcofidiCfdiConceptoTab getXxcofidiCfdiConceptoTab() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getXxcofidiCfdiConceptoTab
         return this.xxcofidiCfdiConceptoTab;
     }
 
-    public void setXxcofidiCfdiConceptoTab(
+    public void setXxcofidiCfdiConceptoTab( // DMAP Comment : Dead Code Detected - The Following Method has no reference setXxcofidiCfdiConceptoTab
             XxcofidiCfdiConceptoTab xxcofidiCfdiConceptoTab) {
         this.xxcofidiCfdiConceptoTab = xxcofidiCfdiConceptoTab;
     }
@@ -77,71 +81,71 @@ public class XxcofidiCfdiImpuestoConTab implements java.io.Serializable {
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "ID_FACTURA_FK", nullable = false)
     @NotNull
-    public XxcofidiFacturaTab getXxcofidiFacturaTab() {
+    public XxcofidiFacturaTab getXxcofidiFacturaTab() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getXxcofidiFacturaTab
         return this.xxcofidiFacturaTab;
     }
 
-    public void setXxcofidiFacturaTab(XxcofidiFacturaTab xxcofidiFacturaTab) {
+    public void setXxcofidiFacturaTab(XxcofidiFacturaTab xxcofidiFacturaTab) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setXxcofidiFacturaTab
         this.xxcofidiFacturaTab = xxcofidiFacturaTab;
     }
 
     @Column(name = "TRASLADO", nullable = false, precision = 1, scale = 0)
-    public boolean isTraslado() {
+    public boolean isTraslado() { // DMAP Comment : Dead Code Detected - The Following Method has no reference isTraslado
         return this.traslado;
     }
 
-    public void setTraslado(boolean traslado) {
+    public void setTraslado(boolean traslado) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setTraslado
         this.traslado = traslado;
     }
 
     @Column(name = "BASE", length = 20)
     @Size(max = 20)
-    public String getBase() {
+    public String getBase() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getBase
         return this.base;
     }
 
-    public void setBase(String base) {
+    public void setBase(String base) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setBase
         this.base = base;
     }
 
     @Column(name = "IMPUESTO", nullable = false, length = 20)
     @NotNull
     @Size(max = 20)
-    public String getImpuesto() {
+    public String getImpuesto() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getImpuesto
         return this.impuesto;
     }
 
-    public void setImpuesto(String impuesto) {
+    public void setImpuesto(String impuesto) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setImpuesto
         this.impuesto = impuesto;
     }
 
     @Column(name = "TIPO_FACTOR", length = 20)
     @Size(max = 20)
-    public String getTipoFactor() {
+    public String getTipoFactor() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getTipoFactor
         return this.tipoFactor;
     }
 
-    public void setTipoFactor(String tipoFactor) {
+    public void setTipoFactor(String tipoFactor) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setTipoFactor
         this.tipoFactor = tipoFactor;
     }
 
     @Column(name = "TASA_O_CUOTA", length = 20)
     @Size(max = 20)
-    public String getTasaOCuota() {
+    public String getTasaOCuota() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getTasaOCuota
         return this.tasaOCuota;
     }
 
-    public void setTasaOCuota(String tasaOCuota) {
+    public void setTasaOCuota(String tasaOCuota) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setTasaOCuota
         this.tasaOCuota = tasaOCuota;
     }
 
     @Column(name = "IMPORTE", length = 20)
     @Size(max = 20)
-    public String getImporte() {
+    public String getImporte() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getImporte
         return this.importe;
     }
 
-    public void setImporte(String importe) {
+    public void setImporte(String importe) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setImporte
         this.importe = importe;
     }
 

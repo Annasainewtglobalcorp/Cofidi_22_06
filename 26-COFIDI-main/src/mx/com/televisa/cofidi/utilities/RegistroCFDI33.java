@@ -44,7 +44,7 @@ public class RegistroCFDI33 {
      * CFDI's version 3.3
      * 
      */
-    public void registrarCFDI33() {
+    public void registrarCFDI33() { // DMAP Comment : Dead Code Detected - The Following Method has no reference registrarCFDI33
 
         String lsTipoComprobante = poCfdi33.getTipoDeComprobante().value();
 
@@ -430,7 +430,7 @@ public class RegistroCFDI33 {
      * 
      * @param toAttrNodoPago10
      */
-    public void guardarComplementoCFDI33Impuestos(NamedNodeMap toAttrNodoPago10) {
+    public void guardarComplementoCFDI33Impuestos(NamedNodeMap toAttrNodoPago10) { // DMAP Comment : Dead Code Detected - The Following Method has no reference guardarComplementoCFDI33Impuestos
 
         // toAttrNodoPago10, se recibe al nivel:
         // <cfdi:Complemento><pago10:Pagos><pago10:Impuestos>

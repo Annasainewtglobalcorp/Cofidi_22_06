@@ -28,8 +28,12 @@ import mx.com.televisa.cofidi.utilities.Constantes;
 @Table(name = "XXCOFIDI_CFDI_CONCEPTO_TAB", schema = Constantes.lsSCHEMA)
 public class XxcofidiCfdiConceptoTab implements java.io.Serializable {
 
-    private static final long serialVersionUID = -5417274818764808829L;
+    private static final long serialVersionUID = -5417274818764808829L; // DMAP Comment : Dead Code Detected - The Following Field has no reference serialVersionUID
 
+/**
+DMAP TAG:  Annotation Converted 
+DMAP ConvertedQuery : @Column(precision = 22, scale = 3)
+**/
     private BigDecimal idCfdiConceptoPk;
     private XxcofidiFacturaTab xxcofidiFacturaTab;
     private String claveProdServ;
@@ -52,127 +56,127 @@ public class XxcofidiCfdiConceptoTab implements java.io.Serializable {
     @Column(name = "ID_CFDI_CONCEPTO_PK", unique = true, precision = 22, scale = 0)
     @GeneratedValue(generator = "cfdi_concepto_sequence")
     @SequenceGenerator(name = "cfdi_concepto_sequence", sequenceName = "XXCOFIDI_CFDI_CONCEPTO_SQ", allocationSize = 1)
-    public BigDecimal getIdCfdiConceptoPk() {
+    public BigDecimal getIdCfdiConceptoPk() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getIdCfdiConceptoPk
         return this.idCfdiConceptoPk;
     }
 
-    public void setIdCfdiConceptoPk(BigDecimal idCfdiConceptoPk) {
+    public void setIdCfdiConceptoPk(BigDecimal idCfdiConceptoPk) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setIdCfdiConceptoPk
         this.idCfdiConceptoPk = idCfdiConceptoPk;
     }
 
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "ID_FACTURA_FK", nullable = false)
     @NotNull
-    public XxcofidiFacturaTab getXxcofidiFacturaTab() {
+    public XxcofidiFacturaTab getXxcofidiFacturaTab() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getXxcofidiFacturaTab
         return this.xxcofidiFacturaTab;
     }
 
-    public void setXxcofidiFacturaTab(XxcofidiFacturaTab xxcofidiFacturaTab) {
+    public void setXxcofidiFacturaTab(XxcofidiFacturaTab xxcofidiFacturaTab) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setXxcofidiFacturaTab
         this.xxcofidiFacturaTab = xxcofidiFacturaTab;
     }
 
     @Column(name = "CLAVE_PROD_SERV", nullable = false, length = 20)
     @NotNull
     @Size(max = 20)
-    public String getClaveProdServ() {
+    public String getClaveProdServ() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getClaveProdServ
         return this.claveProdServ;
     }
 
-    public void setClaveProdServ(String claveProdServ) {
+    public void setClaveProdServ(String claveProdServ) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setClaveProdServ
         this.claveProdServ = claveProdServ;
     }
 
     @Column(name = "NO_IDENTIFICACION", length = 500)
     @Size(max = 500)
-    public String getNoIdentificacion() {
+    public String getNoIdentificacion() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getNoIdentificacion
         return this.noIdentificacion;
     }
 
-    public void setNoIdentificacion(String noIdentificacion) {
+    public void setNoIdentificacion(String noIdentificacion) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setNoIdentificacion
         this.noIdentificacion = noIdentificacion;
     }
 
     @Column(name = "CANTIDAD", nullable = false, length = 20)
     @NotNull
     @Size(max = 20)
-    public String getCantidad() {
+    public String getCantidad() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getCantidad
         return this.cantidad;
     }
 
-    public void setCantidad(String cantidad) {
+    public void setCantidad(String cantidad) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setCantidad
         this.cantidad = cantidad;
     }
 
     @Column(name = "CLAVE_UNIDAD", nullable = false, length = 20)
     @NotNull
     @Size(max = 20)
-    public String getClaveUnidad() {
+    public String getClaveUnidad() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getClaveUnidad
         return this.claveUnidad;
     }
 
-    public void setClaveUnidad(String claveUnidad) {
+    public void setClaveUnidad(String claveUnidad) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setClaveUnidad
         this.claveUnidad = claveUnidad;
     }
 
     @Column(name = "UNIDAD", length = 20)
     @Size(max = 20)
-    public String getUnidad() {
+    public String getUnidad() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getUnidad
         return this.unidad;
     }
 
-    public void setUnidad(String unidad) {
+    public void setUnidad(String unidad) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setUnidad
         this.unidad = unidad;
     }
 
     @Column(name = "DESCRIPCION", nullable = false, length = 1500)
     @NotNull
     @Size(max = 1500)
-    public String getDescripcion() {
+    public String getDescripcion() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getDescripcion
         return this.descripcion;
     }
 
-    public void setDescripcion(String descripcion) {
+    public void setDescripcion(String descripcion) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setDescripcion
         this.descripcion = descripcion;
     }
 
     @Column(name = "VALOR_UNITARIO", nullable = false, length = 20)
     @NotNull
     @Size(max = 20)
-    public String getValorUnitario() {
+    public String getValorUnitario() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getValorUnitario
         return this.valorUnitario;
     }
 
-    public void setValorUnitario(String valorUnitario) {
+    public void setValorUnitario(String valorUnitario) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setValorUnitario
         this.valorUnitario = valorUnitario;
     }
 
     @Column(name = "IMPORTE", nullable = false, length = 20)
     @NotNull
     @Size(max = 20)
-    public String getImporte() {
+    public String getImporte() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getImporte
         return this.importe;
     }
 
-    public void setImporte(String importe) {
+    public void setImporte(String importe) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setImporte
         this.importe = importe;
     }
 
     @Column(name = "DESCUENTO", length = 20)
     @Size(max = 20)
-    public String getDescuento() {
+    public String getDescuento() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getDescuento
         return this.descuento;
     }
 
-    public void setDescuento(String descuento) {
+    public void setDescuento(String descuento) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setDescuento
         this.descuento = descuento;
     }
 
     @OneToMany(fetch = FetchType.LAZY, mappedBy = "xxcofidiCfdiConceptoTab")
-    public Set<XxcofidiCfdiImpuestoConTab> getXxcofidiCfdiImpuestoConTabs() {
+    public Set<XxcofidiCfdiImpuestoConTab> getXxcofidiCfdiImpuestoConTabs() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getXxcofidiCfdiImpuestoConTabs
         return this.xxcofidiCfdiImpuestoConTabs;
     }
 
-    public void setXxcofidiCfdiImpuestoConTabs(
+    public void setXxcofidiCfdiImpuestoConTabs( // DMAP Comment : Dead Code Detected - The Following Method has no reference setXxcofidiCfdiImpuestoConTabs
             Set<XxcofidiCfdiImpuestoConTab> xxcofidiCfdiImpuestoConTabs) {
         this.xxcofidiCfdiImpuestoConTabs = xxcofidiCfdiImpuestoConTabs;
     }

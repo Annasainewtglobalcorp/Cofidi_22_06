@@ -68,7 +68,7 @@ import org.jboss.seam.framework.EntityHome;
 public class XxcofidiUsuarioTabHome extends EntityHome<XxcofidiUsuarioTab> {
 
     // Variable autogenerada por la herramienta
-    private static final long          serialVersionUID = -7779829244544365290L;
+    private static final long          serialVersionUID = -7779829244544365290L; // DMAP Comment : Dead Code Detected - The Following Field has no reference serialVersionUID
 
     // Variable autogenerada por la herramienta
     @In(create = true)
@@ -97,7 +97,7 @@ public class XxcofidiUsuarioTabHome extends EntityHome<XxcofidiUsuarioTab> {
                                                                 0);
 
     // Metodo autogenerado por la herramienta
-    public void setXxcofidiUsuarioTabUsuarioPk(BigDecimal id) {
+    public void setXxcofidiUsuarioTabUsuarioPk(BigDecimal id) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setXxcofidiUsuarioTabUsuarioPk
         setId(id);
     }
 
@@ -114,7 +114,7 @@ public class XxcofidiUsuarioTabHome extends EntityHome<XxcofidiUsuarioTab> {
     }
 
     // Metodo autogenerado por la herramienta
-    public void load() {
+    public void load() { // DMAP Comment : Dead Code Detected - The Following Method has no reference load
         if (isIdDefined()) {
             wire();
         }
@@ -136,7 +136,7 @@ public class XxcofidiUsuarioTabHome extends EntityHome<XxcofidiUsuarioTab> {
     }
 
     // Metodo autogenerado por la herramienta
-    public boolean isWired() {
+    public boolean isWired() { // DMAP Comment : Dead Code Detected - The Following Method has no reference isWired
         if (getInstance().getXxcofidiEstadoCtTab() == null)
             return false;
         if (getInstance().getXxcofidiRolCtTab() == null)
@@ -171,7 +171,7 @@ public class XxcofidiUsuarioTabHome extends EntityHome<XxcofidiUsuarioTab> {
     }
 
     @Override
-    protected void initDefaultMessages() {
+    protected void initDefaultMessages() { // DMAP Comment : Dead Code Detected - The Following Method has no reference initDefaultMessages
         Expressions loExpressions = new Expressions();
         if (this.getCreatedMessage() == null) {
             this.setCreatedMessage(loExpressions
@@ -229,7 +229,7 @@ public class XxcofidiUsuarioTabHome extends EntityHome<XxcofidiUsuarioTab> {
      * @return
      *         ModeloConsultaOrigen
      */
-    public ModeloConsultaOrigen getModeloOrigen() {
+    public ModeloConsultaOrigen getModeloOrigen() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getModeloOrigen
         if (poModeloOrigen == null) {
             poModeloOrigen = new ModeloConsultaOrigen(
                     poCommonbd.seleccionarOrigenes());
@@ -243,7 +243,7 @@ public class XxcofidiUsuarioTabHome extends EntityHome<XxcofidiUsuarioTab> {
      * @return
      *         ModeloEmpresa
      */
-    public ModeloEmpresa getModeloEmpresa() {
+    public ModeloEmpresa getModeloEmpresa() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getModeloEmpresa
         if (poModeloEmpresa == null) {
             poModeloEmpresa = new ModeloEmpresa(
                     poCommonbd.seleccionarEmpresas());
@@ -257,7 +257,7 @@ public class XxcofidiUsuarioTabHome extends EntityHome<XxcofidiUsuarioTab> {
      * @return
      *         ModeloConsultaSerie
      */
-    public ModeloConsultaSerie getModeloSerie() {
+    public ModeloConsultaSerie getModeloSerie() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getModeloSerie
         if (poModeloSerie == null) {
             poModeloSerie = new ModeloConsultaSerie(
                     poCommonbd.seleccionarSeries());
@@ -289,7 +289,7 @@ public class XxcofidiUsuarioTabHome extends EntityHome<XxcofidiUsuarioTab> {
      * 
      * @return XxcofidiOrigenCtTab
      */
-    public List<XxcofidiOrigenCtTab> getPaOrigenesUsr() {
+    public List<XxcofidiOrigenCtTab> getPaOrigenesUsr() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getPaOrigenesUsr
         return paOrigenesUsr;
     }
 
@@ -298,7 +298,7 @@ public class XxcofidiUsuarioTabHome extends EntityHome<XxcofidiUsuarioTab> {
      * 
      * @param paOrigenesUsr
      */
-    public void setPaOrigenesUsr(List<XxcofidiOrigenCtTab> paOrigenesUsr) {
+    public void setPaOrigenesUsr(List<XxcofidiOrigenCtTab> paOrigenesUsr) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setPaOrigenesUsr
         this.paOrigenesUsr = paOrigenesUsr;
     }
 
@@ -307,7 +307,7 @@ public class XxcofidiUsuarioTabHome extends EntityHome<XxcofidiUsuarioTab> {
      * 
      * @return List<XxcofidiOrigenCtTab>
      */
-    public List<XxcofidiOrigenCtTab> getOrigenesSelecc() {
+    public List<XxcofidiOrigenCtTab> getOrigenesSelecc() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getOrigenesSelecc
         return paOrigenesSelecc;
     }
 
@@ -316,7 +316,7 @@ public class XxcofidiUsuarioTabHome extends EntityHome<XxcofidiUsuarioTab> {
      * 
      * @param origenesSelecc
      */
-    public void setOrigenesSelecc(List<XxcofidiOrigenCtTab> origenesSelecc) {
+    public void setOrigenesSelecc(List<XxcofidiOrigenCtTab> origenesSelecc) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setOrigenesSelecc
         this.paOrigenesSelecc = origenesSelecc;
     }
 
@@ -326,7 +326,7 @@ public class XxcofidiUsuarioTabHome extends EntityHome<XxcofidiUsuarioTab> {
      * @return
      *         List<XxcofidiEmpresaCtTab>
      */
-    public List<XxcofidiEmpresaCtTab> getEmpSelecc() {
+    public List<XxcofidiEmpresaCtTab> getEmpSelecc() { // DMAP Comment : Dead Code Detected - The Following Method has no reference getEmpSelecc
         return paEmpSelecc;
     }
 
@@ -335,7 +335,7 @@ public class XxcofidiUsuarioTabHome extends EntityHome<XxcofidiUsuarioTab> {
      * 
      * @param toEmpSelecc
      */
-    public void setEmpSelecc(List<XxcofidiEmpresaCtTab> toEmpSelecc) {
+    public void setEmpSelecc(List<XxcofidiEmpresaCtTab> toEmpSelecc) { // DMAP Comment : Dead Code Detected - The Following Method has no reference setEmpSelecc
         this.paEmpSelecc = toEmpSelecc;
     }
 
@@ -752,7 +752,7 @@ public class XxcofidiUsuarioTabHome extends EntityHome<XxcofidiUsuarioTab> {
      * 
      * @return
      */
-    public String buscarUsuario() {
+    public String buscarUsuario() { // DMAP Comment : Dead Code Detected - The Following Method has no reference buscarUsuario
         info("Buscando: " + poDto.getClaveUsuario());
         
         getDto().setOrigenesUsuario(null);
@@ -837,7 +837,7 @@ public class XxcofidiUsuarioTabHome extends EntityHome<XxcofidiUsuarioTab> {
      * Valida si un usuario se encuentra en el directorio activo, setea la
      * instancia a tipo de usuario = LDAP, sino lo setea a COFIDI
      */
-    public String validarTipoUsuario() {
+    public String validarTipoUsuario() { // DMAP Comment : Dead Code Detected - The Following Method has no reference validarTipoUsuario
         if (getXxcofidiUsuarioTabUsuarioPk() == null) {
             poDto.setClaveUsuario(getInstance().getUserName());
             // Unicamente para el alta
@@ -920,7 +920,7 @@ public class XxcofidiUsuarioTabHome extends EntityHome<XxcofidiUsuarioTab> {
      * @return
      */
     @SuppressWarnings("unchecked")
-    public String agregarEmpresasUsuario() {
+    public String agregarEmpresasUsuario() { // DMAP Comment : Dead Code Detected - The Following Method has no reference agregarEmpresasUsuario
         try {
             info("agregarEmpresasUsuario(): " + getInstance().getUserName());
 
@@ -1156,7 +1156,7 @@ public class XxcofidiUsuarioTabHome extends EntityHome<XxcofidiUsuarioTab> {
      * Lee de la base de datos los origenes y las empresas relacionadas al
      * usuario especificado (ya no aplica para series)
      */
-    public String leerOrigenesEmpresasSeriesUsuario(
+    public String leerOrigenesEmpresasSeriesUsuario( // DMAP Comment : Dead Code Detected - The Following Method has no reference leerOrigenesEmpresasSeriesUsuario
             XxcofidiUsuarioTab toUsuario) {
         colocaInstancia(toUsuario);
         // origenes del usuario en XXCOFIDI_USUARIO_ORIGEN_TAB
@@ -1178,7 +1178,7 @@ public class XxcofidiUsuarioTabHome extends EntityHome<XxcofidiUsuarioTab> {
      *            Usuario que se desea modificar
      * @return
      */
-    public String cambiarContraseniaUsuario(XxcofidiUsuarioTab toUsuario) {
+    public String cambiarContraseniaUsuario(XxcofidiUsuarioTab toUsuario) { // DMAP Comment : Dead Code Detected - The Following Method has no reference cambiarContraseniaUsuario
 
         colocaInstancia(toUsuario);
 
@@ -1217,7 +1217,7 @@ public class XxcofidiUsuarioTabHome extends EntityHome<XxcofidiUsuarioTab> {
      * 
      * @return
      */
-    public String lanzarReporteUsuarios() {
+    public String lanzarReporteUsuarios() { // DMAP Comment : Dead Code Detected - The Following Method has no reference lanzarReporteUsuarios
 
         info("lanzarReporteUsuarios: ");
 
@@ -1271,7 +1271,7 @@ public class XxcofidiUsuarioTabHome extends EntityHome<XxcofidiUsuarioTab> {
      * @return <b>true</b> si el usuario tiene permiso, <b>false</b> en caso
      *         contrario
      */
-    public boolean validarPermisoPerfil(int tiPermiso) {
+    public boolean validarPermisoPerfil(int tiPermiso) { // DMAP Comment : Dead Code Detected - The Following Method has no reference validarPermisoPerfil
         switch (getInstance().getXxcofidiRolCtTab().getIdRolPk().intValue()) {
         case Constantes.liROL_ADMIN_USUARIO:
             switch (tiPermiso) {
@@ -1310,7 +1310,7 @@ public class XxcofidiUsuarioTabHome extends EntityHome<XxcofidiUsuarioTab> {
      * 
      * @return
      */
-    public String modificarPerfilUsuario() {
+    public String modificarPerfilUsuario() { // DMAP Comment : Dead Code Detected - The Following Method has no reference modificarPerfilUsuario
         try {
             String lsPerfilModificado = "PERFIL MODIFICADO - ";
 
